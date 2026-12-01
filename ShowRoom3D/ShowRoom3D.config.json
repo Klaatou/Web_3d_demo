@@ -43,7 +43,7 @@
     {
       "id": "region",
       "name": "ShowRoom3D",
-      "url": "index.html?region=region",
+      "url": "index.html?ShowRoom3D=ShowRoom3D",
       "x": 0,
       "y": 0,
       "spawn": "",
