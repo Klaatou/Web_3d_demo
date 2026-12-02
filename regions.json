@@ -55,6 +55,17 @@
    "room": "Sandbox_BMoG",
    "thumb": "Sandbox_BMoG/Sandbox_BMoG.jpg",
    "presence": "wss://web-3d.tailce268a.ts.net"
+  },
+  {
+   "id": "concert",
+   "name": "Salle de concert",
+   "url": "index.html?region=concert/concert",
+   "x": 5,
+   "y": 0,
+   "spawn": "",
+   "room": "concert",
+   "thumb": "concert/concert.jpg",
+   "presence": "wss://web-3d.tailce268a.ts.net"
   }
  ]
 }
