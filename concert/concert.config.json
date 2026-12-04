@@ -12,11 +12,7 @@
   0.42,
   0.72
  ],
- "target": [
-  -0.4,
-  7.3,
-  33.7
- ],
+ "target": [-0.4, 7.3, 33.7 ],
  "sea": true,
  "anim": false,
  "retina": false,
