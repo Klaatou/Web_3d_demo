@@ -47,5 +47,6 @@
  "compass": true,
  "northDeg": 0.0,
  "libUrl": "",
- "zones": []
+ "zones": [],
+ "ambient": 0.3
 }
