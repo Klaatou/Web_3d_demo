@@ -2,12 +2,13 @@
  {
   "id": "z2",
   "label": "Portal to PalmIsland",
-  "x": 14.0,
+  "x": 11.888,
   "y": 14.0,
-  "z": 35.0,
+  "z": 27.681,
   "yaw": 3.141592653589793,
   "trigger": "enter",
-  "portal": "index.html?region=PalmIsland/PalmIsland"
+  "portal": "index.html?region=PalmIsland/PalmIsland",
+  "cone": true
  },
  {
   "id": "video-1",
@@ -15,9 +16,9 @@
    "fr": "Vidéo YouTube",
    "en": "YouTube video"
   },
-  "x": 10.8,
+  "x": 8.688,
   "y": 13.0,
-  "z": -28.9,
+  "z": -36.219,
   "radius": 3.0,
   "trigger": "both",
   "image": "youtube.png",
@@ -33,9 +34,9 @@
    "fr": "Écran 1",
    "en": "Screen 1"
   },
-  "x": 4.9,
+  "x": 2.788,
   "y": 16.0,
-  "z": -31.0,
+  "z": -38.319,
   "radius": 15,
   "video": "",
   "videoFolder": "clips",
@@ -52,9 +53,9 @@
    "fr": "Écran 2",
    "en": "Screen 2"
   },
-  "x": 16.7,
+  "x": 14.588,
   "y": 16.0,
-  "z": -30.2,
+  "z": -37.519,
   "radius": 15,
   "video": "",
   "videoFolder": "clips",
@@ -71,16 +72,175 @@
    "fr": "Radio locale sur :",
    "en": "Local Radio on:"
   },
-  "x": 6.0,
+  "x": 3.888,
   "y": 14.0,
-  "z": -1.1,
+  "z": -8.419,
   "model": "radio.glb",
   "scale": 0.07,
   "yaw": 6,
   "radio": [
-   ["Radio Dimensione Mix", "https://cast1.torontocast.com:4610/stream"],
-   ["Oldies Radio", "https://s2.reliastream.com/proxy/oldiesradio?mp=/stream"],
-   ["Jazz Radio", "https://jazzradio.ice.infomaniak.ch/jazzradio-high.mp3"]
+   [
+    "Radio Dimensione Mix",
+    "https://cast1.torontocast.com:4610/stream"
+   ],
+   [
+    "Oldies Radio",
+    "https://s2.reliastream.com/proxy/oldiesradio?mp=/stream"
+   ],
+   [
+    "Jazz Radio",
+    "https://jazzradio.ice.infomaniak.ch/jazzradio-high.mp3"
+   ]
   ]
+ },
+ {
+  "id": "son-191-011-021",
+  "label": "BOREAL FOREST SOUNDBOX (DAY/NIGHT) 01 prim",
+  "x": 191.377,
+  "y": 20.91,
+  "z": -11.23,
+  "oar": [
+   191.377,
+   20.91,
+   -11.23
+  ],
+  "music": "sons/n01-4de7f7",
+  "radius": 30.0,
+  "ambient": true
+ },
+ {
+  "id": "son-175-056-025",
+  "label": "ENCHANTED FOREST CHANT SOUNDBOX 01 prim",
+  "x": 175.272,
+  "y": 24.82,
+  "z": -56.191,
+  "oar": [
+   175.272,
+   24.82,
+   -56.191
+  ],
+  "music": "sons/d-06-a3161c",
+  "radius": 30.0,
+  "ambient": true
+ },
+ {
+  "id": "son-177-048-024",
+  "label": "NORTHERN CARDINALS SOUNDBOX (DAY/NIGHT) 01 prim",
+  "x": 176.796,
+  "y": 23.66,
+  "z": -48.036,
+  "oar": [
+   176.796,
+   23.66,
+   -48.036
+  ],
+  "music": "sons/d-04-b94dba",
+  "radius": 30.0,
+  "ambient": true
+ },
+ {
+  "id": "son-135-107-023",
+  "label": "ENCHANTED FOREST CHANT SOUNDBOX 01 prim",
+  "x": 135.115,
+  "y": 23.2,
+  "z": -106.808,
+  "oar": [
+   135.115,
+   23.2,
+   -106.808
+  ],
+  "music": "sons/d-06-a3161c",
+  "radius": 30.0,
+  "ambient": true
+ },
+ {
+  "id": "son-114-132-022",
+  "label": "ENCHANTED FOREST CHANT SOUNDBOX 01 prim",
+  "x": 114.366,
+  "y": 22.41,
+  "z": -131.666,
+  "oar": [
+   114.366,
+   22.41,
+   -131.666
+  ],
+  "music": "sons/d-06-a3161c",
+  "radius": 30.0,
+  "ambient": true
+ },
+ {
+  "id": "son-148-020-024",
+  "label": "NORTHERN CARDINALS SOUNDBOX (DAY/NIGHT) 01 prim",
+  "x": 147.572,
+  "y": 24.27,
+  "z": -19.952,
+  "oar": [
+   147.572,
+   24.27,
+   -19.952
+  ],
+  "music": "sons/d-04-b94dba",
+  "radius": 30.0,
+  "ambient": true
+ },
+ {
+  "id": "son-118-159-023",
+  "label": "Campfire flames with sparks 01 prim",
+  "x": 117.884,
+  "y": 22.73,
+  "z": -158.52,
+  "oar": [
+   117.884,
+   22.73,
+   -158.52
+  ],
+  "music": "sons/campfire_flames_with_sparks_01-802311",
+  "radius": 20.0,
+  "ambient": true
+ },
+ {
+  "id": "son-161-081-024",
+  "label": "PINE FOREST SOUNDBOX (DAY/NIGHT) 01 prim",
+  "x": 160.8,
+  "y": 24.01,
+  "z": -81.2,
+  "oar": [
+   160.8,
+   24.01,
+   -81.2
+  ],
+  "music": "sons/n07-737585",
+  "radius": 30.0,
+  "ambient": true
+ },
+ {
+  "id": "son-140-107-023",
+  "label": "NIGHTINGALES SOUNDBOX (DAY/NIGHT) 01 prim",
+  "x": 140.105,
+  "y": 23.17,
+  "z": -107.337,
+  "oar": [
+   140.105,
+   23.17,
+   -107.337
+  ],
+  "music": "sons/d-07-b3e23b",
+  "radius": 30.0,
+  "ambient": true
+ },
+ {
+  "id": "son-162-084-024",
+  "label": "ENCHANTED FOREST CHANT SOUNDBOX 01 prim",
+  "x": 162.192,
+  "y": 23.9,
+  "z": -84.3,
+  "oar": [
+   162.192,
+   23.9,
+   -84.3
+  ],
+  "music": "sons/d-06-a3161c",
+  "radius": 30.0,
+  "ambient": true
  }
 ]

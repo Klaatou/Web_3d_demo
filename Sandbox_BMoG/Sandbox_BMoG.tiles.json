@@ -1,0 +1,317 @@
+{
+ "version": 1,
+ "generator": "glb2tiles 1.15.263 (22/12/2026)",
+ "source": "Sandbox_BMoG.glb",
+ "extent": {
+  "min": [
+   -0.3704122458532658,
+   20.686487925172585,
+   -257.0000147980183
+  ],
+  "max": [
+   257.0,
+   47.0943915142874,
+   0.0005000003097918645
+  ]
+ },
+ "params": {
+  "budgetMB": 32.0,
+  "budgetTriangles": 1500000,
+  "minCell": 16.0,
+  "wholeWeightMB": 16.0,
+  "wholeExtent": 256.0,
+  "thresholdMB": 150.0,
+  "thresholdTriangles": 3000000,
+  "outlier": 1000.0
+ },
+ "warnings": [],
+ "roots": {
+  "whole": 790,
+  "split": 1
+ },
+ "duplication": 1.014,
+ "nodeRefs": 1,
+ "replacedImages": {
+  "distinct": 0,
+  "occurrences": 0,
+  "grey": 128
+ },
+ "tiles": [
+  {
+   "file": "Sandbox_BMoG.tiles/T_1_1_0.glb",
+   "level": 1,
+   "i": 1,
+   "j": 0,
+   "min": [
+    0.0,
+    20.686487925172585,
+    -257.0000147980183
+   ],
+   "max": [
+    257.0,
+    24.917314246861913,
+    -1.1007799982627138e-06
+   ],
+   "instances": 71,
+   "triangles": 33184,
+   "bytes": 1137936,
+   "geometryBytes": 744304,
+   "imageBytes": 221172,
+   "replacedImages": 0
+  },
+  {
+   "file": "Sandbox_BMoG.tiles/T_1_1_1.glb",
+   "level": 1,
+   "i": 1,
+   "j": 1,
+   "min": [
+    86.181590314332,
+    21.126641000000003,
+    -3.124015
+   ],
+   "max": [
+    176.0938909,
+    29.267827,
+    -1.6240025440355723
+   ],
+   "instances": 32,
+   "triangles": 32960,
+   "bytes": 412072,
+   "geometryBytes": 52380,
+   "imageBytes": 323292,
+   "replacedImages": 0
+  },
+  {
+   "file": "Sandbox_BMoG.tiles/T_2_0_1.glb",
+   "level": 2,
+   "i": 0,
+   "j": 1,
+   "min": [
+    0.2208197777410852,
+    20.999978281184394,
+    -195.4406278432052
+   ],
+   "max": [
+    11.254925232547555,
+    41.03416776947185,
+    -113.1916732202132
+   ],
+   "instances": 258,
+   "triangles": 177632,
+   "bytes": 15517756,
+   "geometryBytes": 969028,
+   "imageBytes": 14125848,
+   "replacedImages": 0
+  },
+  {
+   "file": "Sandbox_BMoG.tiles/T_2_0_3.glb",
+   "level": 2,
+   "i": 0,
+   "j": 3,
+   "min": [
+    -0.3704122458532658,
+    20.99949999992304,
+    -54.95502677978679
+   ],
+   "max": [
+    53.693325012207026,
+    41.03416776947185,
+    0.0005000003097918645
+   ],
+   "instances": 110,
+   "triangles": 60684,
+   "bytes": 14062280,
+   "geometryBytes": 116928,
+   "imageBytes": 13794532,
+   "replacedImages": 0
+  },
+  {
+   "file": "Sandbox_BMoG.tiles/T_2_1_0.glb",
+   "level": 2,
+   "i": 1,
+   "j": 0,
+   "min": [
+    63.785799880790705,
+    20.716599970093917,
+    -256.0005002809564
+   ],
+   "max": [
+    139.4426840209961,
+    46.99052958988614,
+    -202.6454914660393
+   ],
+   "instances": 1571,
+   "triangles": 1157234,
+   "bytes": 7952904,
+   "geometryBytes": 2243036,
+   "imageBytes": 4732416,
+   "replacedImages": 0
+  },
+  {
+   "file": "Sandbox_BMoG.tiles/T_3_0_0.glb",
+   "level": 3,
+   "i": 0,
+   "j": 0,
+   "min": [
+    1.3914065099815924,
+    20.976069005966146,
+    -255.91501008819856
+   ],
+   "max": [
+    32.97570047683716,
+    47.0943915142874,
+    -221.2776120669667
+   ],
+   "instances": 626,
+   "triangles": 468408,
+   "bytes": 10990808,
+   "geometryBytes": 6666328,
+   "imageBytes": 3101948,
+   "replacedImages": 0
+  },
+  {
+   "file": "Sandbox_BMoG.tiles/T_3_0_1.glb",
+   "level": 3,
+   "i": 0,
+   "j": 1,
+   "min": [
+    5.06096550807551,
+    20.998987418117594,
+    -220.48500265289897
+   ],
+   "max": [
+    18.42660238418579,
+    25.805726499090756,
+    -198.69069600621174
+   ],
+   "instances": 72,
+   "triangles": 107264,
+   "bytes": 1772224,
+   "geometryBytes": 1550016,
+   "imageBytes": 111640,
+   "replacedImages": 0
+  },
+  {
+   "file": "Sandbox_BMoG.tiles/T_3_0_4.glb",
+   "level": 3,
+   "i": 0,
+   "j": 4,
+   "min": [
+    0.022637240786412827,
+    20.99997491182359,
+    -130.3661894465903
+   ],
+   "max": [
+    7.67643634447135,
+    34.946562418607336,
+    -91.44624131792109
+   ],
+   "instances": 111,
+   "triangles": 61704,
+   "bytes": 25849444,
+   "geometryBytes": 143852,
+   "imageBytes": 25531964,
+   "replacedImages": 0
+  },
+  {
+   "file": "Sandbox_BMoG.tiles/T_3_0_5.glb",
+   "level": 3,
+   "i": 0,
+   "j": 5,
+   "min": [
+    0.13694178110415578,
+    20.999983341309946,
+    -106.89292677978679
+   ],
+   "max": [
+    23.70666817632844,
+    41.03416776947185,
+    -60.49227322021321
+   ],
+   "instances": 107,
+   "triangles": 71212,
+   "bytes": 11965332,
+   "geometryBytes": 399308,
+   "imageBytes": 11471784,
+   "replacedImages": 0
+  },
+  {
+   "file": "Sandbox_BMoG.tiles/T_4_2_0.glb",
+   "level": 4,
+   "i": 2,
+   "j": 0,
+   "min": [
+    1.1323397897368253,
+    20.972599524439254,
+    -256.76759268744905
+   ],
+   "max": [
+    66.60926021026319,
+    47.094391124195795,
+    -247.10514824203153
+   ],
+   "instances": 1811,
+   "triangles": 1058738,
+   "bytes": 16709044,
+   "geometryBytes": 13370512,
+   "imageBytes": 662948,
+   "replacedImages": 0
+  },
+  {
+   "file": "Sandbox_BMoG.tiles/T_4_3_0.glb",
+   "level": 4,
+   "i": 3,
+   "j": 0,
+   "min": [
+    47.18279941673783,
+    21.579999938680512,
+    -255.93856414211126
+   ],
+   "max": [
+    65.58119883041383,
+    47.03039860438346,
+    -254.08754180738055
+   ],
+   "instances": 1153,
+   "triangles": 1120898,
+   "bytes": 15183660,
+   "geometryBytes": 12186256,
+   "imageBytes": 861420,
+   "replacedImages": 0
+  }
+ ],
+ "waterHeight": 20.0,
+ "sculptUV": 524,
+ "overview": {
+  "file": "Sandbox_BMoG.overview.glb",
+  "bytes": 86580,
+  "triangles": 3467,
+  "terrainTriangles": 0,
+  "objects": 100,
+  "candidates": 5922,
+  "omitted": {
+   "small": 5818,
+   "skinned": 0,
+   "translucentPrimitives": 30,
+   "budget": 0
+  },
+  "effectiveMinExtent": 3.0,
+  "resolution": 10,
+  "effectiveTerrainStep": 4.0,
+  "seconds": 0.1,
+  "colors": {
+   "textureAverages": 54,
+   "unreadable": 0,
+   "withoutPillow": 0,
+   "pillow": true
+  },
+  "params": {
+   "budgetMB": 25.0,
+   "budgetTriangles": 1500000,
+   "minExtent": 3.0,
+   "maxExtent": 24.0,
+   "resolution": 10,
+   "terrainStep": 4.0
+  }
+ }
+}

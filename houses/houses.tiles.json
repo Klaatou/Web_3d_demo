@@ -1,26 +1,26 @@
 {
  "version": 1,
- "generator": "glb2tiles v31 (22/10/2026)",
- "source": "Houses-terrain.glb",
+ "generator": "glb2tiles 1.15.263 (22/12/2026)",
+ "source": "houses.glb",
  "extent": {
   "min": [
    -52.539707090703544,
    -16.654255677490234,
-   -1129.1265124290014
+   -1092.922258949169
   ],
   "max": [
    1031.8949310165242,
    598.1643519897461,
-   12.798881644982144
+   12.792497595083933
   ]
  },
  "params": {
-  "budgetMo": 32.0,
+  "budgetMB": 32.0,
   "budgetTriangles": 1500000,
   "minCell": 16.0,
-  "wholeWeightMo": 16.0,
+  "wholeWeightMB": 16.0,
   "wholeExtent": 256.0,
-  "thresholdMo": 150.0,
+  "thresholdMB": 150.0,
   "thresholdTriangles": 3000000,
   "outlier": 1000.0
  },
@@ -29,10 +29,11 @@
   "whole": 1696,
   "split": 11
  },
- "duplication": 1.183,
+ "duplication": 1.201,
+ "nodeRefs": 1,
  "replacedImages": {
-  "distinct": 664,
-  "occurrences": 778,
+  "distinct": 0,
+  "occurrences": 0,
   "grey": 128
  },
  "tiles": [
@@ -49,13 +50,13 @@
    "max": [
     515.012773704231,
     167.39875198448902,
-    -768.0
+    -761.1327397371626
    ],
-   "instances": 747,
-   "triangles": 172470,
-   "bytes": 4871424,
-   "geometryBytes": 3042188,
-   "imageBytes": 758304,
+   "instances": 949,
+   "triangles": 458752,
+   "bytes": 11697928,
+   "geometryBytes": 7945532,
+   "imageBytes": 2192576,
    "replacedImages": 0
   },
   {
@@ -66,18 +67,18 @@
    "min": [
     496.8025024818024,
     20.178685557525498,
-    -1024.0170814714124
+    -1023.0
    ],
    "max": [
-    774.607003499573,
+    768.0,
     344.44897378540037,
-    -768.0
+    -763.5628983463224
    ],
-   "instances": 852,
-   "triangles": 687081,
-   "bytes": 4888664,
-   "geometryBytes": 3694484,
-   "imageBytes": 711096,
+   "instances": 1001,
+   "triangles": 703755,
+   "bytes": 6509136,
+   "geometryBytes": 4465592,
+   "imageBytes": 1295424,
    "replacedImages": 0
   },
   {
@@ -86,20 +87,20 @@
    "i": 3,
    "j": 0,
    "min": [
-    768.0,
-    20.248771302465773,
-    -1023.0
+    762.6069965004269,
+    19.295889846451797,
+    -1024.0170814714124
    ],
    "max": [
     1023.0,
     343.4767254379316,
-    -768.0
+    -692.8839444569903
    ],
-   "instances": 62,
-   "triangles": 143999,
-   "bytes": 4071032,
-   "geometryBytes": 3765740,
-   "imageBytes": 202836,
+   "instances": 513,
+   "triangles": 261635,
+   "bytes": 5916412,
+   "geometryBytes": 4486560,
+   "imageBytes": 870672,
    "replacedImages": 0
   },
   {
@@ -108,20 +109,20 @@
    "i": 3,
    "j": 1,
    "min": [
-    768.0,
-    19.295889846451797,
-    -850.8441286120462
+    762.6069965004269,
+    20.479993185393607,
+    -768.4952646026611
    ],
    "max": [
     1023.0,
-    79.34911775324441,
+    76.30423502197266,
     -512.0
    ],
-   "instances": 537,
-   "triangles": 291910,
-   "bytes": 7078368,
-   "geometryBytes": 5161156,
-   "imageBytes": 1324368,
+   "instances": 88,
+   "triangles": 174298,
+   "bytes": 5352840,
+   "geometryBytes": 4442016,
+   "imageBytes": 710040,
    "replacedImages": 0
   },
   {
@@ -132,19 +133,19 @@
    "min": [
     -52.539707090703544,
     -15.595520797905692,
-    -1129.1265124290014
+    -1092.922258949169
    ],
    "max": [
     202.63095073242187,
-    83.3860398843421,
+    83.10906306755604,
     -849.9732072450948
    ],
-   "instances": 673,
-   "triangles": 211908,
-   "bytes": 8505164,
-   "geometryBytes": 3533336,
-   "imageBytes": 2892756,
-   "replacedImages": 5
+   "instances": 675,
+   "triangles": 213380,
+   "bytes": 10153880,
+   "geometryBytes": 3590436,
+   "imageBytes": 4416044,
+   "replacedImages": 0
   },
   {
    "file": "houses.tiles/T_3_0_1.glb",
@@ -153,20 +154,20 @@
    "j": 1,
    "min": [
     -7.701497030084624,
-    3.9326004768564626,
-    -935.4571930636537
+    18.689930155871686,
+    -910.4930419953192
    ],
    "max": [
     138.5833873173159,
     75.45375415951038,
-    -768.0
+    -764.4716419571889
    ],
-   "instances": 547,
-   "triangles": 427889,
-   "bytes": 14071996,
-   "geometryBytes": 7890512,
-   "imageBytes": 5195548,
-   "replacedImages": 5
+   "instances": 581,
+   "triangles": 460673,
+   "bytes": 19823588,
+   "geometryBytes": 9409092,
+   "imageBytes": 9251812,
+   "replacedImages": 0
   },
   {
    "file": "houses.tiles/T_3_0_3.glb",
@@ -176,41 +177,19 @@
    "min": [
     0.0,
     6.888999938964844,
-    -672.2842234203674
+    -655.783516382271
    ],
    "max": [
     133.60252254029967,
-    69.1093123960297,
-    -512.0
+    56.64670084793882,
+    -510.6945597857196
    ],
-   "instances": 1337,
-   "triangles": 834908,
-   "bytes": 34433436,
-   "geometryBytes": 15368960,
-   "imageBytes": 15650756,
-   "replacedImages": 5
-  },
-  {
-   "file": "houses.tiles/T_3_0_5.glb",
-   "level": 3,
-   "i": 0,
-   "j": 5,
-   "min": [
-    -1.9692141122273572,
-    15.779999732971191,
-    -415.4678496551514
-   ],
-   "max": [
-    256.06006103515625,
-    69.07628823913294,
-    -256.0
-   ],
-   "instances": 2611,
-   "triangles": 1238968,
-   "bytes": 34781032,
-   "geometryBytes": 20099200,
-   "imageBytes": 10655908,
-   "replacedImages": 22
+   "instances": 1071,
+   "triangles": 632791,
+   "bytes": 29255976,
+   "geometryBytes": 11148164,
+   "imageBytes": 15198064,
+   "replacedImages": 0
   },
   {
    "file": "houses.tiles/T_3_1_0.glb",
@@ -218,21 +197,21 @@
    "i": 1,
    "j": 0,
    "min": [
-    116.17085938778533,
+    100.0308979239233,
     5.219371010427096,
     -1032.00532218403
    ],
    "max": [
-    256.0,
-    50.68579253719055,
+    264.1240761403083,
+    56.25121284743224,
     -861.8146176256067
    ],
-   "instances": 1085,
-   "triangles": 566602,
-   "bytes": 9566620,
-   "geometryBytes": 5565088,
-   "imageBytes": 3163148,
-   "replacedImages": 1
+   "instances": 1114,
+   "triangles": 585158,
+   "bytes": 11241412,
+   "geometryBytes": 5949224,
+   "imageBytes": 4319456,
+   "replacedImages": 0
   },
   {
    "file": "houses.tiles/T_3_1_1.glb",
@@ -240,21 +219,21 @@
    "i": 1,
    "j": 1,
    "min": [
-    100.03089958324891,
-    16.705287145069537,
-    -968.4743219878513
+    116.85764524733777,
+    18.38427206476267,
+    -896.0
    ],
    "max": [
-    264.12407448098276,
-    56.25121234145065,
-    -768.0
+    256.0,
+    60.044035277646145,
+    -767.1665960295214
    ],
-   "instances": 464,
-   "triangles": 369142,
-   "bytes": 8870748,
-   "geometryBytes": 5728232,
-   "imageBytes": 2257752,
-   "replacedImages": 2
+   "instances": 765,
+   "triangles": 438330,
+   "bytes": 15839268,
+   "geometryBytes": 7722484,
+   "imageBytes": 6004060,
+   "replacedImages": 0
   },
   {
    "file": "houses.tiles/T_3_1_2.glb",
@@ -262,21 +241,43 @@
    "i": 1,
    "j": 2,
    "min": [
-    121.3549254539715,
-    16.474229856825907,
-    -824.8710010658972
+    86.42258519636441,
+    -16.654255677490234,
+    -768.0
    ],
    "max": [
     256.0,
-    161.51521786219536,
+    161.51521790247855,
+    -607.9616595239805
+   ],
+   "instances": 686,
+   "triangles": 542063,
+   "bytes": 28293280,
+   "geometryBytes": 12014872,
+   "imageBytes": 14634764,
+   "replacedImages": 0
+  },
+  {
+   "file": "houses.tiles/T_3_1_3.glb",
+   "level": 3,
+   "i": 1,
+   "j": 3,
+   "min": [
+    126.68289873949212,
+    15.283856735756292,
     -640.0
    ],
-   "instances": 608,
-   "triangles": 204744,
-   "bytes": 11461980,
-   "geometryBytes": 4527196,
-   "imageBytes": 5139472,
-   "replacedImages": 7
+   "max": [
+    265.85958970675097,
+    116.59525348461308,
+    -479.7803156636155
+   ],
+   "instances": 1034,
+   "triangles": 1369881,
+   "bytes": 28672712,
+   "geometryBytes": 16731712,
+   "imageBytes": 10318304,
+   "replacedImages": 0
   },
   {
    "file": "houses.tiles/T_3_1_4.glb",
@@ -284,21 +285,21 @@
    "i": 1,
    "j": 4,
    "min": [
-    123.49190000000002,
-    15.283856735756292,
+    112.58225710681153,
+    15.180156735756288,
     -546.9324020785799
    ],
    "max": [
     256.0,
-    75.54065415951045,
-    -383.7994891595505
+    54.93410081749588,
+    -375.64330221672606
    ],
-   "instances": 1920,
-   "triangles": 1000515,
-   "bytes": 30024052,
-   "geometryBytes": 14758700,
-   "imageBytes": 10506928,
-   "replacedImages": 5
+   "instances": 1826,
+   "triangles": 1017046,
+   "bytes": 28552624,
+   "geometryBytes": 14532776,
+   "imageBytes": 9280764,
+   "replacedImages": 0
   },
   {
    "file": "houses.tiles/T_3_1_6.glb",
@@ -306,21 +307,21 @@
    "i": 1,
    "j": 6,
    "min": [
-    125.02506729125977,
+    109.17300749018662,
     9.018064651167988,
-    -273.87537831357474
+    -266.5079926999952
    ],
    "max": [
-    266.61793101652415,
-    104.823117339626,
-    -128.0
+    260.36713560613214,
+    104.82311737990919,
+    -119.04982099921426
    ],
-   "instances": 992,
-   "triangles": 666080,
-   "bytes": 24929204,
-   "geometryBytes": 15932512,
-   "imageBytes": 7304764,
-   "replacedImages": 10
+   "instances": 1014,
+   "triangles": 745015,
+   "bytes": 34133040,
+   "geometryBytes": 16316176,
+   "imageBytes": 15905312,
+   "replacedImages": 0
   },
   {
    "file": "houses.tiles/T_3_2_2.glb",
@@ -330,19 +331,19 @@
    "min": [
     244.78059988098144,
     7.597597936246116,
-    -804.8832613413458
+    -768.0
    ],
    "max": [
-    403.03772255719633,
+    386.67228201292096,
     88.60749317286087,
     -640.0
    ],
-   "instances": 786,
-   "triangles": 564496,
-   "bytes": 24663712,
-   "geometryBytes": 15987256,
-   "imageBytes": 7331772,
-   "replacedImages": 19
+   "instances": 495,
+   "triangles": 237212,
+   "bytes": 16070792,
+   "geometryBytes": 9239648,
+   "imageBytes": 5987908,
+   "replacedImages": 0
   },
   {
    "file": "houses.tiles/T_3_2_3.glb",
@@ -352,19 +353,19 @@
    "min": [
     256.0,
     17.642000198364258,
-    -652.958154317014
+    -640.0
    ],
    "max": [
-    439.53300095367433,
-    46.289600935315704,
+    384.0,
+    41.98240216840869,
     -512.0
    ],
-   "instances": 1292,
-   "triangles": 366168,
-   "bytes": 11605600,
-   "geometryBytes": 7666932,
-   "imageBytes": 2752892,
-   "replacedImages": 6
+   "instances": 531,
+   "triangles": 232034,
+   "bytes": 6418136,
+   "geometryBytes": 4759408,
+   "imageBytes": 992396,
+   "replacedImages": 0
   },
   {
    "file": "houses.tiles/T_3_2_4.glb",
@@ -377,16 +378,16 @@
     -515.476013040554
    ],
    "max": [
-    398.98331896245975,
-    257.9983986186655,
+    384.0,
+    42.02720137831122,
     -384.0
    ],
-   "instances": 334,
-   "triangles": 135008,
-   "bytes": 5007192,
-   "geometryBytes": 3817320,
-   "imageBytes": 562536,
-   "replacedImages": 1
+   "instances": 285,
+   "triangles": 72224,
+   "bytes": 1769848,
+   "geometryBytes": 929936,
+   "imageBytes": 290268,
+   "replacedImages": 0
   },
   {
    "file": "houses.tiles/T_3_3_2.glb",
@@ -394,7 +395,7 @@
    "i": 3,
    "j": 2,
    "min": [
-    384.0,
+    377.12752915706307,
     19.62618869209095,
     -768.0
    ],
@@ -403,12 +404,12 @@
     103.95220310026757,
     -640.0
    ],
-   "instances": 741,
-   "triangles": 752451,
-   "bytes": 12815856,
-   "geometryBytes": 9828204,
-   "imageBytes": 2416228,
-   "replacedImages": 1
+   "instances": 1078,
+   "triangles": 831304,
+   "bytes": 18163004,
+   "geometryBytes": 12024252,
+   "imageBytes": 5075288,
+   "replacedImages": 0
   },
   {
    "file": "houses.tiles/T_3_3_3.glb",
@@ -416,7 +417,7 @@
    "i": 3,
    "j": 3,
    "min": [
-    384.0,
+    329.5329990463257,
     18.44787603676769,
     -721.456068165632
    ],
@@ -425,12 +426,12 @@
     66.81838299120699,
     -465.4329321509824
    ],
-   "instances": 1038,
-   "triangles": 213810,
-   "bytes": 9882784,
-   "geometryBytes": 6481424,
-   "imageBytes": 2181276,
-   "replacedImages": 5
+   "instances": 1551,
+   "triangles": 309965,
+   "bytes": 16000676,
+   "geometryBytes": 9367000,
+   "imageBytes": 4816004,
+   "replacedImages": 0
   },
   {
    "file": "houses.tiles/T_3_3_4.glb",
@@ -447,11 +448,11 @@
     276.65302681680885,
     -349.2017972132373
    ],
-   "instances": 467,
-   "triangles": 716799,
-   "bytes": 21724296,
-   "geometryBytes": 13851172,
-   "imageBytes": 7033348,
+   "instances": 510,
+   "triangles": 775930,
+   "bytes": 25204520,
+   "geometryBytes": 16625564,
+   "imageBytes": 7591836,
    "replacedImages": 0
   },
   {
@@ -465,16 +466,16 @@
     -768.0
    ],
    "max": [
-    669.1000223461914,
+    667.8580973991275,
     119.86786959637745,
     -640.0
    ],
-   "instances": 1469,
-   "triangles": 524348,
-   "bytes": 16748916,
-   "geometryBytes": 12527628,
-   "imageBytes": 2896832,
-   "replacedImages": 19
+   "instances": 1264,
+   "triangles": 448182,
+   "bytes": 16995380,
+   "geometryBytes": 12479776,
+   "imageBytes": 3094448,
+   "replacedImages": 0
   },
   {
    "file": "houses.tiles/T_3_4_3.glb",
@@ -489,14 +490,14 @@
    "max": [
     640.4834003496912,
     53.701499999999996,
-    -512.0
+    -505.58197600587545
    ],
-   "instances": 764,
-   "triangles": 374719,
-   "bytes": 19410620,
-   "geometryBytes": 12634632,
-   "imageBytes": 4444888,
-   "replacedImages": 5
+   "instances": 920,
+   "triangles": 562612,
+   "bytes": 26486392,
+   "geometryBytes": 17804844,
+   "imageBytes": 6008040,
+   "replacedImages": 0
   },
   {
    "file": "houses.tiles/T_3_4_4.glb",
@@ -506,19 +507,19 @@
    "min": [
     495.69063238346064,
     18.087056403970784,
-    -525.8831607935019
+    -524.8853903855032
    ],
    "max": [
     640.022599861145,
     127.37770053212502,
     -384.0
    ],
-   "instances": 1592,
-   "triangles": 785809,
-   "bytes": 26999032,
-   "geometryBytes": 18973760,
-   "imageBytes": 5528080,
-   "replacedImages": 19
+   "instances": 1443,
+   "triangles": 601581,
+   "bytes": 21711904,
+   "geometryBytes": 13962956,
+   "imageBytes": 5353804,
+   "replacedImages": 0
   },
   {
    "file": "houses.tiles/T_3_4_6.glb",
@@ -526,21 +527,21 @@
    "i": 4,
    "j": 6,
    "min": [
-    512.0,
+    510.5790689834758,
     2.195539909362793,
-    -274.891990940094
+    -256.0
    ],
    "max": [
     667.0557779296226,
     74.86370145162641,
-    -128.0
+    -124.04387363710497
    ],
-   "instances": 1744,
-   "triangles": 413720,
-   "bytes": 19783280,
-   "geometryBytes": 14007596,
-   "imageBytes": 3584964,
-   "replacedImages": 4
+   "instances": 1697,
+   "triangles": 262033,
+   "bytes": 17720316,
+   "geometryBytes": 8642100,
+   "imageBytes": 6415048,
+   "replacedImages": 0
   },
   {
    "file": "houses.tiles/T_3_5_2.glb",
@@ -548,20 +549,20 @@
    "i": 5,
    "j": 2,
    "min": [
-    640.0,
-    20.5,
-    -818.2141013307561
+    638.8388376538086,
+    20.001841513452533,
+    -768.0
    ],
    "max": [
     768.0,
     318.29859006318276,
-    -640.0
+    -635.8345086620963
    ],
-   "instances": 913,
-   "triangles": 598496,
-   "bytes": 3741652,
-   "geometryBytes": 2233208,
-   "imageBytes": 978548,
+   "instances": 1048,
+   "triangles": 696882,
+   "bytes": 4998244,
+   "geometryBytes": 3256796,
+   "imageBytes": 1061824,
    "replacedImages": 0
   },
   {
@@ -572,19 +573,19 @@
    "min": [
     633.0519987487793,
     19.150204785905622,
-    -768.0170678490176
+    -658.6141003723144
    ],
    "max": [
-    774.607003499573,
+    768.0,
     598.1643519897461,
     -493.6983038085938
    ],
-   "instances": 283,
-   "triangles": 249687,
-   "bytes": 16200160,
-   "geometryBytes": 13118052,
-   "imageBytes": 2504956,
-   "replacedImages": 6
+   "instances": 202,
+   "triangles": 210769,
+   "bytes": 14496028,
+   "geometryBytes": 11995940,
+   "imageBytes": 2028824,
+   "replacedImages": 0
   },
   {
    "file": "houses.tiles/T_3_5_4.glb",
@@ -597,16 +598,16 @@
     -518.7994318490267
    ],
    "max": [
-    794.5857512760166,
+    768.0,
     279.3686208946569,
-    -301.4309880469483
+    -371.3222798057255
    ],
-   "instances": 1015,
-   "triangles": 713037,
-   "bytes": 29083532,
-   "geometryBytes": 17940780,
-   "imageBytes": 9262652,
-   "replacedImages": 11
+   "instances": 731,
+   "triangles": 453421,
+   "bytes": 14903532,
+   "geometryBytes": 8914696,
+   "imageBytes": 4742076,
+   "replacedImages": 0
   },
   {
    "file": "houses.tiles/T_3_5_6.glb",
@@ -614,43 +615,21 @@
    "i": 5,
    "j": 6,
    "min": [
-    640.0,
-    14.552772260105943,
-    -289.4314799887818
+    631.414053368986,
+    0.9950399999999995,
+    -258.0338233269691
    ],
    "max": [
-    788.0760878227769,
+    775.4398494686899,
     57.822353711734145,
-    -128.0
+    -127.67995297338445
    ],
-   "instances": 2206,
-   "triangles": 1086584,
-   "bytes": 34554184,
-   "geometryBytes": 21170584,
-   "imageBytes": 9259616,
-   "replacedImages": 13
-  },
-  {
-   "file": "houses.tiles/T_3_5_7.glb",
-   "level": 3,
-   "i": 5,
-   "j": 7,
-   "min": [
-    640.0,
-    -0.004284387067070128,
-    -162.28531242900124
-   ],
-   "max": [
-    787.0066705367035,
-    67.60640019342567,
-    1.5009141763704896
-   ],
-   "instances": 1181,
-   "triangles": 610467,
-   "bytes": 28756900,
-   "geometryBytes": 17709456,
-   "imageBytes": 8669316,
-   "replacedImages": 15
+   "instances": 2149,
+   "triangles": 867417,
+   "bytes": 28351012,
+   "geometryBytes": 17770436,
+   "imageBytes": 6391760,
+   "replacedImages": 0
   },
   {
    "file": "houses.tiles/T_3_6_4.glb",
@@ -658,20 +637,20 @@
    "i": 6,
    "j": 4,
    "min": [
-    768.0,
-    20.04999859319599,
-    -512.0
+    762.6329912161988,
+    17.06367604421655,
+    -512.0396119530518
    ],
    "max": [
     896.0,
     46.2700014540257,
-    -384.0
+    -301.4309880469483
    ],
-   "instances": 258,
-   "triangles": 74733,
-   "bytes": 4037260,
-   "geometryBytes": 2431560,
-   "imageBytes": 1167276,
+   "instances": 678,
+   "triangles": 447953,
+   "bytes": 24591304,
+   "geometryBytes": 14802460,
+   "imageBytes": 8338672,
    "replacedImages": 0
   },
   {
@@ -682,19 +661,19 @@
    "min": [
     768.0,
     11.61001116189891,
-    -289.8393963902535
+    -259.55096647474227
    ],
    "max": [
     938.7064420474627,
-    43.931956207918546,
+    37.766493698129345,
     -128.0
    ],
-   "instances": 1408,
-   "triangles": 1132960,
-   "bytes": 18390720,
-   "geometryBytes": 12765568,
-   "imageBytes": 3651304,
-   "replacedImages": 1
+   "instances": 845,
+   "triangles": 880272,
+   "bytes": 11909460,
+   "geometryBytes": 7579224,
+   "imageBytes": 3150732,
+   "replacedImages": 0
   },
   {
    "file": "houses.tiles/T_3_6_7.glb",
@@ -707,16 +686,16 @@
     -131.53793015289307
    ],
    "max": [
-    946.5519910123829,
-    72.81234172999008,
+    902.0599310165243,
+    72.81233933645441,
     0.20247674082210576
    ],
-   "instances": 1217,
-   "triangles": 1063838,
-   "bytes": 30980688,
-   "geometryBytes": 19123644,
-   "imageBytes": 10097808,
-   "replacedImages": 17
+   "instances": 1045,
+   "triangles": 993172,
+   "bytes": 31026640,
+   "geometryBytes": 18473924,
+   "imageBytes": 10644012,
+   "replacedImages": 0
   },
   {
    "file": "houses.tiles/T_3_7_4.glb",
@@ -735,7 +714,7 @@
    ],
    "instances": 10,
    "triangles": 49619,
-   "bytes": 1736940,
+   "bytes": 1737820,
    "geometryBytes": 1545176,
    "imageBytes": 168604,
    "replacedImages": 0
@@ -746,21 +725,21 @@
    "i": 7,
    "j": 5,
    "min": [
-    896.0,
+    774.5926401977539,
     14.998000144958496,
     -384.0
    ],
    "max": [
-    1023.0,
+    1024.0333598022462,
     117.0273065452944,
     -256.0
    ],
-   "instances": 518,
-   "triangles": 757363,
-   "bytes": 24914044,
-   "geometryBytes": 20107796,
-   "imageBytes": 4076048,
-   "replacedImages": 32
+   "instances": 999,
+   "triangles": 887519,
+   "bytes": 28350476,
+   "geometryBytes": 22444580,
+   "imageBytes": 4536988,
+   "replacedImages": 0
   },
   {
    "file": "houses.tiles/T_3_7_6.glb",
@@ -768,43 +747,21 @@
    "i": 7,
    "j": 6,
    "min": [
-    896.0,
+    894.3350689834758,
     0.0,
-    -274.1676695936227
+    -256.0
    ],
    "max": [
-    1029.0558884833977,
-    44.73382734395955,
-    -128.0
+    1029.0558888826436,
+    44.73382634694996,
+    -127.25126513628123
    ],
-   "instances": 320,
-   "triangles": 352981,
-   "bytes": 12318024,
-   "geometryBytes": 8536096,
-   "imageBytes": 3263220,
-   "replacedImages": 1
-  },
-  {
-   "file": "houses.tiles/T_3_7_7.glb",
-   "level": 3,
-   "i": 7,
-   "j": 7,
-   "min": [
-    896.0,
-    0.0,
-    -140.68366210359417
-   ],
-   "max": [
-    1031.8949310165242,
-    47.37332841025354,
-    2.4700116925810143
-   ],
-   "instances": 663,
-   "triangles": 883498,
-   "bytes": 34161172,
-   "geometryBytes": 24094596,
-   "imageBytes": 8937124,
-   "replacedImages": 2
+   "instances": 390,
+   "triangles": 468492,
+   "bytes": 18630604,
+   "geometryBytes": 13639268,
+   "imageBytes": 4336960,
+   "replacedImages": 0
   },
   {
    "file": "houses.tiles/T_4_0_4.glb",
@@ -814,19 +771,19 @@
    "min": [
     0.0,
     19.106518374515733,
-    -794.4879164661336
+    -768.0
    ],
    "max": [
     86.42332249438219,
     114.75865794670706,
-    -704.0
+    -687.5304772998079
    ],
-   "instances": 488,
-   "triangles": 389684,
-   "bytes": 14103104,
-   "geometryBytes": 6323396,
-   "imageBytes": 6240804,
-   "replacedImages": 53
+   "instances": 1135,
+   "triangles": 1156718,
+   "bytes": 34641500,
+   "geometryBytes": 14620400,
+   "imageBytes": 16985596,
+   "replacedImages": 0
   },
   {
    "file": "houses.tiles/T_4_0_5.glb",
@@ -835,20 +792,20 @@
    "j": 5,
    "min": [
     0.0,
-    19.596547520515244,
-    -752.2009726572338
+    19.605228926934487,
+    -722.2228618981881
    ],
    "max": [
     73.54531410471702,
     92.47810947403663,
     -640.0
    ],
-   "instances": 1137,
-   "triangles": 1293684,
-   "bytes": 27563428,
-   "geometryBytes": 14811240,
-   "imageBytes": 10339556,
-   "replacedImages": 79
+   "instances": 510,
+   "triangles": 538422,
+   "bytes": 17892436,
+   "geometryBytes": 9423236,
+   "imageBytes": 7312620,
+   "replacedImages": 0
   },
   {
    "file": "houses.tiles/T_4_0_8.glb",
@@ -856,20 +813,20 @@
    "i": 0,
    "j": 8,
    "min": [
-    0.0,
+    -35.09869623552804,
     19.477928489118984,
     -538.8873038773152
    ],
    "max": [
     64.0,
-    48.446701736525,
-    -448.0
+    62.42395162328941,
+    -442.0003036573871
    ],
-   "instances": 99,
-   "triangles": 60564,
-   "bytes": 2739184,
-   "geometryBytes": 1043672,
-   "imageBytes": 1355420,
+   "instances": 192,
+   "triangles": 184825,
+   "bytes": 6271028,
+   "geometryBytes": 2954092,
+   "imageBytes": 2788092,
    "replacedImages": 0
   },
   {
@@ -878,20 +835,64 @@
    "i": 0,
    "j": 9,
    "min": [
-    -35.09869623552804,
+    0.0,
     8.35587,
-    -477.7458036844603
+    -455.7391449961245
    ],
    "max": [
     64.0,
-    62.42395162328941,
-    -384.0
+    39.40306964741441,
+    -381.1682504769105
    ],
-   "instances": 421,
-   "triangles": 378788,
-   "bytes": 15747528,
-   "geometryBytes": 8735400,
-   "imageBytes": 6011164,
+   "instances": 359,
+   "triangles": 298241,
+   "bytes": 16167488,
+   "geometryBytes": 8556048,
+   "imageBytes": 6687084,
+   "replacedImages": 0
+  },
+  {
+   "file": "houses.tiles/T_4_0_10.glb",
+   "level": 4,
+   "i": 0,
+   "j": 10,
+   "min": [
+    0.0,
+    15.894752112495844,
+    -395.9167802512914
+   ],
+   "max": [
+    64.0,
+    42.79168316475229,
+    -320.0
+   ],
+   "instances": 388,
+   "triangles": 306584,
+   "bytes": 14145872,
+   "geometryBytes": 7544352,
+   "imageBytes": 5611644,
+   "replacedImages": 0
+  },
+  {
+   "file": "houses.tiles/T_4_0_11.glb",
+   "level": 4,
+   "i": 0,
+   "j": 11,
+   "min": [
+    -1.9692141122273572,
+    17.35099983215332,
+    -326.2553068550006
+   ],
+   "max": [
+    65.30364540670571,
+    74.84606459210849,
+    -250.31387284791413
+   ],
+   "instances": 169,
+   "triangles": 106726,
+   "bytes": 4619672,
+   "geometryBytes": 2748660,
+   "imageBytes": 1518820,
    "replacedImages": 0
   },
   {
@@ -900,21 +901,21 @@
    "i": 0,
    "j": 12,
    "min": [
-    -1.3681411628395108,
     0.0,
-    -273.41039147114833
+    0.0,
+    -257.8542788696289
    ],
    "max": [
-    65.2417454067057,
-    74.84606459210849,
+    64.0,
+    42.451786216712854,
     -192.0
    ],
-   "instances": 161,
-   "triangles": 142718,
-   "bytes": 5288084,
-   "geometryBytes": 2868128,
-   "imageBytes": 2161716,
-   "replacedImages": 5
+   "instances": 100,
+   "triangles": 126772,
+   "bytes": 4319232,
+   "geometryBytes": 2163200,
+   "imageBytes": 1980964,
+   "replacedImages": 0
   },
   {
    "file": "houses.tiles/T_4_0_13.glb",
@@ -927,16 +928,16 @@
     -212.55684371097092
    ],
    "max": [
-    73.34844926370381,
-    44.7582317812463,
-    -128.0
+    75.5597004428625,
+    45.43280057220459,
+    -114.91280160070193
    ],
-   "instances": 145,
-   "triangles": 451899,
-   "bytes": 15128196,
-   "geometryBytes": 13739152,
-   "imageBytes": 1082120,
-   "replacedImages": 11
+   "instances": 558,
+   "triangles": 891334,
+   "bytes": 29541504,
+   "geometryBytes": 24742516,
+   "imageBytes": 3749496,
+   "replacedImages": 0
   },
   {
    "file": "houses.tiles/T_4_0_14.glb",
@@ -946,19 +947,19 @@
    "min": [
     0.0,
     15.79800033569336,
-    -144.221005206441
+    -133.37419901645893
    ],
    "max": [
-    75.5597004428625,
-    45.43280057220459,
-    -59.23188203460434
+    66.28310085139968,
+    67.29308576362024,
+    -50.731238282435186
    ],
-   "instances": 774,
-   "triangles": 835137,
-   "bytes": 24488304,
-   "geometryBytes": 18643500,
-   "imageBytes": 4262756,
-   "replacedImages": 8
+   "instances": 355,
+   "triangles": 401440,
+   "bytes": 10886892,
+   "geometryBytes": 7772448,
+   "imageBytes": 2217468,
+   "replacedImages": 0
   },
   {
    "file": "houses.tiles/T_4_0_15.glb",
@@ -968,19 +969,19 @@
    "min": [
     0.0,
     7.058000087738037,
-    -84.52922873755085
+    -64.0
    ],
    "max": [
     64.0,
-    67.29308575507531,
+    43.67790668386942,
     5.899968918760845
    ],
-   "instances": 57,
-   "triangles": 68703,
-   "bytes": 3362840,
-   "geometryBytes": 1891804,
-   "imageBytes": 1300756,
-   "replacedImages": 3
+   "instances": 54,
+   "triangles": 62559,
+   "bytes": 5583712,
+   "geometryBytes": 1741308,
+   "imageBytes": 3670672,
+   "replacedImages": 0
   },
   {
    "file": "houses.tiles/T_4_1_4.glb",
@@ -990,19 +991,19 @@
    "min": [
     43.53786820031949,
     19.612742933505746,
-    -802.7203593270842
+    -768.0
    ],
    "max": [
-    128.78183593328208,
-    76.8861157291045,
-    -704.0
+    128.0,
+    76.88611668272792,
+    -688.6682556509495
    ],
-   "instances": 402,
-   "triangles": 412070,
-   "bytes": 12810288,
-   "geometryBytes": 6564460,
-   "imageBytes": 5197916,
-   "replacedImages": 23
+   "instances": 505,
+   "triangles": 545318,
+   "bytes": 18147324,
+   "geometryBytes": 9615044,
+   "imageBytes": 7163496,
+   "replacedImages": 0
   },
   {
    "file": "houses.tiles/T_4_1_5.glb",
@@ -1011,20 +1012,20 @@
    "j": 5,
    "min": [
     43.53295403421198,
-    18.109407133436868,
-    -752.2233166607269
+    8.808402556238786,
+    -712.1405889710295
    ],
    "max": [
     128.0,
-    68.13651063631106,
-    -640.0
+    69.1093123960297,
+    -627.1197580307515
    ],
-   "instances": 295,
-   "triangles": 289222,
-   "bytes": 8969744,
-   "geometryBytes": 4959124,
-   "imageBytes": 3214972,
-   "replacedImages": 19
+   "instances": 477,
+   "triangles": 343462,
+   "bytes": 9456024,
+   "geometryBytes": 5322108,
+   "imageBytes": 2785816,
+   "replacedImages": 0
   },
   {
    "file": "houses.tiles/T_4_1_8.glb",
@@ -1032,21 +1033,21 @@
    "i": 1,
    "j": 8,
    "min": [
-    48.94871695314803,
-    18.234583941712025,
-    -546.257700782228
+    52.9082213395495,
+    19.0338762763477,
+    -514.1770501994012
    ],
    "max": [
-    142.10480009460449,
+    128.0,
     60.246077744642534,
     -448.0
    ],
-   "instances": 446,
-   "triangles": 153477,
-   "bytes": 12796504,
-   "geometryBytes": 4655904,
-   "imageBytes": 6520808,
-   "replacedImages": 4
+   "instances": 324,
+   "triangles": 104030,
+   "bytes": 9262340,
+   "geometryBytes": 3368228,
+   "imageBytes": 4638412,
+   "replacedImages": 0
   },
   {
    "file": "houses.tiles/T_4_1_9.glb",
@@ -1055,20 +1056,64 @@
    "j": 9,
    "min": [
     53.003299999999996,
-    20.4999989449886,
-    -460.6229960258189
+    20.5,
+    -449.74777504329677
    ],
    "max": [
     128.0,
     58.992500011920924,
     -384.0
    ],
-   "instances": 229,
-   "triangles": 119769,
-   "bytes": 7522296,
-   "geometryBytes": 4206408,
-   "imageBytes": 2951760,
-   "replacedImages": 2
+   "instances": 228,
+   "triangles": 109285,
+   "bytes": 6677940,
+   "geometryBytes": 3424304,
+   "imageBytes": 2872920,
+   "replacedImages": 0
+  },
+  {
+   "file": "houses.tiles/T_4_1_10.glb",
+   "level": 4,
+   "i": 1,
+   "j": 10,
+   "min": [
+    51.48250503248717,
+    19.973251407549302,
+    -384.0
+   ],
+   "max": [
+    147.42180410475956,
+    69.07628823913294,
+    -311.23149383350034
+   ],
+   "instances": 1705,
+   "triangles": 542218,
+   "bytes": 8908444,
+   "geometryBytes": 4301236,
+   "imageBytes": 2419984,
+   "replacedImages": 0
+  },
+  {
+   "file": "houses.tiles/T_4_1_11.glb",
+   "level": 4,
+   "i": 1,
+   "j": 11,
+   "min": [
+    54.919243175074605,
+    15.779999732971191,
+    -320.0
+   ],
+   "max": [
+    128.0,
+    39.32289430410574,
+    -255.8431810697485
+   ],
+   "instances": 438,
+   "triangles": 380660,
+   "bytes": 11884924,
+   "geometryBytes": 9867588,
+   "imageBytes": 1168708,
+   "replacedImages": 0
   },
   {
    "file": "houses.tiles/T_4_1_12.glb",
@@ -1076,20 +1121,20 @@
    "i": 1,
    "j": 12,
    "min": [
-    56.65959187316895,
+    57.52682881973624,
     1.5399999618530273,
-    -269.28270153298746
+    -258.17440559387205
    ],
    "max": [
-    134.61864540670572,
-    32.15525761519257,
-    -192.0
+    128.0,
+    36.67890038585545,
+    -188.55563910160183
    ],
-   "instances": 274,
-   "triangles": 191257,
-   "bytes": 9358452,
-   "geometryBytes": 7054944,
-   "imageBytes": 1734608,
+   "instances": 73,
+   "triangles": 42476,
+   "bytes": 3348288,
+   "geometryBytes": 1479284,
+   "imageBytes": 1603116,
    "replacedImages": 0
   },
   {
@@ -1100,19 +1145,19 @@
    "min": [
     64.0,
     0.0,
-    -203.52228128432728
+    -199.48024778325941
    ],
    "max": [
-    144.9491653382919,
-    51.81385383579278,
+    128.0,
+    48.68627993133545,
     -128.0
    ],
-   "instances": 182,
-   "triangles": 92860,
-   "bytes": 7551508,
-   "geometryBytes": 2863360,
-   "imageBytes": 4303084,
-   "replacedImages": 6
+   "instances": 104,
+   "triangles": 25217,
+   "bytes": 2618528,
+   "geometryBytes": 1048420,
+   "imageBytes": 1350272,
+   "replacedImages": 0
   },
   {
    "file": "houses.tiles/T_4_1_14.glb",
@@ -1129,12 +1174,12 @@
     61.80673775682084,
     -64.0
    ],
-   "instances": 357,
-   "triangles": 228975,
-   "bytes": 9544968,
-   "geometryBytes": 3772888,
-   "imageBytes": 5140176,
-   "replacedImages": 4
+   "instances": 366,
+   "triangles": 229189,
+   "bytes": 9872380,
+   "geometryBytes": 3768568,
+   "imageBytes": 5425236,
+   "replacedImages": 0
   },
   {
    "file": "houses.tiles/T_4_1_15.glb",
@@ -1153,54 +1198,10 @@
    ],
    "instances": 321,
    "triangles": 286734,
-   "bytes": 12993048,
+   "bytes": 13024912,
    "geometryBytes": 8545300,
-   "imageBytes": 3839764,
-   "replacedImages": 5
-  },
-  {
-   "file": "houses.tiles/T_4_2_6.glb",
-   "level": 4,
-   "i": 2,
-   "j": 6,
-   "min": [
-    86.42258524627184,
-    -3.787473563100477,
-    -690.3705457536537
-   ],
-   "max": [
-    192.0,
-    143.87549264445911,
-    -576.0
-   ],
-   "instances": 279,
-   "triangles": 134576,
-   "bytes": 16582908,
-   "geometryBytes": 3553380,
-   "imageBytes": 12271476,
-   "replacedImages": 6
-  },
-  {
-   "file": "houses.tiles/T_4_2_7.glb",
-   "level": 4,
-   "i": 2,
-   "j": 7,
-   "min": [
-    128.0,
-    15.332456735756246,
-    -598.3123028457853
-   ],
-   "max": [
-    203.19910089109308,
-    55.086400815409185,
-    -512.0
-   ],
-   "instances": 427,
-   "triangles": 551668,
-   "bytes": 6342964,
-   "geometryBytes": 5032576,
-   "imageBytes": 700352,
-   "replacedImages": 1
+   "imageBytes": 3842800,
+   "replacedImages": 0
   },
   {
    "file": "houses.tiles/T_4_2_10.glb",
@@ -1209,19 +1210,19 @@
    "j": 10,
    "min": [
     128.0,
-    15.180156735756288,
-    -409.14209800913915
+    20.307403457069398,
+    -384.0
    ],
    "max": [
     199.73203408748068,
-    54.934100815409145,
+    42.59814613115167,
     -320.0
    ],
-   "instances": 332,
-   "triangles": 566442,
-   "bytes": 8218024,
-   "geometryBytes": 6816092,
-   "imageBytes": 797656,
+   "instances": 21,
+   "triangles": 176292,
+   "bytes": 3341892,
+   "geometryBytes": 2831956,
+   "imageBytes": 448568,
    "replacedImages": 0
   },
   {
@@ -1230,20 +1231,20 @@
    "i": 2,
    "j": 11,
    "min": [
-    123.1833545932943,
+    0.059938964843752274,
     14.172035609224949,
     -333.761362991333
    ],
    "max": [
-    210.36328971075585,
+    256.06006103515625,
     39.31936912289802,
     -256.0
    ],
-   "instances": 662,
-   "triangles": 911083,
-   "bytes": 16347428,
-   "geometryBytes": 12965584,
-   "imageBytes": 2771788,
+   "instances": 767,
+   "triangles": 920819,
+   "bytes": 16981004,
+   "geometryBytes": 13097368,
+   "imageBytes": 2999672,
    "replacedImages": 0
   },
   {
@@ -1252,21 +1253,21 @@
    "i": 2,
    "j": 14,
    "min": [
-    125.97045080787362,
+    125.97045070276654,
     1.3172833397721662,
-    -141.88586494346654
+    -135.1124486120019
    ],
    "max": [
-    194.51639779190975,
+    194.21818265977734,
     38.55459956972903,
-    -64.0
+    -52.1726435212468
    ],
-   "instances": 600,
-   "triangles": 757636,
-   "bytes": 21863136,
-   "geometryBytes": 13923004,
-   "imageBytes": 6949108,
-   "replacedImages": 54
+   "instances": 666,
+   "triangles": 795766,
+   "bytes": 28054644,
+   "geometryBytes": 15717484,
+   "imageBytes": 11083668,
+   "replacedImages": 0
   },
   {
    "file": "houses.tiles/T_4_2_15.glb",
@@ -1276,63 +1277,19 @@
    "min": [
     128.0,
     19.416583555153597,
-    -77.79576484000197
+    -69.27306636113506
    ],
    "max": [
     204.61183543132995,
     46.841600680208195,
     0.0
    ],
-   "instances": 510,
-   "triangles": 465071,
-   "bytes": 15357144,
-   "geometryBytes": 13194656,
-   "imageBytes": 1175372,
-   "replacedImages": 1
-  },
-  {
-   "file": "houses.tiles/T_4_3_6.glb",
-   "level": 4,
-   "i": 3,
-   "j": 6,
-   "min": [
-    191.08099932207298,
-    -16.654255677490234,
-    -661.5559378576265
-   ],
-   "max": [
-    256.0,
-    82.62869567749024,
-    -576.0
-   ],
-   "instances": 131,
-   "triangles": 309623,
-   "bytes": 7355180,
-   "geometryBytes": 6586916,
-   "imageBytes": 565764,
+   "instances": 360,
+   "triangles": 358441,
+   "bytes": 15707932,
+   "geometryBytes": 10256940,
+   "imageBytes": 4700044,
    "replacedImages": 0
-  },
-  {
-   "file": "houses.tiles/T_4_3_7.glb",
-   "level": 4,
-   "i": 3,
-   "j": 7,
-   "min": [
-    184.65610940560563,
-    20.05680166662159,
-    -621.9625559452671
-   ],
-   "max": [
-    265.85958970675097,
-    116.59525348461308,
-    -512.0
-   ],
-   "instances": 103,
-   "triangles": 383654,
-   "bytes": 15104288,
-   "geometryBytes": 9886968,
-   "imageBytes": 4740004,
-   "replacedImages": 1
   },
   {
    "file": "houses.tiles/T_4_3_10.glb",
@@ -1346,37 +1303,15 @@
    ],
    "max": [
     256.5187005159807,
-    38.08895905878314,
+    39.930008985769625,
     -320.0
    ],
-   "instances": 143,
-   "triangles": 113776,
-   "bytes": 3934884,
-   "geometryBytes": 2882900,
-   "imageBytes": 871240,
-   "replacedImages": 2
-  },
-  {
-   "file": "houses.tiles/T_4_3_11.glb",
-   "level": 4,
-   "i": 3,
-   "j": 11,
-   "min": [
-    192.0,
-    15.468629573272207,
-    -334.46534599891186
-   ],
-   "max": [
-    266.65193101652414,
-    39.930008985769625,
-    -256.0
-   ],
-   "instances": 1105,
-   "triangles": 1283042,
-   "bytes": 33848472,
-   "geometryBytes": 25863224,
-   "imageBytes": 6066676,
-   "replacedImages": 8
+   "instances": 169,
+   "triangles": 182998,
+   "bytes": 5595880,
+   "geometryBytes": 4145020,
+   "imageBytes": 1227500,
+   "replacedImages": 0
   },
   {
    "file": "houses.tiles/T_4_3_14.glb",
@@ -1386,19 +1321,19 @@
    "min": [
     183.2715216763958,
     16.35099983215332,
-    -135.36868716127583
+    -135.14396305890145
    ],
    "max": [
     256.0,
-    45.686743902371006,
-    -64.0
+    45.6867434953766,
+    -53.6602805126866
    ],
-   "instances": 290,
-   "triangles": 342435,
-   "bytes": 10300380,
-   "geometryBytes": 7557808,
-   "imageBytes": 2064176,
-   "replacedImages": 11
+   "instances": 348,
+   "triangles": 234473,
+   "bytes": 10614816,
+   "geometryBytes": 5120864,
+   "imageBytes": 4630456,
+   "replacedImages": 0
   },
   {
    "file": "houses.tiles/T_4_3_15.glb",
@@ -1408,19 +1343,19 @@
    "min": [
     184.28068499280025,
     11.62399959564209,
-    -76.05056541573161
+    -64.43071859248396
    ],
    "max": [
     256.0,
     197.3930622091619,
     0.0
    ],
-   "instances": 410,
-   "triangles": 327294,
-   "bytes": 10723156,
-   "geometryBytes": 8703880,
-   "imageBytes": 1336160,
-   "replacedImages": 4
+   "instances": 357,
+   "triangles": 291393,
+   "bytes": 13535704,
+   "geometryBytes": 8392780,
+   "imageBytes": 4524828,
+   "replacedImages": 0
   },
   {
    "file": "houses.tiles/T_4_4_10.glb",
@@ -1434,15 +1369,15 @@
    ],
    "max": [
     320.0,
-    44.86821808561627,
+    44.868216196212146,
     -309.63513478145165
    ],
-   "instances": 1089,
-   "triangles": 821514,
-   "bytes": 14470952,
-   "geometryBytes": 9250848,
-   "imageBytes": 3108492,
-   "replacedImages": 26
+   "instances": 1164,
+   "triangles": 942970,
+   "bytes": 15775216,
+   "geometryBytes": 9671272,
+   "imageBytes": 3833736,
+   "replacedImages": 0
   },
   {
    "file": "houses.tiles/T_4_4_12.glb",
@@ -1452,19 +1387,19 @@
    "min": [
     252.9992558918302,
     19.9847502532959,
-    -272.0234568211109
+    -265.76373442087964
    ],
    "max": [
-    344.52042345366476,
+    320.0,
     50.3911497467041,
     -170.85499429725076
    ],
-   "instances": 270,
-   "triangles": 148511,
-   "bytes": 7571876,
-   "geometryBytes": 3662708,
-   "imageBytes": 3331280,
-   "replacedImages": 6
+   "instances": 113,
+   "triangles": 30566,
+   "bytes": 2476324,
+   "geometryBytes": 961764,
+   "imageBytes": 1278616,
+   "replacedImages": 0
   },
   {
    "file": "houses.tiles/T_4_4_13.glb",
@@ -1483,9 +1418,9 @@
    ],
    "instances": 410,
    "triangles": 391542,
-   "bytes": 16049396,
+   "bytes": 18605276,
    "geometryBytes": 13434872,
-   "imageBytes": 1460500,
+   "imageBytes": 3978112,
    "replacedImages": 0
   },
   {
@@ -1501,14 +1436,14 @@
    "max": [
     322.66470890496385,
     42.045594399642944,
-    -60.18492463034684
+    -55.9065425353272
    ],
-   "instances": 319,
-   "triangles": 96686,
-   "bytes": 4455312,
-   "geometryBytes": 2922200,
-   "imageBytes": 873376,
-   "replacedImages": 1
+   "instances": 429,
+   "triangles": 240996,
+   "bytes": 13198444,
+   "geometryBytes": 7568012,
+   "imageBytes": 4709668,
+   "replacedImages": 0
   },
   {
    "file": "houses.tiles/T_4_4_15.glb",
@@ -1518,19 +1453,19 @@
    "min": [
     250.055784073696,
     18.890616172905432,
-    -82.94506255724674
+    -64.0
    ],
    "max": [
-    322.4896710212274,
+    320.2043160008602,
     35.57400824390427,
     0.0
    ],
-   "instances": 576,
-   "triangles": 703260,
-   "bytes": 26715524,
-   "geometryBytes": 19470584,
-   "imageBytes": 6427084,
-   "replacedImages": 1
+   "instances": 461,
+   "triangles": 509966,
+   "bytes": 28278884,
+   "geometryBytes": 13306516,
+   "imageBytes": 14344380,
+   "replacedImages": 0
   },
   {
    "file": "houses.tiles/T_4_5_10.glb",
@@ -1549,7 +1484,7 @@
    ],
    "instances": 1,
    "triangles": 8192,
-   "bytes": 168596,
+   "bytes": 168744,
    "geometryBytes": 167452,
    "imageBytes": 0,
    "replacedImages": 0
@@ -1560,20 +1495,20 @@
    "i": 5,
    "j": 11,
    "min": [
-    256.0598089648438,
+    313.88706898347584,
     0.0,
-    -330.81416437682725
+    -320.0
    ],
    "max": [
-    512.0599310351563,
-    27.035522504788002,
-    -256.0
+    384.0,
+    24.958574993350915,
+    -254.99987726706675
    ],
-   "instances": 82,
-   "triangles": 104916,
-   "bytes": 4624312,
-   "geometryBytes": 3715768,
-   "imageBytes": 748680,
+   "instances": 108,
+   "triangles": 88720,
+   "bytes": 3529944,
+   "geometryBytes": 2334392,
+   "imageBytes": 1011324,
    "replacedImages": 0
   },
   {
@@ -1582,21 +1517,21 @@
    "i": 5,
    "j": 12,
    "min": [
-    320.0,
+    296.3203920130656,
     4.552999973297119,
-    -272.4490051898975
+    -256.0
    ],
    "max": [
-    393.9335904180043,
+    384.0,
     45.39680018202889,
     -191.66129169200724
    ],
-   "instances": 133,
-   "triangles": 114524,
-   "bytes": 5665192,
-   "geometryBytes": 3524724,
-   "imageBytes": 1898632,
-   "replacedImages": 3
+   "instances": 188,
+   "triangles": 97333,
+   "bytes": 6337644,
+   "geometryBytes": 3063452,
+   "imageBytes": 2854456,
+   "replacedImages": 0
   },
   {
    "file": "houses.tiles/T_4_5_13.glb",
@@ -1606,19 +1541,19 @@
    "min": [
     320.0,
     20.31201527553663,
-    -210.7722412079557
+    -195.72195
    ],
    "max": [
-    402.6843507181954,
+    388.4769899958277,
     45.95760057220459,
     -128.0
    ],
-   "instances": 869,
-   "triangles": 856894,
-   "bytes": 27248796,
-   "geometryBytes": 19592968,
-   "imageBytes": 6396924,
-   "replacedImages": 54
+   "instances": 634,
+   "triangles": 735425,
+   "bytes": 23313684,
+   "geometryBytes": 15963776,
+   "imageBytes": 6395184,
+   "replacedImages": 0
   },
   {
    "file": "houses.tiles/T_4_5_14.glb",
@@ -1631,15 +1566,15 @@
     -128.0
    ],
    "max": [
-    391.47722561685384,
+    384.0,
     40.36024021133423,
-    -64.0
+    -51.71410484764972
    ],
-   "instances": 103,
-   "triangles": 230141,
-   "bytes": 10262356,
-   "geometryBytes": 7786708,
-   "imageBytes": 2255980,
+   "instances": 137,
+   "triangles": 140929,
+   "bytes": 8094084,
+   "geometryBytes": 3851424,
+   "imageBytes": 3845224,
    "replacedImages": 0
   },
   {
@@ -1648,21 +1583,21 @@
    "i": 5,
    "j": 15,
    "min": [
-    320.0,
-    16.443478060914508,
-    -80.89321986829144
+    318.7484976258439,
+    16.44347861006643,
+    -74.85013074304352
    ],
    "max": [
     390.7170076293945,
-    40.15382612378138,
-    12.798881644982144
+    40.153826116609864,
+    12.792497595083933
    ],
-   "instances": 692,
-   "triangles": 303640,
-   "bytes": 12151560,
-   "geometryBytes": 6250748,
-   "imageBytes": 4775772,
-   "replacedImages": 2
+   "instances": 629,
+   "triangles": 296717,
+   "bytes": 9459524,
+   "geometryBytes": 6130408,
+   "imageBytes": 2323896,
+   "replacedImages": 0
   },
   {
    "file": "houses.tiles/T_4_6_10.glb",
@@ -1671,19 +1606,19 @@
    "j": 10,
    "min": [
     371.0259004814357,
-    20.5,
-    -398.1122126865994
+    19.036049203324318,
+    -384.0
    ],
    "max": [
     448.0,
-    135.37195253537533,
-    -320.0
+    129.49179627794481,
+    -301.4003766720711
    ],
-   "instances": 5,
-   "triangles": 130510,
-   "bytes": 5039924,
-   "geometryBytes": 4899280,
-   "imageBytes": 125420,
+   "instances": 21,
+   "triangles": 167045,
+   "bytes": 7494104,
+   "geometryBytes": 6954028,
+   "imageBytes": 449192,
    "replacedImages": 0
   },
   {
@@ -1692,20 +1627,20 @@
    "i": 6,
    "j": 11,
    "min": [
-    384.0,
-    19.036049203324318,
-    -351.4581236445433
+    256.0598089648438,
+    20.38351691605834,
+    -320.0
    ],
    "max": [
-    460.3039310165242,
+    512.0599310351563,
     26.8530675825402,
-    -256.0
+    -253.3399629473521
    ],
-   "instances": 108,
-   "triangles": 31828,
-   "bytes": 3132336,
-   "geometryBytes": 920836,
-   "imageBytes": 1853132,
+   "instances": 176,
+   "triangles": 60254,
+   "bytes": 4519028,
+   "geometryBytes": 1674696,
+   "imageBytes": 2378032,
    "replacedImages": 0
   },
   {
@@ -1714,21 +1649,21 @@
    "i": 6,
    "j": 12,
    "min": [
-    384.0,
+    372.42612926804077,
     12.706999778747559,
-    -269.4424459348515
+    -256.0
    ],
    "max": [
-    460.52232999906715,
+    448.5195901397853,
     33.387334844188146,
     -192.0
    ],
-   "instances": 199,
-   "triangles": 80257,
-   "bytes": 5784932,
-   "geometryBytes": 2243268,
-   "imageBytes": 3159092,
-   "replacedImages": 1
+   "instances": 189,
+   "triangles": 113786,
+   "bytes": 8388564,
+   "geometryBytes": 3441072,
+   "imageBytes": 4526348,
+   "replacedImages": 0
   },
   {
    "file": "houses.tiles/T_4_6_13.glb",
@@ -1736,21 +1671,21 @@
    "i": 6,
    "j": 13,
    "min": [
-    384.0,
+    372.2242951069827,
     3.296999931335449,
-    -208.4283845569077
+    -192.0
    ],
    "max": [
-    459.0576346921529,
-    40.12265931743512,
+    449.9286522968222,
+    40.122660755797924,
     -128.0
    ],
-   "instances": 492,
-   "triangles": 670483,
-   "bytes": 21528540,
-   "geometryBytes": 15785716,
-   "imageBytes": 4779280,
-   "replacedImages": 8
+   "instances": 565,
+   "triangles": 521409,
+   "bytes": 16026832,
+   "geometryBytes": 10869184,
+   "imageBytes": 4011136,
+   "replacedImages": 0
   },
   {
    "file": "houses.tiles/T_4_6_14.glb",
@@ -1758,20 +1693,20 @@
    "i": 6,
    "j": 14,
    "min": [
-    378.2959101594774,
+    373.88787556250725,
     11.694999694824219,
-    -138.514376990063
+    -130.51027918295716
    ],
    "max": [
-    453.12602191905984,
+    448.0,
     35.584959659793974,
     -64.0
    ],
-   "instances": 285,
-   "triangles": 177639,
-   "bytes": 9054760,
-   "geometryBytes": 5814588,
-   "imageBytes": 2722992,
+   "instances": 299,
+   "triangles": 307798,
+   "bytes": 15098192,
+   "geometryBytes": 11179172,
+   "imageBytes": 3369300,
    "replacedImages": 0
   },
   {
@@ -1785,16 +1720,16 @@
     -66.89753637761923
    ],
    "max": [
-    460.8930757286206,
+    455.65643148198285,
     41.704740203857426,
     0.0
    ],
-   "instances": 171,
-   "triangles": 92306,
-   "bytes": 9452716,
-   "geometryBytes": 4647804,
-   "imageBytes": 4371168,
-   "replacedImages": 3
+   "instances": 143,
+   "triangles": 64318,
+   "bytes": 6973356,
+   "geometryBytes": 3456824,
+   "imageBytes": 3172452,
+   "replacedImages": 0
   },
   {
    "file": "houses.tiles/T_4_7_10.glb",
@@ -1813,7 +1748,7 @@
    ],
    "instances": 250,
    "triangles": 127930,
-   "bytes": 2484276,
+   "bytes": 2506588,
    "geometryBytes": 1818020,
    "imageBytes": 197932,
    "replacedImages": 0
@@ -1824,21 +1759,21 @@
    "i": 7,
    "j": 11,
    "min": [
-    448.0,
-    15.704003053997546,
+    442.68103244122415,
+    19.681169734667193,
     -328.614248765458
    ],
    "max": [
-    522.4810847091351,
+    512.0,
     32.98143981321787,
     -256.0
    ],
-   "instances": 300,
-   "triangles": 644528,
-   "bytes": 28226868,
-   "geometryBytes": 26508704,
-   "imageBytes": 1190136,
-   "replacedImages": 1
+   "instances": 276,
+   "triangles": 603416,
+   "bytes": 28135300,
+   "geometryBytes": 25308248,
+   "imageBytes": 2361172,
+   "replacedImages": 0
   },
   {
    "file": "houses.tiles/T_4_7_12.glb",
@@ -1846,43 +1781,21 @@
    "i": 7,
    "j": 12,
    "min": [
-    448.0,
+    445.56942377997825,
     12.590054795961578,
-    -274.11756684505207
+    -271.3411522728809
    ],
    "max": [
-    528.7695762200217,
+    512.0,
     74.64710210327134,
-    -192.0
+    -182.3288365229258
    ],
-   "instances": 77,
-   "triangles": 85107,
-   "bytes": 4442112,
-   "geometryBytes": 3096124,
-   "imageBytes": 1155148,
+   "instances": 136,
+   "triangles": 96080,
+   "bytes": 6510756,
+   "geometryBytes": 3511464,
+   "imageBytes": 2704492,
    "replacedImages": 0
-  },
-  {
-   "file": "houses.tiles/T_4_7_13.glb",
-   "level": 4,
-   "i": 7,
-   "j": 13,
-   "min": [
-    412.3308449628363,
-    1.034000039100647,
-    -212.25036268937072
-   ],
-   "max": [
-    600.0720491140229,
-    234.8232502614967,
-    -89.61316285545976
-   ],
-   "instances": 1730,
-   "triangles": 1001925,
-   "bytes": 25861408,
-   "geometryBytes": 16190536,
-   "imageBytes": 7875640,
-   "replacedImages": 15
   },
   {
    "file": "houses.tiles/T_4_7_14.glb",
@@ -1892,19 +1805,19 @@
    "min": [
     443.37056652917545,
     12.519000053405762,
-    -151.34841136475782
+    -128.0
    ],
    "max": [
-    517.6147465371072,
+    531.5173165253548,
     54.92198786475601,
-    -64.0
+    -34.91874175453196
    ],
-   "instances": 256,
-   "triangles": 292066,
-   "bytes": 12850324,
-   "geometryBytes": 8270940,
-   "imageBytes": 4061356,
-   "replacedImages": 2
+   "instances": 224,
+   "triangles": 248389,
+   "bytes": 8633360,
+   "geometryBytes": 5883084,
+   "imageBytes": 2406116,
+   "replacedImages": 0
   },
   {
    "file": "houses.tiles/T_4_7_15.glb",
@@ -1912,21 +1825,21 @@
    "i": 7,
    "j": 15,
    "min": [
-    448.0,
-    19.642862205006573,
-    -102.0306059848246
+    438.38020392684933,
+    20.050548781333426,
+    -64.0
    ],
    "max": [
-    531.5173165253548,
-    52.75522516228132,
+    516.8360977227057,
+    47.24979121992984,
     0.0
    ],
-   "instances": 345,
-   "triangles": 427048,
-   "bytes": 15696676,
-   "geometryBytes": 11061452,
-   "imageBytes": 4141756,
-   "replacedImages": 4
+   "instances": 238,
+   "triangles": 282771,
+   "bytes": 19161888,
+   "geometryBytes": 9259780,
+   "imageBytes": 9425248,
+   "replacedImages": 0
   },
   {
    "file": "houses.tiles/T_4_8_10.glb",
@@ -1945,10 +1858,10 @@
    ],
    "instances": 258,
    "triangles": 48706,
-   "bytes": 1207836,
+   "bytes": 1485972,
    "geometryBytes": 524040,
-   "imageBytes": 736,
-   "replacedImages": 12
+   "imageBytes": 254072,
+   "replacedImages": 0
   },
   {
    "file": "houses.tiles/T_4_8_11.glb",
@@ -1956,21 +1869,21 @@
    "i": 8,
    "j": 11,
    "min": [
-    512.0,
-    18.68205997423172,
+    505.27542486531485,
+    15.704003114774315,
     -330.38619412512475
    ],
    "max": [
-    602.033,
+    576.0,
     46.56337505836487,
-    -256.0
+    -243.6014346825247
    ],
-   "instances": 568,
-   "triangles": 1178699,
-   "bytes": 33044748,
-   "geometryBytes": 24927484,
-   "imageBytes": 6982428,
-   "replacedImages": 7
+   "instances": 547,
+   "triangles": 671142,
+   "bytes": 30216412,
+   "geometryBytes": 19277636,
+   "imageBytes": 9723440,
+   "replacedImages": 0
   },
   {
    "file": "houses.tiles/T_4_8_14.glb",
@@ -1979,20 +1892,20 @@
    "j": 14,
    "min": [
     512.0,
-    15.808854975173546,
-    -142.23974066687495
+    13.247216222394504,
+    -128.0
    ],
    "max": [
-    587.051053014503,
-    40.07786320688213,
-    -61.000387768379866
+    576.0,
+    36.178799999999995,
+    -61.886669708979795
    ],
-   "instances": 751,
-   "triangles": 328914,
-   "bytes": 11246176,
-   "geometryBytes": 7315104,
-   "imageBytes": 2517732,
-   "replacedImages": 15
+   "instances": 606,
+   "triangles": 368843,
+   "bytes": 14977080,
+   "geometryBytes": 10125880,
+   "imageBytes": 3993688,
+   "replacedImages": 0
   },
   {
    "file": "houses.tiles/T_4_8_15.glb",
@@ -2001,20 +1914,20 @@
    "j": 15,
    "min": [
     512.0,
-    13.247216222394504,
-    -75.66235630343543
+    16.592614103540257,
+    -64.0
    ],
    "max": [
-    590.6059886474609,
+    576.0,
     38.880818925272216,
     0.0
    ],
-   "instances": 673,
-   "triangles": 585161,
-   "bytes": 28453220,
-   "geometryBytes": 21121448,
-   "imageBytes": 5761344,
-   "replacedImages": 22
+   "instances": 396,
+   "triangles": 363452,
+   "bytes": 21305360,
+   "geometryBytes": 15246636,
+   "imageBytes": 4987804,
+   "replacedImages": 0
   },
   {
    "file": "houses.tiles/T_4_9_10.glb",
@@ -2022,21 +1935,21 @@
    "i": 9,
    "j": 10,
    "min": [
-    576.0,
+    575.6898243704813,
     20.340045982757307,
     -386.7122121452011
    ],
    "max": [
-    655.3687307992006,
-    35.648736430144915,
-    -320.0
+    640.0,
+    35.96517111940429,
+    -301.3598434635447
    ],
-   "instances": 371,
-   "triangles": 156129,
-   "bytes": 7271416,
-   "geometryBytes": 4437160,
-   "imageBytes": 2421364,
-   "replacedImages": 2
+   "instances": 711,
+   "triangles": 475278,
+   "bytes": 15218956,
+   "geometryBytes": 9439808,
+   "imageBytes": 4396432,
+   "replacedImages": 0
   },
   {
    "file": "houses.tiles/T_4_9_11.glb",
@@ -2046,19 +1959,19 @@
    "min": [
     512.0592421264648,
     19.38543200108582,
-    -341.36015653645535
+    -320.0
    ],
    "max": [
     762.6347578735351,
     36.91657922737882,
     -256.0
    ],
-   "instances": 1312,
-   "triangles": 1006090,
-   "bytes": 32247072,
-   "geometryBytes": 20203916,
-   "imageBytes": 9612456,
-   "replacedImages": 16
+   "instances": 991,
+   "triangles": 1183163,
+   "bytes": 30262392,
+   "geometryBytes": 20572704,
+   "imageBytes": 8044912,
+   "replacedImages": 0
   },
   {
    "file": "houses.tiles/T_4_9_14.glb",
@@ -2066,20 +1979,20 @@
    "i": 9,
    "j": 14,
    "min": [
-    576.0,
-    20.280000686645508,
+    574.1605369081129,
+    19.299849245987563,
     -128.0
    ],
    "max": [
-    655.4370016229807,
+    640.0,
     42.4181,
-    -64.0
+    -59.220242535327195
    ],
-   "instances": 249,
-   "triangles": 164150,
-   "bytes": 4246420,
-   "geometryBytes": 3520036,
-   "imageBytes": 542136,
+   "instances": 339,
+   "triangles": 330747,
+   "bytes": 12662404,
+   "geometryBytes": 9398152,
+   "imageBytes": 2625564,
    "replacedImages": 0
   },
   {
@@ -2088,21 +2001,21 @@
    "i": 9,
    "j": 15,
    "min": [
-    576.0,
+    574.5229936985211,
     18.86771505880156,
-    -86.25876255724674
+    -64.0
    ],
    "max": [
-    659.4705658882584,
-    64.49109694293342,
+    640.0,
+    64.48109660135799,
     0.0
    ],
    "instances": 392,
-   "triangles": 650360,
-   "bytes": 27806756,
-   "geometryBytes": 19762100,
-   "imageBytes": 7412316,
-   "replacedImages": 1
+   "triangles": 371245,
+   "bytes": 21819156,
+   "geometryBytes": 13860068,
+   "imageBytes": 7150840,
+   "replacedImages": 0
   },
   {
    "file": "houses.tiles/T_4_10_10.glb",
@@ -2111,20 +2024,20 @@
    "j": 10,
    "min": [
     627.6362867372122,
-    20.3715,
-    -413.411
+    20.419862037989787,
+    -400.7405473767289
    ],
    "max": [
-    732.005,
-    43.85640106451577,
-    -320.0
+    704.0,
+    43.17867600917476,
+    -301.39459822578095
    ],
-   "instances": 192,
-   "triangles": 302520,
-   "bytes": 11975416,
-   "geometryBytes": 9913092,
-   "imageBytes": 1643900,
-   "replacedImages": 6
+   "instances": 257,
+   "triangles": 317286,
+   "bytes": 14094880,
+   "geometryBytes": 10842104,
+   "imageBytes": 2703144,
+   "replacedImages": 0
   },
   {
    "file": "houses.tiles/T_4_10_11.glb",
@@ -2132,21 +2045,65 @@
    "i": 10,
    "j": 11,
    "min": [
-    640.0,
-    19.462521573858297,
-    -351.40800266355143
+    629.533,
+    18.927904785905113,
+    -320.0
    ],
    "max": [
-    732.5989188150479,
-    41.173821056965366,
-    -256.0
+    704.0,
+    36.71575079248047,
+    -241.38851329804388
    ],
-   "instances": 485,
-   "triangles": 125290,
-   "bytes": 11814660,
-   "geometryBytes": 4462584,
-   "imageBytes": 6162124,
-   "replacedImages": 6
+   "instances": 285,
+   "triangles": 95171,
+   "bytes": 7472628,
+   "geometryBytes": 3391004,
+   "imageBytes": 3510792,
+   "replacedImages": 0
+  },
+  {
+   "file": "houses.tiles/T_4_10_14.glb",
+   "level": 4,
+   "i": 10,
+   "j": 14,
+   "min": [
+    624.4369983770193,
+    20.13220688528967,
+    -128.0
+   ],
+   "max": [
+    704.0,
+    42.4181,
+    -64.0
+   ],
+   "instances": 202,
+   "triangles": 120237,
+   "bytes": 5570808,
+   "geometryBytes": 4059892,
+   "imageBytes": 1109396,
+   "replacedImages": 0
+  },
+  {
+   "file": "houses.tiles/T_4_10_15.glb",
+   "level": 4,
+   "i": 10,
+   "j": 15,
+   "min": [
+    620.3241188803303,
+    10.444999694824219,
+    -69.86882174529298
+   ],
+   "max": [
+    704.0,
+    64.49109694293342,
+    0.0
+   ],
+   "instances": 230,
+   "triangles": 428463,
+   "bytes": 25762728,
+   "geometryBytes": 20085448,
+   "imageBytes": 5181924,
+   "replacedImages": 0
   },
   {
    "file": "houses.tiles/T_4_11_10.glb",
@@ -2154,21 +2111,21 @@
    "i": 11,
    "j": 10,
    "min": [
-    704.0,
-    20.022688402411692,
-    -411.96362468292284
+    682.005,
+    20.3715,
+    -413.411
    ],
    "max": [
-    788.4898233269691,
-    80.21807243235406,
+    768.0,
+    51.68857032470703,
     -320.0
    ],
-   "instances": 289,
-   "triangles": 174439,
-   "bytes": 6985696,
-   "geometryBytes": 5066692,
-   "imageBytes": 1474140,
-   "replacedImages": 1
+   "instances": 92,
+   "triangles": 57206,
+   "bytes": 3162320,
+   "geometryBytes": 1050396,
+   "imageBytes": 1835680,
+   "replacedImages": 0
   },
   {
    "file": "houses.tiles/T_4_11_11.glb",
@@ -2176,21 +2133,65 @@
    "i": 11,
    "j": 11,
    "min": [
-    704.0,
-    18.999635015029906,
-    -341.168420376565
+    693.9563766730308,
+    17.421156821628177,
+    -330.8070516078689
    ],
    "max": [
-    794.744190343511,
+    768.0,
     42.28039007240295,
-    -256.0
+    -246.83942043671522
    ],
-   "instances": 441,
-   "triangles": 287635,
-   "bytes": 13962144,
-   "geometryBytes": 8441800,
-   "imageBytes": 4858904,
-   "replacedImages": 6
+   "instances": 742,
+   "triangles": 370150,
+   "bytes": 20106036,
+   "geometryBytes": 10640036,
+   "imageBytes": 8038696,
+   "replacedImages": 0
+  },
+  {
+   "file": "houses.tiles/T_4_11_14.glb",
+   "level": 4,
+   "i": 11,
+   "j": 14,
+   "min": [
+    701.6193083138296,
+    16.04800033569336,
+    -162.28531242900124
+   ],
+   "max": [
+    768.0,
+    64.8977398843421,
+    -21.998389769945373
+   ],
+   "instances": 444,
+   "triangles": 200403,
+   "bytes": 8572396,
+   "geometryBytes": 4430800,
+   "imageBytes": 3168636,
+   "replacedImages": 0
+  },
+  {
+   "file": "houses.tiles/T_4_11_15.glb",
+   "level": 4,
+   "i": 11,
+   "j": 15,
+   "min": [
+    694.2305817102344,
+    -0.004284387067070128,
+    -64.0
+   ],
+   "max": [
+    770.6404434269396,
+    67.60640019342567,
+    1.5009141763704896
+   ],
+   "instances": 227,
+   "triangles": 43750,
+   "bytes": 3099128,
+   "geometryBytes": 1068760,
+   "imageBytes": 1735852,
+   "replacedImages": 0
   },
   {
    "file": "houses.tiles/T_4_12_10.glb",
@@ -2199,19 +2200,19 @@
    "j": 10,
    "min": [
     768.0,
-    20.5,
+    18.999635015029906,
     -384.0
    ],
    "max": [
     832.0,
-    20.5,
+    36.54942,
     -320.0
    ],
-   "instances": 1,
-   "triangles": 8192,
-   "bytes": 168584,
-   "geometryBytes": 167452,
-   "imageBytes": 0,
+   "instances": 173,
+   "triangles": 59257,
+   "bytes": 4369000,
+   "geometryBytes": 1628716,
+   "imageBytes": 2486484,
    "replacedImages": 0
   },
   {
@@ -2220,21 +2221,21 @@
    "i": 12,
    "j": 11,
    "min": [
-    768.0,
-    16.8609,
-    -331.10282199554445
+    762.6329952385742,
+    19.311131999370637,
+    -328.6486217860191
    ],
    "max": [
-    857.3733987276078,
+    832.5227447725744,
     46.561375058364874,
-    -256.0
+    -230.0045200112182
    ],
-   "instances": 774,
-   "triangles": 527440,
-   "bytes": 22535640,
-   "geometryBytes": 13550184,
-   "imageBytes": 7820324,
-   "replacedImages": 3
+   "instances": 766,
+   "triangles": 789479,
+   "bytes": 30001376,
+   "geometryBytes": 20024964,
+   "imageBytes": 8732784,
+   "replacedImages": 0
   },
   {
    "file": "houses.tiles/T_4_13_10.glb",
@@ -2253,32 +2254,186 @@
    ],
    "instances": 1,
    "triangles": 8192,
-   "bytes": 168584,
+   "bytes": 168732,
    "geometryBytes": 167452,
    "imageBytes": 0,
    "replacedImages": 0
   },
   {
-   "file": "houses.tiles/T_4_13_11.glb",
+   "file": "houses.tiles/T_4_14_14.glb",
    "level": 4,
-   "i": 13,
-   "j": 11,
+   "i": 14,
+   "j": 14,
    "min": [
-    774.5926401977539,
-    15.746038804391048,
-    -359.1925535747607
+    896.0,
+    20.46409116292,
+    -131.51493015289307
    ],
    "max": [
-    1024.0333598022462,
-    37.26316105697048,
+    960.0,
+    21.208908837080003,
+    -64.0
+   ],
+   "instances": 5,
+   "triangles": 9216,
+   "bytes": 223552,
+   "geometryBytes": 200476,
+   "imageBytes": 18796,
+   "replacedImages": 0
+  },
+  {
+   "file": "houses.tiles/T_4_14_15.glb",
+   "level": 4,
+   "i": 14,
+   "j": 15,
+   "min": [
+    885.895408911776,
+    0.0,
+    -64.0
+   ],
+   "max": [
+    970.452210673089,
+    71.77880140471304,
+    0.0
+   ],
+   "instances": 601,
+   "triangles": 714492,
+   "bytes": 25805236,
+   "geometryBytes": 18189112,
+   "imageBytes": 6802972,
+   "replacedImages": 0
+  },
+  {
+   "file": "houses.tiles/T_4_15_14.glb",
+   "level": 4,
+   "i": 15,
+   "j": 14,
+   "min": [
+    952.4399441108703,
+    0.03099999949336052,
+    -136.91321755827482
+   ],
+   "max": [
+    1030.924930334444,
+    47.37332841025354,
+    -58.33250143165428
+   ],
+   "instances": 181,
+   "triangles": 201939,
+   "bytes": 10343088,
+   "geometryBytes": 5299628,
+   "imageBytes": 4750856,
+   "replacedImages": 0
+  },
+  {
+   "file": "houses.tiles/T_4_15_15.glb",
+   "level": 4,
+   "i": 15,
+   "j": 15,
+   "min": [
+    959.0952496350903,
+    0.0,
+    -64.0
+   ],
+   "max": [
+    1031.8949310165242,
+    37.814049154122806,
+    2.4700116925810143
+   ],
+   "instances": 115,
+   "triangles": 16812,
+   "bytes": 890516,
+   "geometryBytes": 511796,
+   "imageBytes": 168620,
+   "replacedImages": 0
+  },
+  {
+   "file": "houses.tiles/T_5_6_22.glb",
+   "level": 5,
+   "i": 6,
+   "j": 22,
+   "min": [
+    196.246386323049,
+    20.578009418559947,
+    -301.3470133738034
+   ],
+   "max": [
+    220.43936725301654,
+    28.593318641080394,
+    -286.39730609495916
+   ],
+   "instances": 41,
+   "triangles": 24005,
+   "bytes": 739800,
+   "geometryBytes": 438632,
+   "imageBytes": 226524,
+   "replacedImages": 0
+  },
+  {
+   "file": "houses.tiles/T_5_6_23.glb",
+   "level": 5,
+   "i": 6,
+   "j": 23,
+   "min": [
+    192.5043545932943,
+    20.18415986442776,
+    -284.08374388589914
+   ],
+   "max": [
+    227.2706454067057,
+    26.206277319479728,
+    -255.98462168642519
+   ],
+   "instances": 386,
+   "triangles": 106074,
+   "bytes": 2898456,
+   "geometryBytes": 1173452,
+   "imageBytes": 917940,
+   "replacedImages": 0
+  },
+  {
+   "file": "houses.tiles/T_5_7_22.glb",
+   "level": 5,
+   "i": 7,
+   "j": 22,
+   "min": [
+    192.0,
+    19.5414,
+    -320.0
+   ],
+   "max": [
+    262.1440555038452,
+    35.02408554394728,
     -256.0
    ],
-   "instances": 470,
-   "triangles": 1399062,
-   "bytes": 6257968,
-   "geometryBytes": 5193820,
-   "imageBytes": 592276,
-   "replacedImages": 3
+   "instances": 580,
+   "triangles": 819486,
+   "bytes": 20387844,
+   "geometryBytes": 16426448,
+   "imageBytes": 3044976,
+   "replacedImages": 0
+  },
+  {
+   "file": "houses.tiles/T_5_7_23.glb",
+   "level": 5,
+   "i": 7,
+   "j": 23,
+   "min": [
+    214.7320689834758,
+    20.464091032596755,
+    -291.44574364851394
+   ],
+   "max": [
+    253.37029592052716,
+    33.56005998458862,
+    -258.86429846701253
+   ],
+   "instances": 173,
+   "triangles": 439463,
+   "bytes": 15085884,
+   "geometryBytes": 12926580,
+   "imageBytes": 1883288,
+   "replacedImages": 0
   },
   {
    "file": "houses.tiles/T_5_8_22.glb",
@@ -2286,20 +2441,20 @@
    "i": 8,
    "j": 22,
    "min": [
-    258.65063588619995,
+    251.86436200370588,
     15.468629573272153,
-    -330.318655920098
+    -316.41496381567924
    ],
    "max": [
-    293.7441444511414,
-    35.788689370562,
-    -301.26145802116395
+    286.93518547324834,
+    35.02408554394728,
+    -289.45673436264366
    ],
-   "instances": 24,
-   "triangles": 198220,
-   "bytes": 4879228,
-   "geometryBytes": 4485052,
-   "imageBytes": 333076,
+   "instances": 32,
+   "triangles": 151724,
+   "bytes": 6116868,
+   "geometryBytes": 5413328,
+   "imageBytes": 625596,
    "replacedImages": 0
   },
   {
@@ -2309,19 +2464,19 @@
    "j": 23,
    "min": [
     236.97736143192571,
-    13.23900032043457,
-    -320.0
+    19.950899751966933,
+    -300.7203905430348
    ],
    "max": [
-    320.0,
+    316.46200008524374,
     31.3411171021644,
-    -256.0
+    -258.86429846701253
    ],
-   "instances": 399,
-   "triangles": 312106,
-   "bytes": 7813752,
-   "geometryBytes": 5895744,
-   "imageBytes": 1469280,
+   "instances": 402,
+   "triangles": 209312,
+   "bytes": 3991436,
+   "geometryBytes": 2467044,
+   "imageBytes": 1050276,
    "replacedImages": 0
   },
   {
@@ -2330,21 +2485,21 @@
    "i": 9,
    "j": 22,
    "min": [
-    294.94498882508907,
-    19.466533419748117,
-    -328.88173800283613
+    256.0,
+    13.23900032043457,
+    -320.0
    ],
    "max": [
-    319.54314445114136,
+    320.0,
     35.02408554394728,
-    -301.02263798061233
+    -256.0
    ],
-   "instances": 223,
-   "triangles": 609416,
-   "bytes": 24440712,
-   "geometryBytes": 22844448,
-   "imageBytes": 1204572,
-   "replacedImages": 2
+   "instances": 210,
+   "triangles": 785039,
+   "bytes": 30143040,
+   "geometryBytes": 26465240,
+   "imageBytes": 3195824,
+   "replacedImages": 0
   },
   {
    "file": "houses.tiles/T_5_9_23.glb",
@@ -2352,26 +2507,304 @@
    "i": 9,
    "j": 23,
    "min": [
-    288.21952364345145,
-    20.466443307519924,
-    -303.6950732618645
+    278.16606898347584,
+    20.46409103259677,
+    -291.44574364851394
    ],
    "max": [
-    329.70711408374035,
+    322.9251646428446,
     33.56005998458862,
-    -268.6663487380024
+    -258.55084010609283
    ],
-   "instances": 453,
-   "triangles": 471744,
-   "bytes": 13588244,
-   "geometryBytes": 10751864,
-   "imageBytes": 2104072,
+   "instances": 421,
+   "triangles": 478553,
+   "bytes": 13444944,
+   "geometryBytes": 10471480,
+   "imageBytes": 2251572,
+   "replacedImages": 0
+  },
+  {
+   "file": "houses.tiles/T_5_14_26.glb",
+   "level": 5,
+   "i": 14,
+   "j": 26,
+   "min": [
+    444.97410798780044,
+    18.492098946201597,
+    -188.29420696842885
+   ],
+   "max": [
+    479.3456362714434,
+    28.660823273062096,
+    -156.65170162309698
+   ],
+   "instances": 188,
+   "triangles": 326946,
+   "bytes": 16215976,
+   "geometryBytes": 9942972,
+   "imageBytes": 5906136,
+   "replacedImages": 0
+  },
+  {
+   "file": "houses.tiles/T_5_14_27.glb",
+   "level": 5,
+   "i": 14,
+   "j": 27,
+   "min": [
+    448.61683059308524,
+    18.48265397175502,
+    -160.910923131794
+   ],
+   "max": [
+    481.6250273393971,
+    25.9316343475635,
+    -134.55514825512546
+   ],
+   "instances": 1297,
+   "triangles": 789714,
+   "bytes": 13637168,
+   "geometryBytes": 7701380,
+   "imageBytes": 4542104,
+   "replacedImages": 0
+  },
+  {
+   "file": "houses.tiles/T_5_15_26.glb",
+   "level": 5,
+   "i": 15,
+   "j": 26,
+   "min": [
+    448.0,
+    1.034000039100647,
+    -192.0
+   ],
+   "max": [
+    512.0,
+    215.28000000298024,
+    -128.0
+   ],
+   "instances": 9,
+   "triangles": 8374,
+   "bytes": 450808,
+   "geometryBytes": 177120,
+   "imageBytes": 234144,
+   "replacedImages": 0
+  },
+  {
+   "file": "houses.tiles/T_5_15_27.glb",
+   "level": 5,
+   "i": 15,
+   "j": 27,
+   "min": [
+    412.3308449628363,
+    18.680579963396923,
+    -206.53425265101237
+   ],
+   "max": [
+    600.0720491140229,
+    234.8232502614967,
+    -89.61316285545976
+   ],
+   "instances": 470,
+   "triangles": 360205,
+   "bytes": 17219592,
+   "geometryBytes": 11703560,
+   "imageBytes": 4846860,
+   "replacedImages": 0
+  },
+  {
+   "file": "houses.tiles/T_5_26_22.glb",
+   "level": 5,
+   "i": 26,
+   "j": 22,
+   "min": [
+    807.3599976158142,
+    16.8609,
+    -331.10282199554445
+   ],
+   "max": [
+    858.7170400133133,
+    29.8462,
+    -301.09398756065366
+   ],
+   "instances": 80,
+   "triangles": 3092,
+   "bytes": 832272,
+   "geometryBytes": 122588,
+   "imageBytes": 515548,
+   "replacedImages": 0
+  },
+  {
+   "file": "houses.tiles/T_5_26_23.glb",
+   "level": 5,
+   "i": 26,
+   "j": 23,
+   "min": [
+    838.540887823532,
+    21.385271597466467,
+    -290.98674364851394
+   ],
+   "max": [
+    851.6122959205271,
+    33.50005998458862,
+    -278.60110809203144
+   ],
+   "instances": 3,
+   "triangles": 5613,
+   "bytes": 399132,
+   "geometryBytes": 205584,
+   "imageBytes": 187864,
+   "replacedImages": 0
+  },
+  {
+   "file": "houses.tiles/T_5_27_22.glb",
+   "level": 5,
+   "i": 27,
+   "j": 22,
+   "min": [
+    832.0,
+    15.746038804391048,
+    -323.56199595538476
+   ],
+   "max": [
+    896.0,
+    26.363161195611223,
+    -256.0
+   ],
+   "instances": 16,
+   "triangles": 22224,
+   "bytes": 554596,
+   "geometryBytes": 379036,
+   "imageBytes": 151028,
+   "replacedImages": 0
+  },
+  {
+   "file": "houses.tiles/T_6_54_46.glb",
+   "level": 6,
+   "i": 54,
+   "j": 46,
+   "min": [
+    870.0212525044566,
+    20.873999847415014,
+    -285.18258633175964
+   ],
+   "max": [
+    879.9778014433081,
+    37.26316105697048,
+    -279.7858544631522
+   ],
+   "instances": 33,
+   "triangles": 685810,
+   "bytes": 5096732,
+   "geometryBytes": 4718736,
+   "imageBytes": 340248,
+   "replacedImages": 0
+  },
+  {
+   "file": "houses.tiles/T_6_54_47.glb",
+   "level": 6,
+   "i": 54,
+   "j": 47,
+   "min": [
+    840.3590504463544,
+    20.498099358419754,
+    -281.56295704932444
+   ],
+   "max": [
+    915.268100827658,
+    43.931956207918546,
+    -253.1231436146887
+   ],
+   "instances": 529,
+   "triangles": 130259,
+   "bytes": 2960936,
+   "geometryBytes": 1461536,
+   "imageBytes": 698256,
+   "replacedImages": 0
+  },
+  {
+   "file": "houses.tiles/T_6_55_46.glb",
+   "level": 6,
+   "i": 55,
+   "j": 46,
+   "min": [
+    878.2480128100871,
+    20.934699847415015,
+    -285.0705863317596
+   ],
+   "max": [
+    886.1015652208475,
+    24.934700152584984,
+    -279.76194602111207
+   ],
+   "instances": 20,
+   "triangles": 675672,
+   "bytes": 4801364,
+   "geometryBytes": 4477432,
+   "imageBytes": 296952,
+   "replacedImages": 0
+  },
+  {
+   "file": "houses.tiles/T_6_55_47.glb",
+   "level": 6,
+   "i": 55,
+   "j": 47,
+   "min": [
+    840.3586047258723,
+    19.944696705820313,
+    -289.8393963902535
+   ],
+   "max": [
+    937.5680945163728,
+    23.00904871864283,
+    -233.03399756916113
+   ],
+   "instances": 41,
+   "triangles": 58768,
+   "bytes": 2304488,
+   "geometryBytes": 1803984,
+   "imageBytes": 385144,
    "replacedImages": 0
   }
  ],
+ "waterHeight": 20.0,
+ "texts": [
+  {
+   "t": "Recent Visitors:\nRakgrid Owner\n",
+   "c": [
+    255,
+    255,
+    255,
+    255
+   ],
+   "h": 0.06,
+   "r": 0.087,
+   "p": [
+    128,
+    21.381,
+    -126.9
+   ]
+  },
+  {
+   "t": "Recent Visitors:\nRakgrid Owner\n",
+   "c": [
+    255,
+    255,
+    255,
+    255
+   ],
+   "h": 0.3,
+   "r": 0.433,
+   "p": [
+    290.462,
+    21.764,
+    -279.62
+   ]
+  }
+ ],
+ "sculptUV": 3047,
  "excluded": {
   "patterns": [
-   "RAKis Freebies"
+   "Freebies 20"
   ],
   "maxTriangles": 24,
   "maxMeshes": 1,
@@ -2404,29 +2837,29 @@
  },
  "overview": {
   "file": "houses.overview.glb",
-  "bytes": 24121676,
-  "triangles": 1287790,
+  "bytes": 24128968,
+  "triangles": 1289022,
   "terrainTriangles": 130050,
-  "objects": 21110,
-  "candidates": 60266,
+  "objects": 21122,
+  "candidates": 60264,
   "omitted": {
-   "small": 26164,
+   "small": 26165,
    "skinned": 0,
-   "translucentPrimitives": 9314,
-   "budget": 8205
+   "translucentPrimitives": 9547,
+   "budget": 8112
   },
   "effectiveMinExtent": 5.0,
   "resolution": 10,
   "effectiveTerrainStep": 4.0,
-  "seconds": 24.4,
+  "seconds": 22.7,
   "colors": {
-   "textureAverages": 10109,
+   "textureAverages": 10400,
    "unreadable": 0,
    "withoutPillow": 0,
    "pillow": true
   },
   "params": {
-   "budgetMo": 25.0,
+   "budgetMB": 25.0,
    "budgetTriangles": 1500000,
    "minExtent": 3.0,
    "maxExtent": 24.0,

@@ -1,0 +1,78 @@
+{
+ "version": 1,
+ "generator": "oar2glb 1.15.273 (22/12/2026)",
+ "frame": "gltf",
+ "sources": [
+  {
+   "name": "Campfire flames with sparks 01 prim",
+   "uuid": "3c37be58-e4cc-4ac8-b3cf-67f7bfa23108",
+   "position": [
+    117.884,
+    22.73,
+    -158.52
+   ],
+   "rotation": [
+    0.0,
+    0.61977,
+    0.0,
+    0.78478
+   ],
+   "pattern": "cone",
+   "burstRate": 0.5,
+   "burstCount": 1,
+   "burstRadius": 0.0,
+   "speed": [
+    0.1484,
+    0.2969
+   ],
+   "angle": [
+    1.5312,
+    1.5312
+   ],
+   "newAngle": true,
+   "objectRelative": false,
+   "srcMaxAge": 0.0,
+   "startAge": 0.0,
+   "omega": [
+    0.0,
+    10.0,
+    0.0
+   ],
+   "accel": [
+    0.0,
+    0.5,
+    0.0
+   ],
+   "maxAge": 2.0,
+   "startColor": [
+    1.0,
+    0.8,
+    0.0,
+    1.0
+   ],
+   "endColor": [
+    1.0,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "startScale": [
+    0.0625,
+    0.0625
+   ],
+   "endScale": [
+    0.0,
+    0.0
+   ],
+   "flags": [
+    "interpColor",
+    "interpScale",
+    "bounce",
+    "wind",
+    "followVelocity",
+    "emissive"
+   ],
+   "texture": "6604dab5-6fb5-4b32-9fca-f587a10aff64.png"
+  }
+ ]
+}

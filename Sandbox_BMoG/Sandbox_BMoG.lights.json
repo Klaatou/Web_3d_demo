@@ -1,0 +1,11725 @@
+{
+ "version": 1,
+ "generator": "oar2glb 1.15.273 (22/12/2026)",
+ "frame": "gltf",
+ "lights": [
+  {
+   "name": "Object",
+   "uuid": "3fe38985-a229-4ed8-b74b-7ee5d909e54f",
+   "position": [
+    7.855,
+    31.611,
+    -140.085
+   ],
+   "color": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "intensity": 1.0,
+   "radius": 15.9,
+   "falloff": 2.0,
+   "cutoff": 0.0,
+   "invisible": true,
+   "faces": [],
+   "projector": {
+    "fov": 1.5708,
+    "focus": 11.0,
+    "ambiance": 1.0,
+    "texture": "0bb09901-418f-4d09-bee9-5df3dea7be30",
+    "direction": [
+     -0.9925,
+     -0.1219,
+     0.0
+    ]
+   }
+  },
+  {
+   "name": "Object",
+   "uuid": "070444a8-da3b-440c-afe5-0627dfe56c64",
+   "position": [
+    7.916,
+    26.528,
+    -122.578
+   ],
+   "color": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "intensity": 1.0,
+   "radius": 15.9,
+   "falloff": 2.0,
+   "cutoff": 0.0,
+   "invisible": true,
+   "faces": [],
+   "projector": {
+    "fov": 1.5708,
+    "focus": 11.0,
+    "ambiance": 1.0,
+    "texture": "0bb09901-418f-4d09-bee9-5df3dea7be30",
+    "direction": [
+     -0.9925,
+     -0.1219,
+     0.0
+    ]
+   }
+  },
+  {
+   "name": "Object",
+   "uuid": "0b779d21-e96a-4a0c-9afe-570003b9b9ff",
+   "position": [
+    7.916,
+    26.528,
+    -140.085
+   ],
+   "color": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "intensity": 1.0,
+   "radius": 15.9,
+   "falloff": 2.0,
+   "cutoff": 0.0,
+   "invisible": true,
+   "faces": [],
+   "projector": {
+    "fov": 1.5708,
+    "focus": 11.0,
+    "ambiance": 1.0,
+    "texture": "0bb09901-418f-4d09-bee9-5df3dea7be30",
+    "direction": [
+     -0.9925,
+     -0.1219,
+     0.0
+    ]
+   }
+  },
+  {
+   "name": "Object",
+   "uuid": "28751fd9-2d8b-4334-b9fd-a7dd69dd3996",
+   "position": [
+    7.916,
+    26.528,
+    -99.729
+   ],
+   "color": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "intensity": 1.0,
+   "radius": 15.9,
+   "falloff": 2.0,
+   "cutoff": 0.0,
+   "invisible": true,
+   "faces": [],
+   "projector": {
+    "fov": 1.5708,
+    "focus": 11.0,
+    "ambiance": 1.0,
+    "texture": "0bb09901-418f-4d09-bee9-5df3dea7be30",
+    "direction": [
+     -0.9925,
+     -0.1219,
+     0.0
+    ]
+   }
+  },
+  {
+   "name": "Object",
+   "uuid": "48bb5bfa-c24e-4e20-8451-c57cef751aed",
+   "position": [
+    7.855,
+    31.611,
+    -122.578
+   ],
+   "color": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "intensity": 1.0,
+   "radius": 15.9,
+   "falloff": 2.0,
+   "cutoff": 0.0,
+   "invisible": true,
+   "faces": [],
+   "projector": {
+    "fov": 1.5708,
+    "focus": 11.0,
+    "ambiance": 1.0,
+    "texture": "0bb09901-418f-4d09-bee9-5df3dea7be30",
+    "direction": [
+     -0.9925,
+     -0.1219,
+     0.0
+    ]
+   }
+  },
+  {
+   "name": "Object",
+   "uuid": "99eabff5-b454-4d26-a012-08dc4b6e5621",
+   "position": [
+    7.855,
+    31.611,
+    -99.729
+   ],
+   "color": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "intensity": 1.0,
+   "radius": 15.9,
+   "falloff": 2.0,
+   "cutoff": 0.0,
+   "invisible": true,
+   "faces": [],
+   "projector": {
+    "fov": 1.5708,
+    "focus": 11.0,
+    "ambiance": 1.0,
+    "texture": "0bb09901-418f-4d09-bee9-5df3dea7be30",
+    "direction": [
+     -0.9925,
+     -0.1219,
+     0.0
+    ]
+   }
+  }
+ ],
+ "bright": [
+  {
+   "name": "boxed Landmark giver script",
+   "uuid": "002d2ab9-6c93-4097-8548-fb5fb44a41ab",
+   "position": [
+    100.044,
+    23.667,
+    -255.598
+   ],
+   "faces": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ]
+  },
+  {
+   "name": "CLUTTERFLY MESH-logs and stumps with blankets",
+   "uuid": "00379b1e-2e22-4c8f-a67a-7f6df9d017e0",
+   "position": [
+    60.878,
+    27.501,
+    -254.795
+   ],
+   "faces": [
+    3
+   ]
+  },
+  {
+   "name": "boxed Fish emitter script",
+   "uuid": "01723f96-ee4c-4827-983a-216e69a7b6ed",
+   "position": [
+    91.56,
+    23.667,
+    -255.601
+   ],
+   "faces": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ]
+  },
+  {
+   "name": "CLUTTERFLY MESH-pumpkins",
+   "uuid": "01f63f81-1fbc-4c0c-92c1-d9d7b9bb3428",
+   "position": [
+    22.687,
+    27.501,
+    -254.795
+   ],
+   "faces": [
+    3
+   ]
+  },
+  {
+   "name": "Free mesh-Puffy Dress",
+   "uuid": "02849f3c-b22d-428f-b7ff-c6a8996ad0bb",
+   "position": [
+    59.369,
+    34.133,
+    -254.8
+   ],
+   "faces": [
+    1
+   ]
+  },
+  {
+   "name": "CLUTTERFLY MESH-Pineapple Ukulele",
+   "uuid": "061bb563-dea7-41e6-9cd9-e42f2f312ce4",
+   "position": [
+    10.344,
+    32.552,
+    -254.527
+   ],
+   "faces": [
+    3
+   ]
+  },
+  {
+   "name": "Free mesh-Loose Top Kit",
+   "uuid": "075ec7eb-9640-45ee-96e0-a0475c295d10",
+   "position": [
+    49.983,
+    32.315,
+    -254.597
+   ],
+   "faces": [
+    1
+   ]
+  },
+  {
+   "name": "CLUTTERFLY MESH-wooden sign",
+   "uuid": "08280579-be60-4919-adbe-125ba1e63fb2",
+   "position": [
+    51.381,
+    27.501,
+    -254.795
+   ],
+   "faces": [
+    3
+   ]
+  },
+  {
+   "name": "CLUTTERFLY MESH-pool",
+   "uuid": "08dfc7f0-eecb-4a37-b3e3-48e4f662e799",
+   "position": [
+    46.162,
+    30.019,
+    -254.619
+   ],
+   "faces": [
+    3
+   ]
+  },
+  {
+   "name": "CLUTTERFLY MESH-blanket and cushion",
+   "uuid": "0943df15-e971-42fa-abb6-60b0703c4b1e",
+   "position": [
+    42.348,
+    22.58,
+    -254.795
+   ],
+   "faces": [
+    3
+   ]
+  },
+  {
+   "name": "CLUTTERFLY MESH-bed #3",
+   "uuid": "099cffa6-09b4-464c-87c9-e0fd0e636b1e",
+   "position": [
+    30.259,
+    22.58,
+    -254.795
+   ],
+   "faces": [
+    3
+   ]
+  },
+  {
+   "name": "PBR WoodFloor",
+   "uuid": "09cdee7e-d376-4b24-8c81-0a34f71ad3c2",
+   "position": [
+    2.922,
+    21.738,
+    -97.605
+   ],
+   "faces": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ]
+  },
+  {
+   "name": "ACs Texture Organizer (full perm)",
+   "uuid": "0b088aba-49ae-4be2-ad4c-3982bc834b7e",
+   "position": [
+    2.439,
+    24.5,
+    -233.422
+   ],
+   "faces": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ]
+  },
+  {
+   "name": "TO_small_tile",
+   "uuid": "00f6b528-167f-4dcc-b35e-1c0aa7742db9",
+   "position": [
+    2.516,
+    26.885,
+    -231.179
+   ],
+   "faces": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ]
+  },
+  {
+   "name": "TO_small_tile",
+   "uuid": "068058f1-2ed3-46fa-9a93-0dd34e57961d",
+   "position": [
+    2.516,
+    25.987,
+    -232.976
+   ],
+   "faces": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ]
+  },
+  {
+   "name": "TO_category",
+   "uuid": "0ce278ba-539a-4911-9e8e-cff1c85d3e06",
+   "position": [
+    2.516,
+    21.718,
+    -237.469
+   ],
+   "faces": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ]
+  },
+  {
+   "name": "TO_main_tile",
+   "uuid": "13ac2057-3020-4824-acf0-ad80d63e7243",
+   "position": [
+    2.516,
+    25.088,
+    -235.672
+   ],
+   "faces": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ]
+  },
+  {
+   "name": "TO_small_tile",
+   "uuid": "1503c26c-9e96-4196-b902-550010b31c6a",
+   "position": [
+    2.516,
+    24.189,
+    -231.179
+   ],
+   "faces": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ]
+  },
+  {
+   "name": "TO_small_tile",
+   "uuid": "1a0e1fc1-ab36-4621-9ffc-7ccc9adc2528",
+   "position": [
+    2.516,
+    26.885,
+    -232.077
+   ],
+   "faces": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ]
+  },
+  {
+   "name": "TO_category",
+   "uuid": "1a432f2d-a7a9-42d3-a25e-4e86fbe1e037",
+   "position": [
+    2.516,
+    22.168,
+    -231.179
+   ],
+   "faces": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ]
+  },
+  {
+   "name": "TO_category",
+   "uuid": "1ca78b69-7269-4c70-9bf0-b998fad61ad7",
+   "position": [
+    2.516,
+    21.269,
+    -232.077
+   ],
+   "faces": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ]
+  },
+  {
+   "name": "TO_small_tile",
+   "uuid": "1e6fe983-24e0-409d-a7e2-65e9406def99",
+   "position": [
+    2.516,
+    25.987,
+    -232.077
+   ],
+   "faces": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ]
+  },
+  {
+   "name": "TO_small_tile",
+   "uuid": "1fe9840a-9521-466d-9b5a-2f33116b34aa",
+   "position": [
+    2.516,
+    25.088,
+    -229.382
+   ],
+   "faces": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ]
+  },
+  {
+   "name": "TO_category",
+   "uuid": "20f1c480-c9e9-4917-ac4b-e6be2b07a1b8",
+   "position": [
+    2.516,
+    22.617,
+    -231.179
+   ],
+   "faces": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ]
+  },
+  {
+   "name": "TO_category",
+   "uuid": "2352ac40-8920-4825-974b-a835b365aea5",
+   "position": [
+    2.516,
+    22.617,
+    -232.077
+   ],
+   "faces": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ]
+  },
+  {
+   "name": "TO_category",
+   "uuid": "24becc93-0f19-4b19-a848-6f02fb59d83c",
+   "position": [
+    2.516,
+    21.718,
+    -231.179
+   ],
+   "faces": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ]
+  },
+  {
+   "name": "TO_small_tile",
+   "uuid": "26a674e3-5a40-43da-8e40-85304e27be43",
+   "position": [
+    2.516,
+    25.987,
+    -229.382
+   ],
+   "faces": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ]
+  },
+  {
+   "name": "TO_category",
+   "uuid": "3036774f-3fdc-4626-bee1-8b1b08f3e88c",
+   "position": [
+    2.516,
+    21.269,
+    -232.976
+   ],
+   "faces": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ]
+  },
+  {
+   "name": "TO_category",
+   "uuid": "34f8d148-1a80-4b76-af62-72434663e6c0",
+   "position": [
+    2.516,
+    22.168,
+    -237.469
+   ],
+   "faces": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ]
+  },
+  {
+   "name": "TO_category",
+   "uuid": "39652f68-f801-4104-9119-dd78a6642c85",
+   "position": [
+    2.516,
+    21.269,
+    -234.773
+   ],
+   "faces": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ]
+  },
+  {
+   "name": "TO_category",
+   "uuid": "3a36326d-d57f-4371-b515-6edda0ee6f70",
+   "position": [
+    2.516,
+    22.617,
+    -237.469
+   ],
+   "faces": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ]
+  },
+  {
+   "name": "TO_category",
+   "uuid": "3b082d18-08b8-4718-91be-131f6e00100e",
+   "position": [
+    2.516,
+    21.269,
+    -231.179
+   ],
+   "faces": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ]
+  },
+  {
+   "name": "TO_category",
+   "uuid": "3cc7113e-60e6-4691-a986-dbfea4431d8c",
+   "position": [
+    2.516,
+    21.718,
+    -234.773
+   ],
+   "faces": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ]
+  },
+  {
+   "name": "TO_category",
+   "uuid": "4634337b-5fe7-4066-8bb6-63fac90da2ea",
+   "position": [
+    2.516,
+    22.617,
+    -236.571
+   ],
+   "faces": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ]
+  },
+  {
+   "name": "TO_category",
+   "uuid": "4d44c571-e7b1-43fc-9e0c-9573a169f885",
+   "position": [
+    2.516,
+    21.718,
+    -235.672
+   ],
+   "faces": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ]
+  },
+  {
+   "name": "TO_category",
+   "uuid": "53f0dcfa-7d7d-45ce-965b-9fd40087ec3e",
+   "position": [
+    2.516,
+    22.617,
+    -233.875
+   ],
+   "faces": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ]
+  },
+  {
+   "name": "TO_command",
+   "uuid": "54968579-6bca-43e0-9b28-f5bb9110d7b2",
+   "position": [
+    2.516,
+    22.168,
+    -230.73
+   ],
+   "faces": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ]
+  },
+  {
+   "name": "TO_category",
+   "uuid": "555b62fa-6388-4f9a-abe0-dcdabdcbf19d",
+   "position": [
+    2.516,
+    22.168,
+    -232.077
+   ],
+   "faces": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ]
+  },
+  {
+   "name": "TO_small_tile",
+   "uuid": "5bcbb01a-40be-4018-83fc-12a07cf8ef85",
+   "position": [
+    2.516,
+    26.885,
+    -229.382
+   ],
+   "faces": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ]
+  },
+  {
+   "name": "TO_category",
+   "uuid": "60b4bca0-2475-4dce-bfae-99e68594c317",
+   "position": [
+    2.516,
+    21.269,
+    -233.875
+   ],
+   "faces": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ]
+  },
+  {
+   "name": "TO_small_tile",
+   "uuid": "615b12b9-fcae-4b14-beb9-1b56722b3b27",
+   "position": [
+    2.516,
+    24.189,
+    -230.28
+   ],
+   "faces": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ]
+  },
+  {
+   "name": "TO_small_tile",
+   "uuid": "68032cf2-2582-4766-af76-5b97780eee85",
+   "position": [
+    2.516,
+    25.987,
+    -230.28
+   ],
+   "faces": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ]
+  },
+  {
+   "name": "TO_category",
+   "uuid": "6afb1923-ce62-4856-84f7-bd2770f8e60f",
+   "position": [
+    2.516,
+    21.269,
+    -237.469
+   ],
+   "faces": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ]
+  },
+  {
+   "name": "TO_small_tile",
+   "uuid": "6efbbf93-e358-4a4a-9828-40c6440f9fa6",
+   "position": [
+    2.516,
+    23.291,
+    -232.976
+   ],
+   "faces": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ]
+  },
+  {
+   "name": "TO_small_tile",
+   "uuid": "7bbf541e-abbb-47c3-8141-fba8e70b64b4",
+   "position": [
+    2.516,
+    25.088,
+    -232.976
+   ],
+   "faces": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ]
+  },
+  {
+   "name": "TO_category",
+   "uuid": "7be5cc9a-a09c-4a81-9b94-7a6027b255fb",
+   "position": [
+    2.516,
+    22.168,
+    -234.773
+   ],
+   "faces": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ]
+  },
+  {
+   "name": "TO_small_tile",
+   "uuid": "8d95f4f6-3806-4331-8813-7b07d9e08cbe",
+   "position": [
+    2.516,
+    23.291,
+    -232.077
+   ],
+   "faces": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ]
+  },
+  {
+   "name": "TO_category",
+   "uuid": "8e0f6e45-bcea-4c25-b3f2-cf3b5d5e0a91",
+   "position": [
+    2.516,
+    21.718,
+    -233.875
+   ],
+   "faces": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ]
+  },
+  {
+   "name": "TO_category",
+   "uuid": "8e71c4a2-8449-4278-af41-77ea8e45f209",
+   "position": [
+    2.516,
+    21.718,
+    -236.571
+   ],
+   "faces": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ]
+  },
+  {
+   "name": "TO_category",
+   "uuid": "93fa3148-164c-47b3-a76e-ca95b65bcacc",
+   "position": [
+    2.516,
+    22.168,
+    -236.571
+   ],
+   "faces": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ]
+  },
+  {
+   "name": "TO_category",
+   "uuid": "96f53f54-f3e3-49bf-b01f-32b6f2e4a503",
+   "position": [
+    2.516,
+    22.168,
+    -233.875
+   ],
+   "faces": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ]
+  },
+  {
+   "name": "TO_small_tile",
+   "uuid": "98e7c1e4-c15a-437c-b5e4-7b7cd1db9118",
+   "position": [
+    2.516,
+    23.291,
+    -231.179
+   ],
+   "faces": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ]
+  },
+  {
+   "name": "TO_category",
+   "uuid": "a04cd2fc-0750-4a05-9e51-44aafcf8d600",
+   "position": [
+    2.516,
+    21.718,
+    -232.976
+   ],
+   "faces": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ]
+  },
+  {
+   "name": "TO_command",
+   "uuid": "a256da4a-a47a-43c8-b51e-a4318617169d",
+   "position": [
+    2.516,
+    21.269,
+    -230.28
+   ],
+   "faces": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ]
+  },
+  {
+   "name": "TO_small_tile",
+   "uuid": "a5fc84fa-ab64-472e-b431-6aba5869f957",
+   "position": [
+    2.516,
+    24.189,
+    -232.976
+   ],
+   "faces": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ]
+  },
+  {
+   "name": "TO_small_tile",
+   "uuid": "a8bb8414-0bd1-4fc9-a2fd-d16e1d23ed3c",
+   "position": [
+    2.516,
+    25.987,
+    -231.179
+   ],
+   "faces": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ]
+  },
+  {
+   "name": "TO_category",
+   "uuid": "aacc2842-a9f0-4539-85fc-c1742581add4",
+   "position": [
+    2.516,
+    21.269,
+    -236.571
+   ],
+   "faces": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ]
+  },
+  {
+   "name": "TO_category",
+   "uuid": "ab248757-4601-4cea-b83d-9e7d713e1d27",
+   "position": [
+    2.516,
+    21.718,
+    -232.077
+   ],
+   "faces": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ]
+  },
+  {
+   "name": "TO_small_tile",
+   "uuid": "ac104ee0-c3bd-42ad-a2e9-e89069172739",
+   "position": [
+    2.516,
+    25.088,
+    -230.28
+   ],
+   "faces": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ]
+  },
+  {
+   "name": "TO_small_tile",
+   "uuid": "aca85329-14a0-4e7e-8804-67a6e23cdc09",
+   "position": [
+    2.516,
+    24.189,
+    -232.077
+   ],
+   "faces": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ]
+  },
+  {
+   "name": "TO_small_tile",
+   "uuid": "b85be244-7dec-45bb-8fab-2846babaa6ea",
+   "position": [
+    2.516,
+    23.291,
+    -230.28
+   ],
+   "faces": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ]
+  },
+  {
+   "name": "TO_category",
+   "uuid": "b9ceb511-789c-4c74-88d8-5f63b5ddeefe",
+   "position": [
+    2.516,
+    21.269,
+    -235.672
+   ],
+   "faces": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ]
+  },
+  {
+   "name": "TO_category",
+   "uuid": "bbf95787-e3c1-487f-a54b-0e0fd778bfd3",
+   "position": [
+    2.516,
+    22.617,
+    -232.976
+   ],
+   "faces": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ]
+  },
+  {
+   "name": "TO_small_tile",
+   "uuid": "c0ca4e0a-ebe4-4fe1-a0f5-2b3d1eb80a2b",
+   "position": [
+    2.516,
+    26.885,
+    -230.28
+   ],
+   "faces": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ]
+  },
+  {
+   "name": "TO_small_tile",
+   "uuid": "cb128544-d738-48ee-9c5d-1f8de4b0cc30",
+   "position": [
+    2.516,
+    25.088,
+    -231.179
+   ],
+   "faces": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ]
+  },
+  {
+   "name": "TO_small_tile",
+   "uuid": "d1cad0ca-0704-4f42-9570-ea933bb6806a",
+   "position": [
+    2.516,
+    25.088,
+    -232.077
+   ],
+   "faces": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ]
+  },
+  {
+   "name": "TO_small_tile",
+   "uuid": "d251067e-abfe-412c-8203-c90f3f04049c",
+   "position": [
+    2.516,
+    23.291,
+    -229.382
+   ],
+   "faces": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ]
+  },
+  {
+   "name": "TO_category",
+   "uuid": "d3a9b60c-19e6-41fe-a091-2422e56618b4",
+   "position": [
+    2.516,
+    22.168,
+    -235.672
+   ],
+   "faces": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ]
+  },
+  {
+   "name": "TO_small_tile",
+   "uuid": "d918a8b4-70f5-4c8c-b794-5f4a74527ef8",
+   "position": [
+    2.516,
+    24.189,
+    -229.382
+   ],
+   "faces": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ]
+  },
+  {
+   "name": "TO_category",
+   "uuid": "dd5e31b5-7a95-4241-b146-d69f9e151ee3",
+   "position": [
+    2.516,
+    22.168,
+    -232.976
+   ],
+   "faces": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ]
+  },
+  {
+   "name": "TO_command",
+   "uuid": "e6d08239-29f1-430a-b1c1-c21a2d5ad1bb",
+   "position": [
+    2.516,
+    22.168,
+    -228.932
+   ],
+   "faces": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ]
+  },
+  {
+   "name": "TO_small_tile",
+   "uuid": "e957f142-5623-4693-aa6d-da5d1d970470",
+   "position": [
+    2.516,
+    26.885,
+    -232.976
+   ],
+   "faces": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ]
+  },
+  {
+   "name": "TO_category",
+   "uuid": "ea664be2-c3c0-4257-9bf1-66c8b461b248",
+   "position": [
+    2.516,
+    22.617,
+    -235.672
+   ],
+   "faces": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ]
+  },
+  {
+   "name": "TO_category",
+   "uuid": "fa68ee8d-9c74-4609-aa14-872e85384cee",
+   "position": [
+    2.516,
+    22.617,
+    -234.773
+   ],
+   "faces": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ]
+  },
+  {
+   "name": "TO_info",
+   "uuid": "fdcc068d-d921-43c6-8c67-589e7f718ef3",
+   "position": [
+    2.516,
+    21.269,
+    -229.382
+   ],
+   "faces": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ]
+  },
+  {
+   "name": "Free mesh- Lowback Formal Gown",
+   "uuid": "0bef2570-ca45-4426-9357-525c011b31d4",
+   "position": [
+    46.123,
+    32.315,
+    -254.597
+   ],
+   "faces": [
+    1
+   ]
+  },
+  {
+   "name": "boxed Chatterbox script",
+   "uuid": "0c3ea1e7-0113-4e8f-8473-056ab40fa17b",
+   "position": [
+    89.86,
+    21.117,
+    -255.601
+   ],
+   "faces": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ]
+  },
+  {
+   "name": "Free mesh-Little Babydoll Top",
+   "uuid": "0c76c4cb-e709-4114-af89-b52d3feab5c0",
+   "position": [
+    42.327,
+    35.943,
+    -254.615
+   ],
+   "faces": [
+    1
+   ]
+  },
+  {
+   "name": "Free Rigged Mesh Leggings Kit",
+   "uuid": "0cb18836-25c5-4230-a1a5-118b0d4221f4",
+   "position": [
+    48.109,
+    35.939,
+    -254.597
+   ],
+   "faces": [
+    1
+   ]
+  },
+  {
+   "name": "SCULPTMAP-Sweater Collars",
+   "uuid": "0cca9ee2-1465-4f70-8e76-a68aa49fd200",
+   "position": [
+    20.046,
+    37.061,
+    -254.733
+   ],
+   "faces": [
+    4
+   ]
+  },
+  {
+   "name": "Object",
+   "uuid": "53989fa9-bcc8-4e61-90a1-9c4de745028f",
+   "position": [
+    1.368,
+    28.476,
+    -68.694
+   ],
+   "faces": [
+    0,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ]
+  },
+  {
+   "name": "Open Source Lag Meter v3",
+   "uuid": "0eeab816-aad8-431c-b59e-6d5fec59a4dc",
+   "position": [
+    139.748,
+    20.998,
+    -252.736
+   ],
+   "faces": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ]
+  },
+  {
+   "name": "Object",
+   "uuid": "7694b6ec-fb5e-4530-84c5-c0fef3bdbf33",
+   "position": [
+    139.748,
+    21.038,
+    -252.736
+   ],
+   "faces": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ]
+  },
+  {
+   "name": "SCULPTMAP-Jewelry Parts",
+   "uuid": "10cba372-1061-4c35-a110-be233873f9e5",
+   "position": [
+    15.8,
+    39.313,
+    -254.759
+   ],
+   "faces": [
+    4
+   ]
+  },
+  {
+   "name": "TEMPLATES-Female baseball tops",
+   "uuid": "11127511-0724-4e24-9669-39269dbac011",
+   "position": [
+    61.117,
+    37.428,
+    -254.671
+   ],
+   "faces": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ]
+  },
+  {
+   "name": "CLUTTERFLY MESH-business signs",
+   "uuid": "11cab713-50c2-4dfd-855b-18207e1326a3",
+   "position": [
+    3.159,
+    27.679,
+    -254.371
+   ],
+   "faces": [
+    3
+   ]
+  },
+  {
+   "name": "boxed Hide & Show script",
+   "uuid": "127d81b7-84b7-4623-805a-1ba976d23b1b",
+   "position": [
+    99.194,
+    21.117,
+    -255.598
+   ],
+   "faces": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ]
+  },
+  {
+   "name": "boxed fountain script",
+   "uuid": "1300260f-e938-4af4-9d87-5824e1f6f917",
+   "position": [
+    91.56,
+    22.817,
+    -255.601
+   ],
+   "faces": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ]
+  },
+  {
+   "name": "CLUTTERFLY MESH-ornaments",
+   "uuid": "14c2834e-db50-4d82-8bf9-bfdc0b5430b0",
+   "position": [
+    36.957,
+    27.501,
+    -254.795
+   ],
+   "faces": [
+    3
+   ]
+  },
+  {
+   "name": "boxed Fishing script",
+   "uuid": "1557783a-ce45-42c5-b90f-2542fbb64076",
+   "position": [
+    98.344,
+    23.667,
+    -255.598
+   ],
+   "faces": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ]
+  },
+  {
+   "name": "CLUTTERFLY MESH-Wine Bottle",
+   "uuid": "15a2f57f-ff9b-421d-9dd3-0ecb0747f074",
+   "position": [
+    39.946,
+    22.58,
+    -254.795
+   ],
+   "faces": [
+    3
+   ]
+  },
+  {
+   "name": "CLUTTERFLY MESH-Natural Stepping Stones",
+   "uuid": "15cb859f-647f-4177-bb6e-8b830818f36a",
+   "position": [
+    22.2,
+    30.034,
+    -254.618
+   ],
+   "faces": [
+    3
+   ]
+  },
+  {
+   "name": "boxed coffee steam script",
+   "uuid": "19393a7b-7681-4010-bf8f-15b659dc933b",
+   "position": [
+    90.71,
+    24.517,
+    -255.601
+   ],
+   "faces": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ]
+  },
+  {
+   "name": "CLUTTERFLY MESH-Cupcakes",
+   "uuid": "1948631e-efce-42c2-9649-a277a107c7fe",
+   "position": [
+    22.436,
+    32.589,
+    -254.498
+   ],
+   "faces": [
+    3
+   ]
+  },
+  {
+   "name": "CLUTTERFLY MESH-ghost",
+   "uuid": "19a8a49f-5b69-4924-b007-2ce3a460d733",
+   "position": [
+    12.998,
+    27.501,
+    -254.795
+   ],
+   "faces": [
+    3
+   ]
+  },
+  {
+   "name": "boxed Window switch script",
+   "uuid": "1a11f5fa-3286-42c7-b9a6-a7e911e406c1",
+   "position": [
+    96.66,
+    21.117,
+    -255.601
+   ],
+   "faces": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ]
+  },
+  {
+   "name": "Free mesh-Summer Dress Kit",
+   "uuid": "1a5faf2d-560d-41d0-ba91-57cc55226737",
+   "position": [
+    53.834,
+    37.742,
+    -254.597
+   ],
+   "faces": [
+    1
+   ]
+  },
+  {
+   "name": "CLUTTERFLY MESH-bed #2",
+   "uuid": "1aff2c61-6119-4b65-8dbb-5da7d163ddd0",
+   "position": [
+    27.793,
+    22.58,
+    -254.795
+   ],
+   "faces": [
+    3
+   ]
+  },
+  {
+   "name": "box pack pbr2",
+   "uuid": "1c03fd30-8652-4f00-bfef-c49a5d307eb9",
+   "position": [
+    2.922,
+    21.738,
+    -117.63
+   ],
+   "faces": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ]
+  },
+  {
+   "name": "Free mesh-Straight Legged Pants",
+   "uuid": "1c6cb51d-7e4a-44d4-9b59-67364fa16357",
+   "position": [
+    48.131,
+    32.315,
+    -254.597
+   ],
+   "faces": [
+    1
+   ]
+  },
+  {
+   "name": "CLUTTERFLY MESH-cushions",
+   "uuid": "1d2dc305-1c5e-4b04-9c25-80d99c889b68",
+   "position": [
+    56.705,
+    22.58,
+    -254.795
+   ],
+   "faces": [
+    3
+   ]
+  },
+  {
+   "name": "Free mesh-fitted mesh one piece pants jumpsuit",
+   "uuid": "1d702327-7ce6-472d-85d1-3651e5d19c84",
+   "position": [
+    63.246,
+    34.138,
+    -254.8
+   ],
+   "faces": [
+    1
+   ]
+  },
+  {
+   "name": "SCULPTMAP-Corner bricks",
+   "uuid": "1d7986f2-758c-411d-ae63-2dc99ae43f47",
+   "position": [
+    26.403,
+    34.772,
+    -254.749
+   ],
+   "faces": [
+    4
+   ]
+  },
+  {
+   "name": "CLUTTERFLY MESH-wall decor -dream",
+   "uuid": "1e54424b-8be1-4ce1-9bdc-1cde3e754256",
+   "position": [
+    22.887,
+    22.58,
+    -254.795
+   ],
+   "faces": [
+    3
+   ]
+  },
+  {
+   "name": "CLUTTERFLY MESH-bed #5",
+   "uuid": "1f6183d4-622a-44ae-89a5-b211443aa59e",
+   "position": [
+    35.067,
+    22.58,
+    -254.795
+   ],
+   "faces": [
+    3
+   ]
+  },
+  {
+   "name": "Free mesh- Female Hoodie Top",
+   "uuid": "1fcbe58f-b823-4bc9-969b-4873335ac71f",
+   "position": [
+    49.973,
+    34.136,
+    -254.597
+   ],
+   "faces": [
+    1
+   ]
+  },
+  {
+   "name": "CLUTTERFLY MESH-Grand bedroom mesh kit",
+   "uuid": "1fd92e58-2abb-4eb2-b543-44592400fd91",
+   "position": [
+    29.469,
+    30.034,
+    -254.618
+   ],
+   "faces": [
+    3
+   ]
+  },
+  {
+   "name": "boxed Clock script",
+   "uuid": "21c84ce6-0a7e-42fe-a73d-36d99a3a731d",
+   "position": [
+    97.494,
+    21.967,
+    -255.598
+   ],
+   "faces": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ]
+  },
+  {
+   "name": "Free mesh-Apron",
+   "uuid": "21ef9b37-53a4-406c-afa3-ab0ffe70d6c5",
+   "position": [
+    42.324,
+    32.315,
+    -254.597
+   ],
+   "faces": [
+    1
+   ]
+  },
+  {
+   "name": "CLUTTERFLY MESH-Old World Sign",
+   "uuid": "22a320e6-0c85-49e1-87ab-7493210df5d2",
+   "position": [
+    24.642,
+    30.034,
+    -254.618
+   ],
+   "faces": [
+    3
+   ]
+  },
+  {
+   "name": "boxed Unpacker script",
+   "uuid": "22bc7d89-0599-447d-b0df-ac0c7deabba1",
+   "position": [
+    103.444,
+    23.667,
+    -255.598
+   ],
+   "faces": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ]
+  },
+  {
+   "name": "boxed vehicle seat  script",
+   "uuid": "24a1c2af-18e9-4c81-891b-ee67af5f5e72",
+   "position": [
+    103.444,
+    22.817,
+    -255.598
+   ],
+   "faces": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ]
+  },
+  {
+   "name": "boxed Mirror script",
+   "uuid": "2546f85a-298d-4269-a487-2e537238718b",
+   "position": [
+    92.41,
+    22.817,
+    -255.601
+   ],
+   "faces": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ]
+  },
+  {
+   "name": "Free mesh- Uniform Dress Kit",
+   "uuid": "2654898b-ff16-46ef-9e0d-33f25f18d9f4",
+   "position": [
+    48.121,
+    37.742,
+    -254.597
+   ],
+   "faces": [
+    1
+   ]
+  },
+  {
+   "name": "Free mesh-Jessica Nighty",
+   "uuid": "26ed3e13-3acc-4fcf-9fd6-b30f2189245a",
+   "position": [
+    59.366,
+    35.934,
+    -254.801
+   ],
+   "faces": [
+    1
+   ]
+  },
+  {
+   "name": "CLUTTERFLY MESH-walls",
+   "uuid": "2838bb53-0bd8-4f0a-aed7-46e350bf924d",
+   "position": [
+    38.785,
+    25.06,
+    -254.718
+   ],
+   "faces": [
+    3
+   ]
+  },
+  {
+   "name": "Free mesh-straight mini skirt",
+   "uuid": "28fc3f94-7d01-4d71-9ef8-0074287d48ed",
+   "position": [
+    59.371,
+    32.335,
+    -254.799
+   ],
+   "faces": [
+    1
+   ]
+  },
+  {
+   "name": "boxed Drink script",
+   "uuid": "29a4ddfb-c364-49b2-b22a-dba83f9ac594",
+   "position": [
+    97.494,
+    21.117,
+    -255.598
+   ],
+   "faces": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ]
+  },
+  {
+   "name": "Sculpty Sorter & MORE",
+   "uuid": "2b11bf17-9937-405c-b361-5898dda5100e",
+   "position": [
+    106.277,
+    21.732,
+    -254.625
+   ],
+   "faces": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ]
+  },
+  {
+   "name": "boxed invisible shoe script",
+   "uuid": "2b433517-96a6-4e87-bcad-57537ef55fe4",
+   "position": [
+    100.044,
+    24.517,
+    -255.598
+   ],
+   "faces": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ]
+  },
+  {
+   "name": "boxed welcome script",
+   "uuid": "2e4d9ebd-0d6a-4f92-9809-5f9147399e8c",
+   "position": [
+    96.66,
+    21.967,
+    -255.601
+   ],
+   "faces": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ]
+  },
+  {
+   "name": "Free mesh- Short Circle Skirt Kit",
+   "uuid": "2e910a34-ca8d-45c5-a55b-47071c9d98b5",
+   "position": [
+    51.949,
+    32.315,
+    -254.597
+   ],
+   "faces": [
+    1
+   ]
+  },
+  {
+   "name": "Primitive",
+   "uuid": "2eba8a66-e163-4320-b280-e4163261345a",
+   "position": [
+    5.059,
+    42.179,
+    -254.805
+   ],
+   "faces": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ]
+  },
+  {
+   "name": "Primitive",
+   "uuid": "896f3cf6-dc6b-42d7-8f34-40c91f0cae7a",
+   "position": [
+    4.959,
+    44.306,
+    -254.821
+   ],
+   "faces": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ]
+  },
+  {
+   "name": "CLUTTERFLY MESH-entry sign",
+   "uuid": "2ec76067-8352-43b2-8219-876fb2ad8359",
+   "position": [
+    36.622,
+    30.019,
+    -254.619
+   ],
+   "faces": [
+    3
+   ]
+  },
+  {
+   "name": "boxed Train script",
+   "uuid": "2efc88df-cf99-4309-a156-93455afd640b",
+   "position": [
+    96.66,
+    23.667,
+    -255.601
+   ],
+   "faces": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ]
+  },
+  {
+   "name": "Free mesh- Male Cuffed Sleeve Tshirt Kit",
+   "uuid": "2efef2cd-b4b5-419a-bf71-280016f2ac06",
+   "position": [
+    34.275,
+    32.562,
+    -254.724
+   ],
+   "faces": [
+    1
+   ]
+  },
+  {
+   "name": "SCULPTMAP-Tree trunks and stumps",
+   "uuid": "2fe4722b-d018-405c-997b-0df464b0439a",
+   "position": [
+    22.201,
+    39.276,
+    -254.721
+   ],
+   "faces": [
+    4
+   ]
+  },
+  {
+   "name": "CLUTTERFLY MESH-Ruffled Curtains",
+   "uuid": "3056e11e-2c67-41b2-b777-715576e51158",
+   "position": [
+    5.619,
+    32.537,
+    -254.539
+   ],
+   "faces": [
+    3
+   ]
+  },
+  {
+   "name": "box pack pbr",
+   "uuid": "3061027c-f4c6-4abf-ac1e-75853d44855e",
+   "position": [
+    2.922,
+    21.738,
+    -115.437
+   ],
+   "faces": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ]
+  },
+  {
+   "name": "CLUTTERFLY MESH- bean bag chairs",
+   "uuid": "30df31a5-668c-4c03-b073-3a896f72db3d",
+   "position": [
+    10.455,
+    27.679,
+    -254.371
+   ],
+   "faces": [
+    3
+   ]
+  },
+  {
+   "name": "CLUTTERFLY MESH-bed #4",
+   "uuid": "325d3311-612a-4ea5-80eb-7bdd72303eea",
+   "position": [
+    32.666,
+    22.58,
+    -254.795
+   ],
+   "faces": [
+    3
+   ]
+  },
+  {
+   "name": "CLUTTERFLY MESH-Table and Chair",
+   "uuid": "33b08864-87f5-49ea-ad5d-06f25f6945cc",
+   "position": [
+    55.738,
+    30.019,
+    -254.619
+   ],
+   "faces": [
+    3
+   ]
+  },
+  {
+   "name": "CLUTTERFLY MESH-pillows",
+   "uuid": "3580f4ea-6fc5-4306-9000-9358b3e51e08",
+   "position": [
+    48.987,
+    27.501,
+    -254.795
+   ],
+   "faces": [
+    3
+   ]
+  },
+  {
+   "name": "Free mesh-Strapless Mini Dress",
+   "uuid": "35a20a93-2449-4199-99aa-7d08354a1f8a",
+   "position": [
+    53.873,
+    34.136,
+    -254.597
+   ],
+   "faces": [
+    1
+   ]
+  },
+  {
+   "name": "CLUTTERFLY MESH-tables",
+   "uuid": "35f4ecf3-2282-436b-a726-4a140282f519",
+   "position": [
+    44.802,
+    22.58,
+    -254.795
+   ],
+   "faces": [
+    3
+   ]
+  },
+  {
+   "name": "Free mesh- Mans Pocket shirt",
+   "uuid": "383985b9-29cf-4bcc-b208-1c04cf6bf1e8",
+   "position": [
+    31.976,
+    32.574,
+    -254.724
+   ],
+   "faces": [
+    1
+   ]
+  },
+  {
+   "name": "CLUTTERFLY MESH-Tieback Curtains",
+   "uuid": "3a092dea-88b3-4757-a4f7-b6b5a5c115c5",
+   "position": [
+    7.997,
+    32.545,
+    -254.533
+   ],
+   "faces": [
+    3
+   ]
+  },
+  {
+   "name": "TEMPLATES-Crestval pants and capris",
+   "uuid": "3b6039a7-b4d8-4668-992d-e9deb6b3eaf4",
+   "position": [
+    64.596,
+    37.428,
+    -254.637
+   ],
+   "faces": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ]
+  },
+  {
+   "name": "SCULPTMAP-Windows",
+   "uuid": "3c93c670-4b80-4c2a-9bd1-9cd6c98bc16b",
+   "position": [
+    11.526,
+    37.109,
+    -254.774
+   ],
+   "faces": [
+    4
+   ]
+  },
+  {
+   "name": "boxed mirror sit script",
+   "uuid": "3d7fb2c0-6f03-4293-be2f-7207ebb536c7",
+   "position": [
+    100.894,
+    24.517,
+    -255.598
+   ],
+   "faces": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ]
+  },
+  {
+   "name": "Free mesh-Scarf Camisk",
+   "uuid": "3e77cdfc-1355-4d3b-9740-a0295a7c7fc9",
+   "position": [
+    61.314,
+    35.936,
+    -254.801
+   ],
+   "faces": [
+    1
+   ]
+  },
+  {
+   "name": "*OPENSIM ONLINE WEATHER SYSTEM  V4 VENDOR (BOXED)",
+   "uuid": "414957f1-6520-4b8b-a13c-0d33c7f9eeea",
+   "position": [
+    117.539,
+    23.017,
+    -253.543
+   ],
+   "faces": [
+    2
+   ]
+  },
+  {
+   "name": "Object",
+   "uuid": "f662239d-a6de-4cb7-b998-c5e54ecbea6e",
+   "position": [
+    118.795,
+    23.085,
+    -253.103
+   ],
+   "faces": [
+    4
+   ]
+  },
+  {
+   "name": "boxed green particle script",
+   "uuid": "4164acb0-529b-4fcd-a29c-cff82c22256d",
+   "position": [
+    99.194,
+    22.817,
+    -255.598
+   ],
+   "faces": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ]
+  },
+  {
+   "name": "boxed Group joiner script",
+   "uuid": "42252131-cd3b-4c2f-9ed8-92753211ae67",
+   "position": [
+    99.194,
+    21.967,
+    -255.598
+   ],
+   "faces": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ]
+  },
+  {
+   "name": "Object",
+   "uuid": "64159b4a-5cfc-4bab-ab4e-fced2cc744ce",
+   "position": [
+    1.368,
+    28.476,
+    -99.104
+   ],
+   "faces": [
+    0,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ]
+  },
+  {
+   "name": "TEMPLATES- Bolero and Tanks",
+   "uuid": "43793182-eefc-4b27-9433-07f4f27abe9f",
+   "position": [
+    63.498,
+    37.428,
+    -254.693
+   ],
+   "faces": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ]
+  },
+  {
+   "name": "Object",
+   "uuid": "f4dc22be-f40e-4d41-b5f8-ed05fa7f1814",
+   "position": [
+    1.368,
+    34.001,
+    -68.694
+   ],
+   "faces": [
+    0,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ]
+  },
+  {
+   "name": "CLUTTERFLY MESH-bare trees",
+   "uuid": "44979c5e-61d0-4b03-af14-307656bf67cc",
+   "position": [
+    25.042,
+    27.501,
+    -254.795
+   ],
+   "faces": [
+    3
+   ]
+  },
+  {
+   "name": "TEMPLATES-Cambridge lowrise denim",
+   "uuid": "46bcf764-9f13-42ed-824c-205ccd12c17d",
+   "position": [
+    59.821,
+    38.655,
+    -254.649
+   ],
+   "faces": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ]
+  },
+  {
+   "name": "CLUTTERFLY MESH-couch #1",
+   "uuid": "47b35acb-8b17-430a-87b1-2cd7546296c4",
+   "position": [
+    47.259,
+    22.58,
+    -254.795
+   ],
+   "faces": [
+    3
+   ]
+  },
+  {
+   "name": "Free mesh-Long straight skirt",
+   "uuid": "47db8242-8e50-4b92-931b-a4535c3ddc56",
+   "position": [
+    46.138,
+    34.116,
+    -254.597
+   ],
+   "faces": [
+    1
+   ]
+  },
+  {
+   "name": "CLUTTERFLY MESH-misc. wall decor",
+   "uuid": "480a3fcc-0341-4dc9-99e3-11fbe1f7292b",
+   "position": [
+    3.283,
+    30.121,
+    -254.371
+   ],
+   "faces": [
+    3
+   ]
+  },
+  {
+   "name": "boxed Loop sound script",
+   "uuid": "486b6115-1031-454b-abfb-b5d49a0db775",
+   "position": [
+    92.41,
+    24.517,
+    -255.601
+   ],
+   "faces": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ]
+  },
+  {
+   "name": "CLUTTERFLY MESH-pergola",
+   "uuid": "494756e3-4a14-4987-92f9-3e24d7c7b737",
+   "position": [
+    43.782,
+    30.019,
+    -254.619
+   ],
+   "faces": [
+    3
+   ]
+  },
+  {
+   "name": "SCULPTMAP-Shirt collars",
+   "uuid": "4a2bc8de-21b0-49e1-9fd0-f2a4aabfde60",
+   "position": [
+    26.403,
+    37.052,
+    -254.749
+   ],
+   "faces": [
+    4
+   ]
+  },
+  {
+   "name": "Full perm rigged ruffled top",
+   "uuid": "4a8408f3-7e9e-42d3-adac-3443be1bfc0a",
+   "position": [
+    38.512,
+    37.743,
+    -254.597
+   ],
+   "faces": [
+    1
+   ]
+  },
+  {
+   "name": "CLUTTERFLY MESH-boxed ornaments",
+   "uuid": "4b6a4f5a-abec-45e2-abe4-426dfe8b161d",
+   "position": [
+    17.938,
+    27.501,
+    -254.795
+   ],
+   "faces": [
+    3
+   ]
+  },
+  {
+   "name": "CLUTTERFLY MESH-Boho Chair and Ottoman",
+   "uuid": "4c1b55bf-d239-4dff-9a52-0b5b8a8caca4",
+   "position": [
+    9.951,
+    22.61,
+    -254.753
+   ],
+   "faces": [
+    3
+   ]
+  },
+  {
+   "name": "SCULPTMAP-Handles and Knobs",
+   "uuid": "4d04d7f4-9c04-4831-9c33-03aa9e065748",
+   "position": [
+    15.8,
+    37.099,
+    -254.759
+   ],
+   "faces": [
+    4
+   ]
+  },
+  {
+   "name": "SCULPTMAP-Arched Windows",
+   "uuid": "4d343aa6-5347-4a7c-8f53-cc0e3ed11ea1",
+   "position": [
+    2.914,
+    34.867,
+    -254.837
+   ],
+   "faces": [
+    4
+   ]
+  },
+  {
+   "name": "CLUTTERFLY MESH-store words",
+   "uuid": "4e281b8b-079a-4dda-a04d-5d05575460bb",
+   "position": [
+    43.466,
+    25.06,
+    -254.718
+   ],
+   "faces": [
+    3
+   ]
+  },
+  {
+   "name": "Paques/easter 2026 by ieko Catnap",
+   "uuid": "4f18d631-7254-4c49-b0eb-7668dab39811",
+   "position": [
+    78.129,
+    21.688,
+    -249.318
+   ],
+   "faces": [
+    3
+   ]
+  },
+  {
+   "name": "Free mesh-Peekaboo Mini Dress",
+   "uuid": "502cf2f5-0e36-4bdc-ba79-b33207e90708",
+   "position": [
+    40.359,
+    34.116,
+    -254.597
+   ],
+   "faces": [
+    1
+   ]
+  },
+  {
+   "name": "boxed Online notifier script",
+   "uuid": "5036c88d-f062-441f-ab61-055591e40c79",
+   "position": [
+    92.41,
+    21.117,
+    -255.601
+   ],
+   "faces": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ]
+  },
+  {
+   "name": "Free mesh- Halter Jumper Mesh Kit",
+   "uuid": "50e9e15b-cae4-4096-9bbc-44e9f9d98ae6",
+   "position": [
+    51.926,
+    37.742,
+    -254.597
+   ],
+   "faces": [
+    1
+   ]
+  },
+  {
+   "name": "CLUTTERFLY MESH-Lamp",
+   "uuid": "513e714a-832e-4072-b0ee-f8fc8224d27d",
+   "position": [
+    58.094,
+    30.019,
+    -254.619
+   ],
+   "faces": [
+    3
+   ]
+  },
+  {
+   "name": "CLUTTERFLY MESH-lounge chairs",
+   "uuid": "523cc3e7-374f-4edd-b48c-0b5e0c38b792",
+   "position": [
+    33.914,
+    25.075,
+    -254.62
+   ],
+   "faces": [
+    3
+   ]
+  },
+  {
+   "name": "TEMPLATES-Hampshire Halter tops",
+   "uuid": "525c0e21-b688-485c-9141-917e2a78683a",
+   "position": [
+    62.202,
+    38.655,
+    -254.693
+   ],
+   "faces": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ]
+  },
+  {
+   "name": "boxed Teleport script",
+   "uuid": "5489683c-9c3e-4468-bd97-507b2a876ab6",
+   "position": [
+    95.81,
+    23.667,
+    -255.601
+   ],
+   "faces": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ]
+  },
+  {
+   "name": "CLUTTERFLY MESH-trophys",
+   "uuid": "56831b63-ce09-49ef-a660-46f9883feb2e",
+   "position": [
+    21.924,
+    25.075,
+    -254.62
+   ],
+   "faces": [
+    3
+   ]
+  },
+  {
+   "name": "CLUTTERFLY MESH-mountain",
+   "uuid": "56c4b9c4-c573-402b-b26f-94a137a3a6b7",
+   "position": [
+    63.762,
+    22.58,
+    -254.795
+   ],
+   "faces": [
+    3
+   ]
+  },
+  {
+   "name": "boxed Profile pick on prim script",
+   "uuid": "58102acf-c977-450b-98ca-69128d985917",
+   "position": [
+    101.744,
+    21.117,
+    -255.598
+   ],
+   "faces": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ]
+  },
+  {
+   "name": "CLUTTERFLY MESH-Jewelry Parts #2",
+   "uuid": "59eb934e-bb32-4994-8aaf-ca249f5fbc9a",
+   "position": [
+    56.129,
+    27.501,
+    -254.795
+   ],
+   "faces": [
+    3
+   ]
+  },
+  {
+   "name": "CLUTTERFLY MESH-gingerbread house front",
+   "uuid": "5a0b603c-3d69-4441-a637-952e7ba75887",
+   "position": [
+    15.375,
+    27.501,
+    -254.795
+   ],
+   "faces": [
+    3
+   ]
+  },
+  {
+   "name": "boxed Rotating scripts",
+   "uuid": "5b60e12e-7287-4eb5-b67b-057571e5eb05",
+   "position": [
+    102.594,
+    23.667,
+    -255.598
+   ],
+   "faces": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ]
+  },
+  {
+   "name": "boxed Moving water scripts",
+   "uuid": "5bdc632c-ebc6-420c-ba50-a521cf1a26a1",
+   "position": [
+    100.894,
+    22.817,
+    -255.598
+   ],
+   "faces": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ]
+  },
+  {
+   "name": "TEMPLATES-TShirts",
+   "uuid": "5c408ec4-cb01-4d62-8027-e7ffdb762714",
+   "position": [
+    59.821,
+    37.428,
+    -254.649
+   ],
+   "faces": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ]
+  },
+  {
+   "name": "boxed Poseball script",
+   "uuid": "5c49bfb8-0c6a-4277-b87e-ae682d824908",
+   "position": [
+    101.744,
+    21.967,
+    -255.598
+   ],
+   "faces": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ]
+  },
+  {
+   "name": "SCULPTMAP-Ball Toppers",
+   "uuid": "5c529f9a-d369-4aab-bdef-0c6ba951fc6e",
+   "position": [
+    5.039,
+    37.105,
+    -254.824
+   ],
+   "faces": [
+    4
+   ]
+  },
+  {
+   "name": "CLUTTERFLY MESH-bookcase #1",
+   "uuid": "5c679b7a-ad5e-43e9-8e79-ef8975b56784",
+   "position": [
+    52.0,
+    22.58,
+    -254.795
+   ],
+   "faces": [
+    3
+   ]
+  },
+  {
+   "name": "Primitive",
+   "uuid": "6fe36416-bc72-4664-9773-63e98718fd63",
+   "position": [
+    12.13,
+    45.752,
+    -255.048
+   ],
+   "faces": [
+    0
+   ]
+  },
+  {
+   "name": "boxed dripple script",
+   "uuid": "5dd700c0-c390-4c87-8b09-a9d66d4af852",
+   "position": [
+    90.71,
+    21.967,
+    -255.601
+   ],
+   "faces": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ]
+  },
+  {
+   "name": "Free mesh- Half Tee Kit",
+   "uuid": "5e1db787-538b-428e-b80d-75512c86c29e",
+   "position": [
+    53.853,
+    32.315,
+    -254.597
+   ],
+   "faces": [
+    1
+   ]
+  },
+  {
+   "name": "SCULPTMAP-Chain Links",
+   "uuid": "5ffd21fc-9c9c-497d-85d4-d7397b0e3bdc",
+   "position": [
+    7.249,
+    39.34,
+    -254.812
+   ],
+   "faces": [
+    4
+   ]
+  },
+  {
+   "name": "CLUTTERFLY MESH-bookcase #2",
+   "uuid": "602274fd-cb1f-4d1b-a9fb-7d8cd9b8e392",
+   "position": [
+    54.323,
+    22.58,
+    -254.795
+   ],
+   "faces": [
+    3
+   ]
+  },
+  {
+   "name": "Free Mesh Retro Pants Kit",
+   "uuid": "606245b3-87b1-4732-b10e-b611df2096b0",
+   "position": [
+    49.982,
+    37.742,
+    -254.597
+   ],
+   "faces": [
+    1
+   ]
+  },
+  {
+   "name": "CLUTTERFLY MESH-horse trough planter",
+   "uuid": "6067c629-08c5-4b4a-9460-046079f74101",
+   "position": [
+    31.445,
+    25.075,
+    -254.62
+   ],
+   "faces": [
+    3
+   ]
+  },
+  {
+   "name": "TEMPLATES-Bra and panties",
+   "uuid": "61aa8652-d910-44bb-b2f4-9339ef34b743",
+   "position": [
+    63.498,
+    38.655,
+    -254.693
+   ],
+   "faces": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ]
+  },
+  {
+   "name": "CLUTTERFLY MESH- rugs",
+   "uuid": "626c0269-881e-4ef8-b94d-d6d22fb048f9",
+   "position": [
+    8.0,
+    27.679,
+    -254.361
+   ],
+   "faces": [
+    3
+   ]
+  },
+  {
+   "name": "SHAPES VENDOR new functional",
+   "uuid": "62e5fa92-cbcf-4ba3-86e8-6b82a899e556",
+   "position": [
+    2.385,
+    26.105,
+    -224.686
+   ],
+   "faces": [
+    5,
+    6,
+    7,
+    8
+   ]
+  },
+  {
+   "name": "SHAPES VENDOR",
+   "uuid": "0983f29c-9f0b-4528-ad3b-5583fdb74dc3",
+   "position": [
+    2.299,
+    24.399,
+    -224.686
+   ],
+   "faces": [
+    0
+   ]
+  },
+  {
+   "name": "SHAPES VENDOR",
+   "uuid": "bd652bd7-7700-4229-8118-016a29bb126b",
+   "position": [
+    2.299,
+    23.503,
+    -224.686
+   ],
+   "faces": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ]
+  },
+  {
+   "name": "Free mesh-Retro Babydoll dress",
+   "uuid": "62f75df1-33dd-4836-b5d2-c67b7f732879",
+   "position": [
+    44.243,
+    32.315,
+    -254.597
+   ],
+   "faces": [
+    1
+   ]
+  },
+  {
+   "name": "Free Mesh Open Sweater Kit",
+   "uuid": "630e0ea2-e2d7-4c15-a6df-367e1df3caf1",
+   "position": [
+    44.25,
+    37.743,
+    -254.501
+   ],
+   "faces": [
+    1
+   ]
+  },
+  {
+   "name": "CLUTTERFLY MESH-rocks",
+   "uuid": "649f3c38-573f-46bd-bbfc-7596c1a9e128",
+   "position": [
+    36.434,
+    25.06,
+    -254.718
+   ],
+   "faces": [
+    3
+   ]
+  },
+  {
+   "name": "Free mesh- Male Pants",
+   "uuid": "64c238ce-9563-488a-8587-6dfc4efdcf37",
+   "position": [
+    36.538,
+    32.6,
+    -254.724
+   ],
+   "faces": [
+    1
+   ]
+  },
+  {
+   "name": "boxed declouder",
+   "uuid": "654e900a-6dc3-4df9-8819-5510529aa9c9",
+   "position": [
+    90.71,
+    23.667,
+    -255.601
+   ],
+   "faces": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ]
+  },
+  {
+   "name": "boxed book script",
+   "uuid": "655bc4cc-06c6-477d-b222-f99dbe53a637",
+   "position": [
+    89.86,
+    23.667,
+    -255.601
+   ],
+   "faces": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ]
+  },
+  {
+   "name": "CLUTTERFLY MESH-easel and frames",
+   "uuid": "6585e0da-3866-4a2a-88e1-7319d7d6f03d",
+   "position": [
+    34.524,
+    27.501,
+    -254.795
+   ],
+   "faces": [
+    3
+   ]
+  },
+  {
+   "name": "boxed swing script",
+   "uuid": "658ab7a7-3b25-42b4-aab7-b1dc07bbb6aa",
+   "position": [
+    95.81,
+    24.517,
+    -255.601
+   ],
+   "faces": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ]
+  },
+  {
+   "name": "Free mesh-Peekaboo Formal Gown",
+   "uuid": "6594f556-e413-48ef-9305-a076bd88f23c",
+   "position": [
+    42.354,
+    37.743,
+    -254.597
+   ],
+   "faces": [
+    1
+   ]
+  },
+  {
+   "name": "CLUTTERFLY MESH-Tapestry",
+   "uuid": "65c59ff0-a581-47d5-b084-eddcfd9fe763",
+   "position": [
+    3.014,
+    25.05,
+    -254.564
+   ],
+   "faces": [
+    3
+   ]
+  },
+  {
+   "name": "CLUTTERFLY MESH-balloons",
+   "uuid": "669b1e0e-8193-4ce6-acaf-41a5ad66f570",
+   "position": [
+    27.419,
+    27.501,
+    -254.795
+   ],
+   "faces": [
+    3
+   ]
+  },
+  {
+   "name": "SCULPTMAP-Winter set",
+   "uuid": "669b6143-5fe4-4033-a161-e56ff9d3bdf2",
+   "position": [
+    22.201,
+    34.782,
+    -254.721
+   ],
+   "faces": [
+    4
+   ]
+  },
+  {
+   "name": "CLUTTERFLY MESH-pod chair",
+   "uuid": "670e76cc-d4d6-417a-a1f9-a3258d30d0b7",
+   "position": [
+    15.92,
+    22.58,
+    -254.795
+   ],
+   "faces": [
+    3
+   ]
+  },
+  {
+   "name": "Free mesh-Tutleneck tank",
+   "uuid": "68cc2f1d-4826-4a72-8903-c5189a4dbba5",
+   "position": [
+    65.09,
+    32.343,
+    -254.8
+   ],
+   "faces": [
+    1
+   ]
+  },
+  {
+   "name": "CLUTTERFLY MESH-torso display",
+   "uuid": "68fb9e3d-2468-4aed-a17f-3404c37b66a9",
+   "position": [
+    48.183,
+    25.06,
+    -254.718
+   ],
+   "faces": [
+    3
+   ]
+  },
+  {
+   "name": "boxed Dice script",
+   "uuid": "690ca9a2-62cb-47c6-900a-b73327247f5f",
+   "position": [
+    90.71,
+    22.817,
+    -255.601
+   ],
+   "faces": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ]
+  },
+  {
+   "name": "Free mesh-Camisk Kit",
+   "uuid": "696c3f4c-747d-4335-ada2-02822f72ee1e",
+   "position": [
+    51.912,
+    34.136,
+    -254.597
+   ],
+   "faces": [
+    1
+   ]
+  },
+  {
+   "name": "boxed mirror sit script 1",
+   "uuid": "6b6c5fd7-9f06-424a-bdc7-781862b21c16",
+   "position": [
+    100.894,
+    23.667,
+    -255.598
+   ],
+   "faces": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ]
+  },
+  {
+   "name": "Free mesh-Snik Dress",
+   "uuid": "6bf6c8b2-d067-459d-bb4e-9ccc1e8c09a9",
+   "position": [
+    57.509,
+    35.931,
+    -254.801
+   ],
+   "faces": [
+    1
+   ]
+  },
+  {
+   "name": "CLUTTERFLY MESH-Market tables",
+   "uuid": "6ce1f7df-96db-41c9-a2c9-5c59e4710d30",
+   "position": [
+    19.954,
+    32.581,
+    -254.504
+   ],
+   "faces": [
+    3
+   ]
+  },
+  {
+   "name": "boxed slow rotation script",
+   "uuid": "6f136662-5bd2-4447-a42a-f6881c45d3fa",
+   "position": [
+    94.96,
+    23.667,
+    -255.601
+   ],
+   "faces": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ]
+  },
+  {
+   "name": "boxed Graffity board script 1",
+   "uuid": "70ff28b8-194c-445f-b1c7-516fb068eb6f",
+   "position": [
+    99.194,
+    23.667,
+    -255.598
+   ],
+   "faces": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ]
+  },
+  {
+   "name": "CLUTTERFLY MESH-love wall decor",
+   "uuid": "723508e2-675d-4ec2-abfe-8e9ef301fca8",
+   "position": [
+    5.572,
+    30.121,
+    -254.371
+   ],
+   "faces": [
+    3
+   ]
+  },
+  {
+   "name": "SCULPTMAP-Banners and Balloons",
+   "uuid": "7438d906-be59-48ca-b7ac-14064baf4079",
+   "position": [
+    28.516,
+    39.265,
+    -254.749
+   ],
+   "faces": [
+    4
+   ]
+  },
+  {
+   "name": "boxed Light on/off script",
+   "uuid": "748d479f-fcdb-48fd-b5fd-0f3e82c6d847",
+   "position": [
+    100.044,
+    22.817,
+    -255.598
+   ],
+   "faces": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ]
+  },
+  {
+   "name": "boxed Total's Fractal scriptmagic",
+   "uuid": "74b6d69d-dba8-4e98-a42c-4b75552f6c37",
+   "position": [
+    95.81,
+    21.117,
+    -255.601
+   ],
+   "faces": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ]
+  },
+  {
+   "name": "CLUTTERFLY MESH-jewelry parts",
+   "uuid": "7570953e-319f-4962-b37c-cfa7449eb410",
+   "position": [
+    13.537,
+    22.581,
+    -254.795
+   ],
+   "faces": [
+    3
+   ]
+  },
+  {
+   "name": "Free mesh-Razorback Gown",
+   "uuid": "758ccbd8-fb18-4a33-b7df-5ce1e627146c",
+   "position": [
+    61.317,
+    34.135,
+    -254.8
+   ],
+   "faces": [
+    1
+   ]
+  },
+  {
+   "name": "Free mesh-Peasant tube top",
+   "uuid": "76003e28-da54-4e64-8025-6b738f286e48",
+   "position": [
+    38.478,
+    32.315,
+    -254.597
+   ],
+   "faces": [
+    1
+   ]
+  },
+  {
+   "name": "SCULPTMAP-scarves",
+   "uuid": "776d56d1-6d67-450d-864a-84a4b4949ef9",
+   "position": [
+    28.516,
+    34.771,
+    -254.749
+   ],
+   "faces": [
+    4
+   ]
+  },
+  {
+   "name": "Object",
+   "uuid": "09550af3-ed43-42bd-93d3-66b115eb3728",
+   "position": [
+    1.719,
+    28.592,
+    -122.312
+   ],
+   "faces": [
+    0,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ]
+  },
+  {
+   "name": "CLUTTERFLY MESH-bent sign",
+   "uuid": "795be788-d2c9-4d67-ae8e-e6e72d9f2d70",
+   "position": [
+    34.267,
+    30.019,
+    -254.619
+   ],
+   "faces": [
+    3
+   ]
+  },
+  {
+   "name": "02",
+   "uuid": "79742bca-eb5d-43c8-827e-b5e4ad089921",
+   "position": [
+    1.36,
+    29.596,
+    -54.067
+   ],
+   "faces": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ]
+  },
+  {
+   "name": "Object",
+   "uuid": "205c0ad0-2132-45eb-b582-a510dc47df60",
+   "position": [
+    1.36,
+    29.596,
+    -53.359
+   ],
+   "faces": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ]
+  },
+  {
+   "name": "Free mesh-Little Babydoll Top",
+   "uuid": "79b8f61c-b813-4c03-9412-230d442c9c71",
+   "position": [
+    59.417,
+    35.913,
+    -254.597
+   ],
+   "faces": [
+    1
+   ]
+  },
+  {
+   "name": "CLUTTERFLY MESH-Boho Light",
+   "uuid": "79c77afb-9e5e-4077-909b-7e46b37decf6",
+   "position": [
+    11.615,
+    22.61,
+    -254.753
+   ],
+   "faces": [
+    3
+   ]
+  },
+  {
+   "name": "Mesh items from www.Archive3D.net",
+   "uuid": "7a2219d9-f328-4d11-94cb-e45cbda66590",
+   "position": [
+    5.353,
+    25.058,
+    -254.623
+   ],
+   "faces": [
+    3
+   ]
+  },
+  {
+   "name": "*SPECIAL EEP SKY SET- NOSFERATU (BOXED)",
+   "uuid": "7b690dce-15d8-418d-98c9-122cabdb1608",
+   "position": [
+    110.674,
+    21.512,
+    -250.331
+   ],
+   "faces": [
+    2
+   ]
+  },
+  {
+   "name": "CLUTTERFLY MESH-cartoon trees",
+   "uuid": "7b747729-7413-40e0-94aa-467a3a4f1431",
+   "position": [
+    41.706,
+    27.501,
+    -254.795
+   ],
+   "faces": [
+    3
+   ]
+  },
+  {
+   "name": "SCULPTMAP-Ties",
+   "uuid": "7bf673b4-7c94-4483-a4b6-5bde8d320753",
+   "position": [
+    24.301,
+    37.075,
+    -254.749
+   ],
+   "faces": [
+    4
+   ]
+  },
+  {
+   "name": "CLUTTERFLY MESH-gift boxes",
+   "uuid": "7c4f68d1-40bc-4351-bfed-d2fea8cb42af",
+   "position": [
+    32.168,
+    27.501,
+    -254.795
+   ],
+   "faces": [
+    3
+   ]
+  },
+  {
+   "name": "CLUTTERFLY MESH-hangers",
+   "uuid": "7d531b50-67f7-44d6-b363-47c65173706b",
+   "position": [
+    55.151,
+    25.06,
+    -254.718
+   ],
+   "faces": [
+    3
+   ]
+  },
+  {
+   "name": "CLUTTERFLY MESH-vase #6",
+   "uuid": "7d870f77-02a1-465a-9012-3c9b113664f5",
+   "position": [
+    12.411,
+    25.075,
+    -254.62
+   ],
+   "faces": [
+    3
+   ]
+  },
+  {
+   "name": "SCULPTMAP-Mushrooms",
+   "uuid": "7de5c4f2-e245-4859-9d1a-4c17e6b5c200",
+   "position": [
+    15.8,
+    34.819,
+    -254.759
+   ],
+   "faces": [
+    4
+   ]
+  },
+  {
+   "name": "CLUTTERFLY MESH-cake",
+   "uuid": "7df5205e-1130-4235-9587-5b41faded0f8",
+   "position": [
+    29.775,
+    27.501,
+    -254.795
+   ],
+   "faces": [
+    3
+   ]
+  },
+  {
+   "name": "TEMPLATES-Rockport summer dresses",
+   "uuid": "7f1773db-7e8b-4396-9c74-c292f451081c",
+   "position": [
+    65.892,
+    37.428,
+    -254.66
+   ],
+   "faces": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ]
+  },
+  {
+   "name": "Free mesh- triple ruffled dress",
+   "uuid": "7f2285fc-ca4b-46ca-a4e6-29b484121ec3",
+   "position": [
+    42.301,
+    34.116,
+    -254.597
+   ],
+   "faces": [
+    1
+   ]
+  },
+  {
+   "name": "Free mesh-Bandana Top",
+   "uuid": "7fa4b621-7807-4125-a028-66d439168894",
+   "position": [
+    44.279,
+    34.116,
+    -254.597
+   ],
+   "faces": [
+    1
+   ]
+  },
+  {
+   "name": "CLUTTERFLY MESH-Desk",
+   "uuid": "8088270c-8eca-4e67-b225-6954cbe1fe6d",
+   "position": [
+    39.033,
+    30.019,
+    -254.619
+   ],
+   "faces": [
+    3
+   ]
+  },
+  {
+   "name": "Free mesh-Razorback Girly Tank",
+   "uuid": "815c8f69-0446-4957-a868-fb863ec68482",
+   "position": [
+    40.38,
+    32.315,
+    -254.597
+   ],
+   "faces": [
+    1
+   ]
+  },
+  {
+   "name": "Free mesh- Designer Mini Dress",
+   "uuid": "81c8f4fe-2eab-47e8-b5a2-021ade2e13fd",
+   "position": [
+    38.467,
+    34.116,
+    -254.597
+   ],
+   "faces": [
+    1
+   ]
+  },
+  {
+   "name": "boxed white smoke script",
+   "uuid": "81d78edc-4205-4ec5-badd-e938d1bf3b28",
+   "position": [
+    104.294,
+    21.138,
+    -255.598
+   ],
+   "faces": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ]
+  },
+  {
+   "name": "CLUTTERFLY MESH-cozy couch and chair",
+   "uuid": "82afac5f-ee29-4d9d-93ae-e33f89bbfe6c",
+   "position": [
+    20.602,
+    22.58,
+    -254.795
+   ],
+   "faces": [
+    3
+   ]
+  },
+  {
+   "name": "TEMPLATES-Latex",
+   "uuid": "839dd4ad-2d17-49c5-8240-00e65588c78c",
+   "position": [
+    57.328,
+    38.655,
+    -254.635
+   ],
+   "faces": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ]
+  },
+  {
+   "name": "Free mesh-Simple Collar Dress Mesh Kit",
+   "uuid": "83c3c127-318e-4945-afe8-44ac773e2bb2",
+   "position": [
+    53.887,
+    35.939,
+    -254.597
+   ],
+   "faces": [
+    1
+   ]
+  },
+  {
+   "name": "SCULPTMAP-teddy bear",
+   "uuid": "85e33dbd-77c8-4993-a65b-4770caa74381",
+   "position": [
+    28.516,
+    37.051,
+    -254.749
+   ],
+   "faces": [
+    4
+   ]
+  },
+  {
+   "name": "boxed Vomit script",
+   "uuid": "870126a2-d2d1-409c-8eff-76f3cb3b861e",
+   "position": [
+    103.444,
+    21.967,
+    -255.598
+   ],
+   "faces": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ]
+  },
+  {
+   "name": "CLUTTERFLY MESH-Tbone Steak",
+   "uuid": "88dae4cb-b9e1-4b4e-895c-73742c47c736",
+   "position": [
+    24.82,
+    32.596,
+    -254.492
+   ],
+   "faces": [
+    3
+   ]
+  },
+  {
+   "name": "Free mesh-Ruffled bottom dress",
+   "uuid": "892c2c2b-93fa-466e-9495-1691208fffdb",
+   "position": [
+    63.248,
+    32.341,
+    -254.8
+   ],
+   "faces": [
+    1
+   ]
+  },
+  {
+   "name": "boxed Multisitter script",
+   "uuid": "89ac3131-d330-4402-8258-d1b801764e1c",
+   "position": [
+    100.894,
+    21.967,
+    -255.598
+   ],
+   "faces": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ]
+  },
+  {
+   "name": "Object",
+   "uuid": "f029825b-7811-4639-9528-7a82bbba056d",
+   "position": [
+    1.913,
+    34.046,
+    -154.79
+   ],
+   "faces": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ]
+  },
+  {
+   "name": "CLUTTERFLY MESH-store displays",
+   "uuid": "89f401e4-a6ed-48fe-a712-1e53df4b96d6",
+   "position": [
+    45.817,
+    25.06,
+    -254.718
+   ],
+   "faces": [
+    3
+   ]
+  },
+  {
+   "name": "Free-full perm Bib Dress Mesh Kit",
+   "uuid": "8c896972-1e4d-4221-88e0-2d2a829b7b22",
+   "position": [
+    46.11,
+    37.743,
+    -254.597
+   ],
+   "faces": [
+    1
+   ]
+  },
+  {
+   "name": "boxed Bubble script",
+   "uuid": "8d053263-cfc1-46a2-aa2b-dae1d88c70f0",
+   "position": [
+    89.86,
+    21.967,
+    -255.601
+   ],
+   "faces": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ]
+  },
+  {
+   "name": "CLUTTERFLY MESH-outdoor coffee shop",
+   "uuid": "8d44cfd6-11c8-486e-9b3e-1c6a3324733b",
+   "position": [
+    14.797,
+    25.075,
+    -254.62
+   ],
+   "faces": [
+    3
+   ]
+  },
+  {
+   "name": "TEXT SCROLLER",
+   "uuid": "8d5970b3-e345-4005-8c17-a933f88f8e59",
+   "position": [
+    77.741,
+    22.331,
+    -255.711
+   ],
+   "faces": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ]
+  },
+  {
+   "name": "Primitive",
+   "uuid": "1edf083e-d3e9-4765-be79-233b4f965122",
+   "position": [
+    81.741,
+    22.331,
+    -255.711
+   ],
+   "faces": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ]
+  },
+  {
+   "name": "Primitive",
+   "uuid": "291d1352-3f4b-424c-ae1f-7f0a19301325",
+   "position": [
+    80.241,
+    22.331,
+    -255.711
+   ],
+   "faces": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ]
+  },
+  {
+   "name": "Primitive",
+   "uuid": "5152db2a-fd03-447e-8401-76306cac061a",
+   "position": [
+    78.741,
+    22.331,
+    -255.711
+   ],
+   "faces": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ]
+  },
+  {
+   "name": "Primitive",
+   "uuid": "6099e0a8-30f8-427e-9673-4b880103f9f7",
+   "position": [
+    78.241,
+    22.331,
+    -255.711
+   ],
+   "faces": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ]
+  },
+  {
+   "name": "Primitive",
+   "uuid": "82380e78-3fd5-4a38-81ac-469da3c03f12",
+   "position": [
+    79.741,
+    22.331,
+    -255.711
+   ],
+   "faces": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ]
+  },
+  {
+   "name": "Primitive",
+   "uuid": "85ff2037-38cb-41b6-b34b-e26e5a235a63",
+   "position": [
+    79.241,
+    22.331,
+    -255.711
+   ],
+   "faces": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ]
+  },
+  {
+   "name": "Primitive",
+   "uuid": "aa15f3b5-6c77-4523-b8b7-73e1f850eb66",
+   "position": [
+    80.741,
+    22.331,
+    -255.711
+   ],
+   "faces": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ]
+  },
+  {
+   "name": "Primitive",
+   "uuid": "d1e93a72-6e4a-4c4c-8137-9c7afba1039a",
+   "position": [
+    82.241,
+    22.331,
+    -255.711
+   ],
+   "faces": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ]
+  },
+  {
+   "name": "Primitive",
+   "uuid": "eb571eb5-b379-458c-b2ce-e3c00c201a08",
+   "position": [
+    81.241,
+    22.331,
+    -255.711
+   ],
+   "faces": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ]
+  },
+  {
+   "name": "boxed Notecard script",
+   "uuid": "8d9fb1bc-f42e-4518-8db3-0fa768146c71",
+   "position": [
+    92.41,
+    21.967,
+    -255.601
+   ],
+   "faces": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ]
+  },
+  {
+   "name": "boxed Posestand TS",
+   "uuid": "8e90f402-5cc5-4614-bc04-db4f6c66d2a4",
+   "position": [
+    93.26,
+    21.967,
+    -255.601
+   ],
+   "faces": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ]
+  },
+  {
+   "name": "Free Mesh Scarf Dress Full perms",
+   "uuid": "8ef56b48-49cb-44d9-8024-395819ed73c3",
+   "position": [
+    49.948,
+    35.939,
+    -254.597
+   ],
+   "faces": [
+    1
+   ]
+  },
+  {
+   "name": "Object",
+   "uuid": "ac78ec72-7b01-438d-bd6e-e35697e63859",
+   "position": [
+    1.263,
+    34.523,
+    -114.43
+   ],
+   "faces": [
+    0,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ]
+  },
+  {
+   "name": "Free mesh- Ruffled Half Tee Kit",
+   "uuid": "8f999065-9b68-4ef0-b273-7d1c919abccd",
+   "position": [
+    55.769,
+    35.939,
+    -254.597
+   ],
+   "faces": [
+    1
+   ]
+  },
+  {
+   "name": "boxed Air flight script",
+   "uuid": "90a7cd5b-9b69-4b4a-bb28-6e18c4911f69",
+   "position": [
+    97.494,
+    24.517,
+    -255.598
+   ],
+   "faces": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ]
+  },
+  {
+   "name": "01",
+   "uuid": "90ac92e3-441b-403f-9e5c-25d1c05e7feb",
+   "position": [
+    1.36,
+    23.25,
+    -54.121
+   ],
+   "faces": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ]
+  },
+  {
+   "name": "Object",
+   "uuid": "323535dd-d1aa-491a-9519-5d5cb10c6cfc",
+   "position": [
+    1.36,
+    23.25,
+    -53.473
+   ],
+   "faces": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ]
+  },
+  {
+   "name": "SCULPTMAP-Scarf",
+   "uuid": "91d59f96-5c77-4e42-8969-25ea48520c3c",
+   "position": [
+    7.178,
+    34.846,
+    -254.791
+   ],
+   "faces": [
+    4
+   ]
+  },
+  {
+   "name": "boxed visitor list script",
+   "uuid": "91e696c3-9cbf-4253-84ed-097dd1bf3e75",
+   "position": [
+    96.66,
+    22.817,
+    -255.601
+   ],
+   "faces": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ]
+  },
+  {
+   "name": "CLUTTERFLY MESH-Bathtub",
+   "uuid": "930919ff-e016-4467-8f6e-d69e6fa9819c",
+   "position": [
+    5.214,
+    22.61,
+    -254.753
+   ],
+   "faces": [
+    3
+   ]
+  },
+  {
+   "name": "Free mesh-Belted Camisk",
+   "uuid": "93909405-7916-4d68-8fe9-654e97576466",
+   "position": [
+    63.243,
+    35.939,
+    -254.801
+   ],
+   "faces": [
+    1
+   ]
+  },
+  {
+   "name": "Object",
+   "uuid": "93ee07fb-b326-46c3-bcb4-dc943cb82b6a",
+   "position": [
+    1.681,
+    34.83,
+    -140.408
+   ],
+   "faces": [
+    0,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ]
+  },
+  {
+   "name": "boxed fire script",
+   "uuid": "951f54ee-49fd-430d-b169-a3aa7d3da0ac",
+   "position": [
+    91.56,
+    24.517,
+    -255.601
+   ],
+   "faces": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ]
+  },
+  {
+   "name": "Free Rigged Mesh Shorts Kit",
+   "uuid": "95827327-0513-43c8-8215-944fb27bf4d3",
+   "position": [
+    38.518,
+    35.913,
+    -254.597
+   ],
+   "faces": [
+    1
+   ]
+  },
+  {
+   "name": "boxed Graffity board script",
+   "uuid": "965faa10-9884-4313-8434-4e1e5e9838af",
+   "position": [
+    99.194,
+    24.517,
+    -255.598
+   ],
+   "faces": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ]
+  },
+  {
+   "name": "TEMPLATES-Crepe skirt and top",
+   "uuid": "9768005e-ac70-49a6-b867-35e53661e3e9",
+   "position": [
+    58.624,
+    38.655,
+    -254.635
+   ],
+   "faces": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ]
+  },
+  {
+   "name": "CLUTTERFLY MESH-future displays",
+   "uuid": "9811efd3-bc9e-42e9-9aae-e9a1d2d24e8d",
+   "position": [
+    57.535,
+    25.06,
+    -254.718
+   ],
+   "faces": [
+    3
+   ]
+  },
+  {
+   "name": "boxed freeview tvscreen script",
+   "uuid": "9bc5f089-e72d-4d81-9cd8-5c2eecca4286",
+   "position": [
+    98.344,
+    21.117,
+    -255.598
+   ],
+   "faces": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ]
+  },
+  {
+   "name": "boxed loop animation script",
+   "uuid": "9bd12660-3dee-42d1-93b5-f7b171a342eb",
+   "position": [
+    100.044,
+    21.967,
+    -255.598
+   ],
+   "faces": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ]
+  },
+  {
+   "name": "SCULPTMAP-Pillers",
+   "uuid": "9c98fd14-43df-4dcf-932d-1d49656c86a3",
+   "position": [
+    17.918,
+    37.071,
+    -254.746
+   ],
+   "faces": [
+    4
+   ]
+  },
+  {
+   "name": "SCULPTMAP-Table and Umbrellas",
+   "uuid": "9f03d0ca-6adb-4842-bf3f-0de0f07ce9d2",
+   "position": [
+    20.046,
+    34.782,
+    -254.733
+   ],
+   "faces": [
+    4
+   ]
+  },
+  {
+   "name": "CLUTTERFLY MESH-vases",
+   "uuid": "9fbb2d34-97c8-44d8-91e1-019894c9d914",
+   "position": [
+    10.064,
+    25.075,
+    -254.62
+   ],
+   "faces": [
+    3
+   ]
+  },
+  {
+   "name": "boxed Flyer script",
+   "uuid": "9fe6522a-69da-49e3-bfea-e5a062b320c5",
+   "position": [
+    98.344,
+    21.967,
+    -255.598
+   ],
+   "faces": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ]
+  },
+  {
+   "name": "CLUTTERFLY MESH-Port Airy Vases",
+   "uuid": "a08818d1-a97c-4173-9ef9-9fe1f0be296e",
+   "position": [
+    26.987,
+    30.034,
+    -254.618
+   ],
+   "faces": [
+    3
+   ]
+  },
+  {
+   "name": "boxed touch toggle script",
+   "uuid": "a0b4f3d2-a92f-4fd8-a7bd-a4c144ba2c5c",
+   "position": [
+    96.66,
+    24.517,
+    -255.601
+   ],
+   "faces": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ]
+  },
+  {
+   "name": "SCULPTMAP-Covered decks",
+   "uuid": "a0f49e72-c533-4571-b85f-a86e70688d49",
+   "position": [
+    11.526,
+    34.829,
+    -254.774
+   ],
+   "faces": [
+    4
+   ]
+  },
+  {
+   "name": "CLUTTERFLY MESH-wonky shelf",
+   "uuid": "a1c9b1f5-95ae-4f46-a8a9-1794e987b0d6",
+   "position": [
+    29.108,
+    25.075,
+    -254.62
+   ],
+   "faces": [
+    3
+   ]
+  },
+  {
+   "name": "boxed Glow script",
+   "uuid": "a1ca6216-e268-44aa-b3ef-192cdc612826",
+   "position": [
+    91.56,
+    21.967,
+    -255.601
+   ],
+   "faces": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ]
+  },
+  {
+   "name": "CAT",
+   "uuid": "09f5ff2c-2eb6-4790-8990-e5e98f2c90ad",
+   "position": [
+    5.865,
+    23.781,
+    -185.039
+   ],
+   "faces": [
+    0
+   ]
+  },
+  {
+   "name": "Gothic",
+   "uuid": "0a40693f-71ad-4052-acdd-4d535dd568ad",
+   "position": [
+    6.96,
+    26.386,
+    -183.636
+   ],
+   "faces": [
+    0,
+    2
+   ]
+  },
+  {
+   "name": "CAT",
+   "uuid": "0bf01f2a-ffef-4383-aaf6-5677529107cf",
+   "position": [
+    6.23,
+    23.127,
+    -184.571
+   ],
+   "faces": [
+    0
+   ]
+  },
+  {
+   "name": "DISP_30",
+   "uuid": "0dcbe9a4-d3f5-4b67-b246-cb85bc3cf9dc",
+   "position": [
+    5.656,
+    22.655,
+    -191.258
+   ],
+   "faces": [
+    0,
+    2
+   ]
+  },
+  {
+   "name": "DISP_27",
+   "uuid": "10e25915-8153-408a-902c-79e633baec6e",
+   "position": [
+    5.322,
+    22.655,
+    -188.54
+   ],
+   "faces": [
+    0,
+    2
+   ]
+  },
+  {
+   "name": "CAT",
+   "uuid": "1134d5af-1f59-4432-aa76-a4e04a2de4d1",
+   "position": [
+    7.326,
+    24.427,
+    -183.169
+   ],
+   "faces": [
+    0
+   ]
+  },
+  {
+   "name": "DISP_4",
+   "uuid": "133604bc-699e-49b0-948b-97e580e1e3bd",
+   "position": [
+    5.433,
+    26.104,
+    -189.45
+   ],
+   "faces": [
+    0,
+    2
+   ]
+  },
+  {
+   "name": "CAT",
+   "uuid": "13d1b001-6545-45ed-9463-2e40f4c70fe5",
+   "position": [
+    6.23,
+    22.473,
+    -184.571
+   ],
+   "faces": [
+    0
+   ]
+  },
+  {
+   "name": "CAT",
+   "uuid": "1d090b74-7773-49a2-9f56-b5d1f6495b12",
+   "position": [
+    6.595,
+    25.728,
+    -184.104
+   ],
+   "faces": [
+    0
+   ]
+  },
+  {
+   "name": "DISP_18",
+   "uuid": "1d1d156a-6aaa-4494-a764-4f1535351305",
+   "position": [
+    5.656,
+    24.38,
+    -191.258
+   ],
+   "faces": [
+    0,
+    2
+   ]
+  },
+  {
+   "name": "CAT",
+   "uuid": "23b7b3a9-6fdf-4017-8423-1d86e38dee71",
+   "position": [
+    6.595,
+    22.473,
+    -184.104
+   ],
+   "faces": [
+    0
+   ]
+  },
+  {
+   "name": "DISP_25",
+   "uuid": "2c3c3531-c7f5-43fa-b362-a7cf20060ff0",
+   "position": [
+    5.099,
+    22.655,
+    -186.73
+   ],
+   "faces": [
+    0,
+    2
+   ]
+  },
+  {
+   "name": "DISP_15",
+   "uuid": "30408aa1-1b02-4212-b25c-a6de1b3e7184",
+   "position": [
+    5.322,
+    24.38,
+    -188.54
+   ],
+   "faces": [
+    0,
+    2
+   ]
+  },
+  {
+   "name": "CAT",
+   "uuid": "3056e8a2-a743-4c6d-82e6-b94e369575c2",
+   "position": [
+    5.5,
+    25.075,
+    -185.506
+   ],
+   "faces": [
+    0
+   ]
+  },
+  {
+   "name": "CAT",
+   "uuid": "367a9005-773d-44db-83ee-44a634602c2e",
+   "position": [
+    6.23,
+    25.728,
+    -184.571
+   ],
+   "faces": [
+    0
+   ]
+  },
+  {
+   "name": "CAT",
+   "uuid": "4b13d8d0-e107-46cf-a494-bfd19721b469",
+   "position": [
+    6.595,
+    23.127,
+    -184.104
+   ],
+   "faces": [
+    0
+   ]
+  },
+  {
+   "name": "CAT",
+   "uuid": "539b76a2-9ab8-43d0-b258-c149e8224e6e",
+   "position": [
+    6.23,
+    24.427,
+    -184.571
+   ],
+   "faces": [
+    0
+   ]
+  },
+  {
+   "name": "CAT",
+   "uuid": "58b15ab7-ad3c-4d6a-ab57-f40f7c368f82",
+   "position": [
+    6.595,
+    26.386,
+    -184.104
+   ],
+   "faces": [
+    0
+   ]
+  },
+  {
+   "name": "PREVIEW2",
+   "uuid": "6474a127-c6ec-418f-9fb4-7415cf0bcdf8",
+   "position": [
+    7.386,
+    26.054,
+    -193.478
+   ],
+   "faces": [
+    0
+   ]
+  },
+  {
+   "name": "CAT",
+   "uuid": "674486b9-809d-433c-a83e-e329b3b0594d",
+   "position": [
+    5.865,
+    25.075,
+    -185.039
+   ],
+   "faces": [
+    0
+   ]
+  },
+  {
+   "name": "CAT",
+   "uuid": "6beb362c-ced2-47e1-9a1d-1b4b550051f0",
+   "position": [
+    5.5,
+    23.127,
+    -185.506
+   ],
+   "faces": [
+    0
+   ]
+  },
+  {
+   "name": "CAT",
+   "uuid": "6cdf03d7-914b-4803-9da7-9a5f8d5e0770",
+   "position": [
+    6.96,
+    22.473,
+    -183.636
+   ],
+   "faces": [
+    0
+   ]
+  },
+  {
+   "name": "DISP_14",
+   "uuid": "6db60f77-fe65-4cc1-820e-c7aa99ed9d90",
+   "position": [
+    5.21,
+    24.38,
+    -187.634
+   ],
+   "faces": [
+    0,
+    2
+   ]
+  },
+  {
+   "name": "DISP_12",
+   "uuid": "740f5496-7609-4c67-bffa-5b7a748e7945",
+   "position": [
+    5.656,
+    25.229,
+    -191.258
+   ],
+   "faces": [
+    0,
+    2
+   ]
+  },
+  {
+   "name": "CAT",
+   "uuid": "75c3dd9d-8b85-49a5-96bd-41844060dbaa",
+   "position": [
+    6.595,
+    25.075,
+    -184.104
+   ],
+   "faces": [
+    0
+   ]
+  },
+  {
+   "name": "CAT",
+   "uuid": "77cab56b-a7cf-467a-9481-660022885f7a",
+   "position": [
+    7.326,
+    25.075,
+    -183.169
+   ],
+   "faces": [
+    0
+   ]
+  },
+  {
+   "name": "DISP_24",
+   "uuid": "7a4ac7f0-91b2-446b-8349-f64c6462ecf7",
+   "position": [
+    5.656,
+    23.535,
+    -191.258
+   ],
+   "faces": [
+    0,
+    2
+   ]
+  },
+  {
+   "name": "CAT",
+   "uuid": "7c86f66b-c8bb-4233-965b-2ce3de5e6e77",
+   "position": [
+    6.595,
+    24.427,
+    -184.104
+   ],
+   "faces": [
+    0
+   ]
+  },
+  {
+   "name": "CAT",
+   "uuid": "85efe745-efae-4766-b732-35a6ccb4db86",
+   "position": [
+    7.326,
+    25.728,
+    -183.169
+   ],
+   "faces": [
+    0
+   ]
+  },
+  {
+   "name": "DISP_22",
+   "uuid": "8b5355aa-d700-49a0-9ca4-323e6df49730",
+   "position": [
+    5.433,
+    23.535,
+    -189.45
+   ],
+   "faces": [
+    0,
+    2
+   ]
+  },
+  {
+   "name": "DISP_29",
+   "uuid": "8cdeb3fd-5b29-49f5-8279-010d0e16ae62",
+   "position": [
+    5.544,
+    22.655,
+    -190.352
+   ],
+   "faces": [
+    0,
+    2
+   ]
+  },
+  {
+   "name": "DISP_23",
+   "uuid": "940153e4-1849-43eb-ae2a-bec067d1c615",
+   "position": [
+    5.544,
+    23.535,
+    -190.352
+   ],
+   "faces": [
+    0,
+    2
+   ]
+  },
+  {
+   "name": "DISP_26",
+   "uuid": "943400d0-ab51-4321-aa6d-9116d70c5107",
+   "position": [
+    5.21,
+    22.655,
+    -187.634
+   ],
+   "faces": [
+    0,
+    2
+   ]
+  },
+  {
+   "name": "CAT",
+   "uuid": "9a3c7e6f-8c93-4f24-a27f-0f4453abdb70",
+   "position": [
+    6.96,
+    24.427,
+    -183.636
+   ],
+   "faces": [
+    0
+   ]
+  },
+  {
+   "name": "CAT",
+   "uuid": "9bf5e027-7a33-4b1a-95e6-b854375dda16",
+   "position": [
+    6.96,
+    25.728,
+    -183.636
+   ],
+   "faces": [
+    0
+   ]
+  },
+  {
+   "name": "CAT",
+   "uuid": "9c533a42-ed56-4030-b9ae-3af4d61ed7e0",
+   "position": [
+    5.5,
+    24.427,
+    -185.506
+   ],
+   "faces": [
+    0
+   ]
+  },
+  {
+   "name": "CAT",
+   "uuid": "9cf0c2e3-a03c-423f-bd26-1c30edb75970",
+   "position": [
+    6.23,
+    23.781,
+    -184.571
+   ],
+   "faces": [
+    0
+   ]
+  },
+  {
+   "name": "CAT",
+   "uuid": "9df2dc4f-5cf9-4099-9fdf-676c5f57d9d8",
+   "position": [
+    5.865,
+    26.386,
+    -185.039
+   ],
+   "faces": [
+    0
+   ]
+  },
+  {
+   "name": "CAT",
+   "uuid": "a4a29ec2-2225-4a2c-b65a-728a1d49fbc7",
+   "position": [
+    5.5,
+    25.728,
+    -185.506
+   ],
+   "faces": [
+    0
+   ]
+  },
+  {
+   "name": "CAT",
+   "uuid": "a5c46b3d-be6d-4967-af2f-c6e24624477b",
+   "position": [
+    5.5,
+    22.473,
+    -185.506
+   ],
+   "faces": [
+    0,
+    1
+   ]
+  },
+  {
+   "name": "CAT",
+   "uuid": "ae77e4cd-cef9-41d4-baac-1f30309a48ad",
+   "position": [
+    6.23,
+    26.386,
+    -184.571
+   ],
+   "faces": [
+    0
+   ]
+  },
+  {
+   "name": "DISP_5",
+   "uuid": "b152fd87-06e4-46ae-86ac-df0b16ab8a3f",
+   "position": [
+    5.544,
+    26.104,
+    -190.352
+   ],
+   "faces": [
+    0,
+    2
+   ]
+  },
+  {
+   "name": "DISP_7",
+   "uuid": "b1aed027-4a6b-43c0-a0e2-ffcb6db21131",
+   "position": [
+    5.099,
+    25.229,
+    -186.73
+   ],
+   "faces": [
+    0,
+    2
+   ]
+  },
+  {
+   "name": "DISP_21",
+   "uuid": "b251a920-3ca4-4329-842e-c05fe7d941f1",
+   "position": [
+    5.322,
+    23.535,
+    -188.54
+   ],
+   "faces": [
+    0,
+    2
+   ]
+  },
+  {
+   "name": "DISP_2",
+   "uuid": "b47b488d-765f-4088-a9ac-e7f3698320a2",
+   "position": [
+    5.21,
+    26.104,
+    -187.634
+   ],
+   "faces": [
+    0,
+    2
+   ]
+  },
+  {
+   "name": "DISP_28",
+   "uuid": "b72b7ee7-a80b-4e3d-9f68-f33148e33696",
+   "position": [
+    5.433,
+    22.655,
+    -189.45
+   ],
+   "faces": [
+    0,
+    2
+   ]
+  },
+  {
+   "name": "DISP_9",
+   "uuid": "ba53a5e0-87a8-466a-b7e3-e4be0bc521da",
+   "position": [
+    5.322,
+    25.229,
+    -188.54
+   ],
+   "faces": [
+    0,
+    2
+   ]
+  },
+  {
+   "name": "CAT",
+   "uuid": "bd43710f-dae2-4673-923b-5a572de0c9de",
+   "position": [
+    5.504,
+    26.386,
+    -185.501
+   ],
+   "faces": [
+    0
+   ]
+  },
+  {
+   "name": "PREVIEW1",
+   "uuid": "bef84d91-1606-490d-8f11-2aad1dbb8a9b",
+   "position": [
+    7.386,
+    23.289,
+    -193.478
+   ],
+   "faces": [
+    0
+   ]
+  },
+  {
+   "name": "CAT",
+   "uuid": "c3514c37-39b5-412d-a33a-80c37c5de73d",
+   "position": [
+    6.595,
+    23.781,
+    -184.104
+   ],
+   "faces": [
+    0
+   ]
+  },
+  {
+   "name": "CAT",
+   "uuid": "c4589d08-e988-4106-9316-f9f5e061fc38",
+   "position": [
+    5.865,
+    24.427,
+    -185.039
+   ],
+   "faces": [
+    0
+   ]
+  },
+  {
+   "name": "CAT",
+   "uuid": "c4a6ee2c-5da4-453b-9091-ed5806914f4b",
+   "position": [
+    7.326,
+    23.127,
+    -183.169
+   ],
+   "faces": [
+    0
+   ]
+  },
+  {
+   "name": "CAT",
+   "uuid": "c4a95bab-0361-4f19-b30c-e03eb3738d49",
+   "position": [
+    7.326,
+    23.781,
+    -183.169
+   ],
+   "faces": [
+    0
+   ]
+  },
+  {
+   "name": "DISP_20",
+   "uuid": "c5487161-0744-4d61-b14c-e87ba1e885f8",
+   "position": [
+    5.21,
+    23.535,
+    -187.634
+   ],
+   "faces": [
+    0,
+    2
+   ]
+  },
+  {
+   "name": "CAT",
+   "uuid": "cac9121a-2227-4492-a972-2bbae1cbd57c",
+   "position": [
+    5.5,
+    23.781,
+    -185.506
+   ],
+   "faces": [
+    0
+   ]
+  },
+  {
+   "name": "CAT",
+   "uuid": "cd7f5cd5-6d6d-4de5-8e95-2f04227df715",
+   "position": [
+    5.865,
+    23.127,
+    -185.039
+   ],
+   "faces": [
+    0
+   ]
+  },
+  {
+   "name": "DISP_1",
+   "uuid": "ce411c5b-ae0a-4d13-b0a0-7a14794be9e5",
+   "position": [
+    5.099,
+    26.104,
+    -186.73
+   ],
+   "faces": [
+    0,
+    2
+   ]
+  },
+  {
+   "name": "DISP_11",
+   "uuid": "d2d733cf-243c-416f-abac-43069ca3ee62",
+   "position": [
+    5.544,
+    25.229,
+    -190.352
+   ],
+   "faces": [
+    0,
+    2
+   ]
+  },
+  {
+   "name": "CAT",
+   "uuid": "de4d904b-29a1-4f0d-9b8e-6868609aa442",
+   "position": [
+    6.23,
+    25.075,
+    -184.571
+   ],
+   "faces": [
+    0
+   ]
+  },
+  {
+   "name": "CAT",
+   "uuid": "dea15aea-8d0b-4aac-9510-011415c2a728",
+   "position": [
+    5.865,
+    25.728,
+    -185.039
+   ],
+   "faces": [
+    0
+   ]
+  },
+  {
+   "name": "CAT",
+   "uuid": "dfc4584c-346c-4262-9f4d-907123e5d878",
+   "position": [
+    7.326,
+    22.473,
+    -183.169
+   ],
+   "faces": [
+    0
+   ]
+  },
+  {
+   "name": "DISP_19",
+   "uuid": "e2498b60-f09f-4d67-9ef8-5fd26fa419f1",
+   "position": [
+    5.099,
+    23.535,
+    -186.73
+   ],
+   "faces": [
+    0,
+    2
+   ]
+  },
+  {
+   "name": "CAT",
+   "uuid": "e455559e-6e21-4e29-9c12-60a1f175e7d4",
+   "position": [
+    7.326,
+    26.386,
+    -183.169
+   ],
+   "faces": [
+    0,
+    2
+   ]
+  },
+  {
+   "name": "DISP_17",
+   "uuid": "e4d26153-c670-4be3-8628-c5a7ab915181",
+   "position": [
+    5.544,
+    24.38,
+    -190.352
+   ],
+   "faces": [
+    0,
+    2
+   ]
+  },
+  {
+   "name": "DISP_6",
+   "uuid": "e914ef0a-7cae-4c98-ad54-d618124c0d9b",
+   "position": [
+    5.656,
+    26.104,
+    -191.258
+   ],
+   "faces": [
+    0,
+    2
+   ]
+  },
+  {
+   "name": "DISP_8",
+   "uuid": "eb7d8a4a-cc35-4ae6-b640-ba895d3606d5",
+   "position": [
+    5.21,
+    25.229,
+    -187.634
+   ],
+   "faces": [
+    0,
+    2
+   ]
+  },
+  {
+   "name": "CAT",
+   "uuid": "ec0a96b6-9e92-41e9-8143-2a4fc19f1242",
+   "position": [
+    6.96,
+    25.075,
+    -183.636
+   ],
+   "faces": [
+    0
+   ]
+  },
+  {
+   "name": "DISP_10",
+   "uuid": "ee7d5644-c861-4146-9b4d-82b1a884dfca",
+   "position": [
+    5.433,
+    25.229,
+    -189.45
+   ],
+   "faces": [
+    0,
+    2
+   ]
+  },
+  {
+   "name": "DISP_16",
+   "uuid": "f34cd3fa-b3f3-452c-95a3-e80bec37d509",
+   "position": [
+    5.433,
+    24.38,
+    -189.45
+   ],
+   "faces": [
+    0,
+    2
+   ]
+  },
+  {
+   "name": "DISP_3",
+   "uuid": "f5217709-4e4d-4d03-9494-62d5105b8c6e",
+   "position": [
+    5.322,
+    26.104,
+    -188.54
+   ],
+   "faces": [
+    0,
+    2
+   ]
+  },
+  {
+   "name": "DISP_13",
+   "uuid": "f6a25a00-c5bb-465e-a282-6fe23538c69a",
+   "position": [
+    5.099,
+    24.38,
+    -186.73
+   ],
+   "faces": [
+    0,
+    2
+   ]
+  },
+  {
+   "name": "CAT",
+   "uuid": "fa8c71d3-3968-4333-acd6-f5222eb27ebe",
+   "position": [
+    5.865,
+    22.473,
+    -185.039
+   ],
+   "faces": [
+    0
+   ]
+  },
+  {
+   "name": "CAT",
+   "uuid": "fafe0d23-d507-485d-9461-62290ec5aa86",
+   "position": [
+    6.96,
+    23.127,
+    -183.636
+   ],
+   "faces": [
+    0
+   ]
+  },
+  {
+   "name": "CAT",
+   "uuid": "fc94da53-26ef-4cb2-bb80-a3b0a159ac4a",
+   "position": [
+    6.96,
+    23.781,
+    -183.636
+   ],
+   "faces": [
+    0
+   ]
+  },
+  {
+   "name": "boxed Timeless door script",
+   "uuid": "a356b136-ba66-44ec-9485-36d8fb8acdcb",
+   "position": [
+    95.81,
+    21.967,
+    -255.601
+   ],
+   "faces": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ]
+  },
+  {
+   "name": "CLUTTERFLY MESH-logs and stump",
+   "uuid": "a36aff87-817f-4c33-83b9-45f0ab4f98bb",
+   "position": [
+    58.523,
+    27.501,
+    -254.795
+   ],
+   "faces": [
+    3
+   ]
+  },
+  {
+   "name": "CLUTTERFLY MESH-couch #2",
+   "uuid": "a53ed768-bef7-4cea-94af-914bf14772c6",
+   "position": [
+    49.593,
+    22.58,
+    -254.795
+   ],
+   "faces": [
+    3
+   ]
+  },
+  {
+   "name": "boxed Play sounds scripts",
+   "uuid": "a6f1834a-18b9-4c3f-89ef-78e1ddf13c5d",
+   "position": [
+    101.744,
+    22.817,
+    -255.598
+   ],
+   "faces": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ]
+  },
+  {
+   "name": "boxed Pacman script",
+   "uuid": "a71d7633-330f-467d-b732-985821822d1a",
+   "position": [
+    101.744,
+    24.517,
+    -255.598
+   ],
+   "faces": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ]
+  },
+  {
+   "name": "CLUTTERFLY MESH-Simple Desk and Chair",
+   "uuid": "a799936d-0e12-46a4-8762-352df226fda6",
+   "position": [
+    17.377,
+    30.034,
+    -254.618
+   ],
+   "faces": [
+    3
+   ]
+  },
+  {
+   "name": "boxed Online user script",
+   "uuid": "a837a585-f57d-47f3-bceb-6107ec6dba21",
+   "position": [
+    93.26,
+    24.517,
+    -255.601
+   ],
+   "faces": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ]
+  },
+  {
+   "name": "Texture menu management sample",
+   "uuid": "aa465b2a-de0d-4536-ad14-17235642bd88",
+   "position": [
+    81.045,
+    23.36,
+    -255.324
+   ],
+   "faces": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ]
+  },
+  {
+   "name": "Primitive",
+   "uuid": "5f6390de-2370-41b2-a534-f928194a6662",
+   "position": [
+    81.023,
+    23.339,
+    -255.494
+   ],
+   "faces": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ]
+  },
+  {
+   "name": "Fresh Nature Art #1",
+   "uuid": "efc8da2b-3309-48a6-aa14-d04335aa5aec",
+   "position": [
+    81.046,
+    23.359,
+    -255.343
+   ],
+   "faces": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ]
+  },
+  {
+   "name": "boxed Radio controller script",
+   "uuid": "aa9bbe66-3c60-488e-9576-c9ae58cd8734",
+   "position": [
+    94.11,
+    23.667,
+    -255.601
+   ],
+   "faces": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ]
+  },
+  {
+   "name": "Free mesh-Short sleeve blouse",
+   "uuid": "aada85ea-5e9a-438d-b09c-229d3b8d9fce",
+   "position": [
+    57.514,
+    32.333,
+    -254.799
+   ],
+   "faces": [
+    1
+   ]
+  },
+  {
+   "name": "CLUTTERFLY MESH-house parts",
+   "uuid": "ab9267a2-e01a-40d5-a57c-83b1836141d8",
+   "position": [
+    17.167,
+    25.075,
+    -254.62
+   ],
+   "faces": [
+    3
+   ]
+  },
+  {
+   "name": "CLUTTERFLY MESH-bar",
+   "uuid": "ac692003-9c9e-4d0f-bf86-ac067eeb1ba5",
+   "position": [
+    18.276,
+    22.58,
+    -254.795
+   ],
+   "faces": [
+    3
+   ]
+  },
+  {
+   "name": "Object",
+   "uuid": "ffd39c39-20b2-40d4-b8fc-6c0decfb632a",
+   "position": [
+    1.368,
+    34.001,
+    -83.899
+   ],
+   "faces": [
+    0,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ]
+  },
+  {
+   "name": "CLUTTERFLY MESH-planter",
+   "uuid": "aecdd417-a99a-4ac2-95ae-d2770b6ea8eb",
+   "position": [
+    24.309,
+    25.075,
+    -254.62
+   ],
+   "faces": [
+    3
+   ]
+  },
+  {
+   "name": "TEMPLATES-Male Baseball tops",
+   "uuid": "af2d333a-e011-414e-aff8-7704a2709b5c",
+   "position": [
+    61.117,
+    38.655,
+    -254.671
+   ],
+   "faces": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ]
+  },
+  {
+   "name": "boxed texture switch script",
+   "uuid": "af53990b-a434-4c2a-b1e8-caa61c811cea",
+   "position": [
+    102.594,
+    21.117,
+    -255.598
+   ],
+   "faces": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ]
+  },
+  {
+   "name": "TEMPLATES-",
+   "uuid": "afc3f2d6-d121-4f51-b9b4-75b66c0e793a",
+   "position": [
+    58.624,
+    37.428,
+    -254.635
+   ],
+   "faces": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ]
+  },
+  {
+   "name": "03",
+   "uuid": "afc4a2f6-e0e4-4686-99a3-387d7086bbc2",
+   "position": [
+    1.449,
+    29.551,
+    -19.439
+   ],
+   "faces": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ]
+  },
+  {
+   "name": "Object",
+   "uuid": "bf37a071-af63-4199-b6d4-7c82019a4e88",
+   "position": [
+    1.449,
+    29.551,
+    -20.088
+   ],
+   "faces": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ]
+  },
+  {
+   "name": "TEMPLATES- Canyon City Cargos",
+   "uuid": "b199a3d9-5d17-467b-8ca4-33940b6f47b8",
+   "position": [
+    64.596,
+    38.655,
+    -254.637
+   ],
+   "faces": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ]
+  },
+  {
+   "name": "CLUTTERFLY MESH-innertube",
+   "uuid": "b1a5f5bb-c1d5-4dfd-bbcf-4fe859ec8c0a",
+   "position": [
+    41.426,
+    30.019,
+    -254.619
+   ],
+   "faces": [
+    3
+   ]
+  },
+  {
+   "name": "Free mesh- Tutorial Dress Kit",
+   "uuid": "b3a05d92-900f-48ff-81c4-a6093b9a69fd",
+   "position": [
+    55.737,
+    34.136,
+    -254.597
+   ],
+   "faces": [
+    1
+   ]
+  },
+  {
+   "name": "boxed car scripts",
+   "uuid": "b3c571eb-04e5-4599-929e-fbff3ef38b67",
+   "position": [
+    97.494,
+    23.667,
+    -255.598
+   ],
+   "faces": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ]
+  },
+  {
+   "name": "SCULPTMAP-Art Set",
+   "uuid": "b3ddf472-d5ef-4d99-95ba-0ceb3ae0435c",
+   "position": [
+    5.052,
+    39.342,
+    -254.824
+   ],
+   "faces": [
+    4
+   ]
+  },
+  {
+   "name": "SCULPTMAP-Wings",
+   "uuid": "b419f286-64a8-4b19-86e6-6692ddd192b0",
+   "position": [
+    24.301,
+    39.289,
+    -254.749
+   ],
+   "faces": [
+    4
+   ]
+  },
+  {
+   "name": "CLUTTERFLY MESH-circle of rocks",
+   "uuid": "b5d5c51e-102e-4177-8790-c679635df858",
+   "position": [
+    31.873,
+    30.019,
+    -254.619
+   ],
+   "faces": [
+    3
+   ]
+  },
+  {
+   "name": "CLUTTERFLY MESH-Vending Machine",
+   "uuid": "b6e42ea5-637e-45e8-9fe4-44723ae3c2cb",
+   "position": [
+    2.928,
+    22.61,
+    -254.753
+   ],
+   "faces": [
+    3
+   ]
+  },
+  {
+   "name": "Free mesh-Long Bed Jacket",
+   "uuid": "b90f22c8-a5f2-4cae-8b42-e5e1aaf82f35",
+   "position": [
+    46.178,
+    35.913,
+    -254.597
+   ],
+   "faces": [
+    1
+   ]
+  },
+  {
+   "name": "CLUTTERFLY MESH-Rug Racks",
+   "uuid": "ba3a3d9f-229c-4837-8e12-9c66b977b48a",
+   "position": [
+    29.583,
+    32.611,
+    -254.481
+   ],
+   "faces": [
+    3
+   ]
+  },
+  {
+   "name": "boxed texture swap script",
+   "uuid": "bac1710e-e359-4b00-806f-c2ad420070f2",
+   "position": [
+    102.594,
+    21.967,
+    -255.598
+   ],
+   "faces": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ]
+  },
+  {
+   "name": "boxed Profile scripts",
+   "uuid": "baf06838-b1b8-426a-bbec-ebb8878b9a1e",
+   "position": [
+    93.26,
+    21.117,
+    -255.601
+   ],
+   "faces": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ]
+  },
+  {
+   "name": "X50 OrganizSculpt - vide",
+   "uuid": "bb48dbf6-95f1-4123-bb9d-c827413ef159",
+   "position": [
+    5.185,
+    23.753,
+    -204.816
+   ],
+   "faces": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ]
+  },
+  {
+   "name": "Object",
+   "uuid": "030007d8-a815-4a01-a5dc-fd7f4945d018",
+   "position": [
+    5.315,
+    23.988,
+    -198.979
+   ],
+   "faces": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ]
+  },
+  {
+   "name": "Object",
+   "uuid": "031d431c-7595-4894-bd3d-7796fba7debb",
+   "position": [
+    5.659,
+    24.534,
+    -202.852
+   ],
+   "faces": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ]
+  },
+  {
+   "name": "Object",
+   "uuid": "03a9f48b-7828-4728-a9fd-b72da73d1d61",
+   "position": [
+    5.659,
+    24.534,
+    -206.749
+   ],
+   "faces": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ]
+  },
+  {
+   "name": "Object",
+   "uuid": "03cb3a83-3b05-4bee-9ab5-80df29284f13",
+   "position": [
+    5.228,
+    23.962,
+    -200.813
+   ],
+   "faces": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ]
+  },
+  {
+   "name": "Object",
+   "uuid": "0996c58e-f5e7-4358-9211-00cc8a599edc",
+   "position": [
+    5.247,
+    23.945,
+    -200.819
+   ],
+   "faces": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ]
+  },
+  {
+   "name": "Object",
+   "uuid": "10118c73-3630-454b-9044-d7cd139bf671",
+   "position": [
+    5.659,
+    25.324,
+    -203.645
+   ],
+   "faces": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ]
+  },
+  {
+   "name": "Object",
+   "uuid": "126378f3-5bef-4a06-937c-b88625a12d76",
+   "position": [
+    5.213,
+    22.034,
+    -200.841
+   ],
+   "faces": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ]
+  },
+  {
+   "name": "Object",
+   "uuid": "13a54f80-7f51-493c-b06f-7669e9185603",
+   "position": [
+    5.659,
+    24.534,
+    -203.645
+   ],
+   "faces": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ]
+  },
+  {
+   "name": "Object",
+   "uuid": "1b58dc1c-6158-4798-9e0f-0855cf6981ab",
+   "position": [
+    5.217,
+    21.796,
+    -200.478
+   ],
+   "faces": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ]
+  },
+  {
+   "name": "Object",
+   "uuid": "1bc1fe52-3eb2-4f89-a918-bbcac2c52d12",
+   "position": [
+    6.749,
+    23.962,
+    -200.935
+   ],
+   "faces": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ]
+  },
+  {
+   "name": "Object",
+   "uuid": "20b719d6-6802-452f-bd54-575a4691002a",
+   "position": [
+    5.659,
+    24.534,
+    -206.024
+   ],
+   "faces": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ]
+  },
+  {
+   "name": "Object",
+   "uuid": "246e3e5c-773d-48f9-85b0-b914a8a107a3",
+   "position": [
+    5.315,
+    23.658,
+    -199.006
+   ],
+   "faces": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ]
+  },
+  {
+   "name": "Object",
+   "uuid": "24b09de4-6256-4235-b15d-b4a4e9105310",
+   "position": [
+    5.659,
+    23.761,
+    -206.024
+   ],
+   "faces": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ]
+  },
+  {
+   "name": "Object",
+   "uuid": "2f1bb431-0cf0-4459-bdd5-978275a557fb",
+   "position": [
+    5.659,
+    22.97,
+    -206.024
+   ],
+   "faces": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ]
+  },
+  {
+   "name": "Object",
+   "uuid": "35e9487f-65f4-4b5a-b8e6-1dbb9d3e8498",
+   "position": [
+    5.659,
+    22.97,
+    -202.852
+   ],
+   "faces": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ]
+  },
+  {
+   "name": "Object",
+   "uuid": "3eda8da7-8399-4cc8-b168-5f42ef34bad3",
+   "position": [
+    5.659,
+    24.534,
+    -204.438
+   ],
+   "faces": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ]
+  },
+  {
+   "name": "Object",
+   "uuid": "41c4802f-3778-424a-9320-041c82c47244",
+   "position": [
+    5.659,
+    24.534,
+    -209.127
+   ],
+   "faces": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ]
+  },
+  {
+   "name": "Object",
+   "uuid": "446aacad-abc3-4ba9-85bc-5eb6d34b2182",
+   "position": [
+    5.659,
+    23.747,
+    -203.645
+   ],
+   "faces": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ]
+  },
+  {
+   "name": "Object",
+   "uuid": "48dbd13b-477c-461d-92ac-cde6cf1add27",
+   "position": [
+    5.659,
+    22.183,
+    -206.024
+   ],
+   "faces": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ]
+  },
+  {
+   "name": "Object",
+   "uuid": "4ca317cc-c140-46f3-abf3-f516ac97cf0d",
+   "position": [
+    5.659,
+    23.761,
+    -209.127
+   ],
+   "faces": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ]
+  },
+  {
+   "name": "Object",
+   "uuid": "4d7efb54-a347-4616-b2bd-6f901e1eb1bd",
+   "position": [
+    5.315,
+    23.808,
+    -198.826
+   ],
+   "faces": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ]
+  },
+  {
+   "name": "Object",
+   "uuid": "504da8df-c56f-47b2-8f3a-9ad9cb53ee99",
+   "position": [
+    5.659,
+    24.534,
+    -207.541
+   ],
+   "faces": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ]
+  },
+  {
+   "name": "Object",
+   "uuid": "50d01421-ec73-46fe-91a3-6ceb23f00052",
+   "position": [
+    5.659,
+    23.747,
+    -202.852
+   ],
+   "faces": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ]
+  },
+  {
+   "name": "Object",
+   "uuid": "587a6e10-a084-4d72-9b8e-09bf53f0833e",
+   "position": [
+    5.659,
+    22.183,
+    -205.23
+   ],
+   "faces": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ]
+  },
+  {
+   "name": "Object",
+   "uuid": "5f25a23e-5c92-4d17-93d3-aa277d7c54bd",
+   "position": [
+    5.659,
+    25.324,
+    -208.334
+   ],
+   "faces": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ]
+  },
+  {
+   "name": "Object",
+   "uuid": "66a78d11-ae5d-43b6-a206-14c2428d6add",
+   "position": [
+    5.659,
+    25.324,
+    -207.541
+   ],
+   "faces": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ]
+  },
+  {
+   "name": "Object",
+   "uuid": "687dead2-9b73-462c-9e1c-d413b46e5001",
+   "position": [
+    5.315,
+    23.834,
+    -199.156
+   ],
+   "faces": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ]
+  },
+  {
+   "name": "Object",
+   "uuid": "6b28dcb9-5b4c-4d71-a843-aa16c67390e2",
+   "position": [
+    5.315,
+    21.985,
+    -199.752
+   ],
+   "faces": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ]
+  },
+  {
+   "name": "Object",
+   "uuid": "6d3a8353-51b2-4351-9e06-f337ee6c3392",
+   "position": [
+    5.659,
+    22.183,
+    -207.541
+   ],
+   "faces": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ]
+  },
+  {
+   "name": "Object",
+   "uuid": "70da28b4-baeb-4417-9460-276b755a7bb9",
+   "position": [
+    5.659,
+    25.324,
+    -209.127
+   ],
+   "faces": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ]
+  },
+  {
+   "name": "Object",
+   "uuid": "70ebf3bc-58d1-4877-8646-57f433e0eb94",
+   "position": [
+    5.659,
+    25.324,
+    -204.438
+   ],
+   "faces": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ]
+  },
+  {
+   "name": "Object",
+   "uuid": "734dea7c-dff6-4650-9ea9-939a304cac7e",
+   "position": [
+    5.659,
+    22.97,
+    -208.334
+   ],
+   "faces": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ]
+  },
+  {
+   "name": "Object",
+   "uuid": "74bc25c2-65b0-47e5-84ed-46bda57636de",
+   "position": [
+    5.659,
+    22.183,
+    -206.749
+   ],
+   "faces": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ]
+  },
+  {
+   "name": "Object",
+   "uuid": "766cbf90-9644-4175-817b-714333def135",
+   "position": [
+    5.186,
+    23.751,
+    -210.269
+   ],
+   "faces": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ]
+  },
+  {
+   "name": "Object",
+   "uuid": "767fa990-b582-4b16-b4f7-82baef296822",
+   "position": [
+    5.659,
+    22.183,
+    -204.438
+   ],
+   "faces": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ]
+  },
+  {
+   "name": "Object",
+   "uuid": "770b3f4c-a6a5-4801-85c7-7d454c98c10f",
+   "position": [
+    5.659,
+    22.97,
+    -207.541
+   ],
+   "faces": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ]
+  },
+  {
+   "name": "Object",
+   "uuid": "770f67db-06fd-4baa-a802-c4e1a1aa8f56",
+   "position": [
+    5.659,
+    23.761,
+    -207.541
+   ],
+   "faces": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ]
+  },
+  {
+   "name": "Object",
+   "uuid": "77db3cb3-0cf9-43ee-a97f-7880cf3643dc",
+   "position": [
+    5.659,
+    25.324,
+    -202.852
+   ],
+   "faces": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ]
+  },
+  {
+   "name": "Object",
+   "uuid": "7f45a903-a4c8-4850-82ef-ca5a4516e9c0",
+   "position": [
+    5.659,
+    22.97,
+    -205.23
+   ],
+   "faces": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ]
+  },
+  {
+   "name": "Object",
+   "uuid": "88e4d517-1724-486d-bec9-482e61e1d09d",
+   "position": [
+    5.659,
+    25.324,
+    -209.921
+   ],
+   "faces": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ]
+  },
+  {
+   "name": "Object",
+   "uuid": "90a43097-0efb-491f-9e0b-0dfecb3adc96",
+   "position": [
+    5.659,
+    22.183,
+    -202.852
+   ],
+   "faces": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ]
+  },
+  {
+   "name": "Object",
+   "uuid": "97541022-deaf-4e5c-9b40-6952bffdd942",
+   "position": [
+    5.659,
+    22.97,
+    -206.749
+   ],
+   "faces": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ]
+  },
+  {
+   "name": "Object",
+   "uuid": "9ae598d8-4288-4f2d-9ecc-f4b0bc6ffcc1",
+   "position": [
+    5.659,
+    22.97,
+    -204.438
+   ],
+   "faces": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ]
+  },
+  {
+   "name": "Object",
+   "uuid": "9feec939-345b-4fd5-b2e3-dc67970d14b1",
+   "position": [
+    5.659,
+    22.183,
+    -203.645
+   ],
+   "faces": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ]
+  },
+  {
+   "name": "Object",
+   "uuid": "a152e35b-6935-4c1e-a593-8f80a35639ad",
+   "position": [
+    5.255,
+    23.75,
+    -206.34
+   ],
+   "faces": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ]
+  },
+  {
+   "name": "Object",
+   "uuid": "a21c69cc-65c3-44d8-b4b0-abfd325d290d",
+   "position": [
+    5.659,
+    23.761,
+    -208.334
+   ],
+   "faces": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ]
+  },
+  {
+   "name": "Object",
+   "uuid": "a84ed070-27e8-49ef-9dd4-328d322b3d15",
+   "position": [
+    5.659,
+    24.534,
+    -205.23
+   ],
+   "faces": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ]
+  },
+  {
+   "name": "Object",
+   "uuid": "a8b151c8-b67e-4e15-baa3-bdf980b8a575",
+   "position": [
+    5.659,
+    22.97,
+    -203.645
+   ],
+   "faces": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ]
+  },
+  {
+   "name": "Object",
+   "uuid": "ab911495-b210-4532-8666-e3f18036fd60",
+   "position": [
+    5.659,
+    25.324,
+    -206.749
+   ],
+   "faces": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ]
+  },
+  {
+   "name": "Object",
+   "uuid": "ae5ad059-0266-4913-b46c-65cb954301c2",
+   "position": [
+    5.659,
+    23.747,
+    -205.23
+   ],
+   "faces": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ]
+  },
+  {
+   "name": "Object",
+   "uuid": "afb2e8da-33b2-4a23-87bd-a6250781844a",
+   "position": [
+    5.213,
+    23.991,
+    -210.553
+   ],
+   "faces": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ]
+  },
+  {
+   "name": "Object",
+   "uuid": "b07b741c-b2ee-40e7-a841-1e4c79745ff0",
+   "position": [
+    5.4,
+    22.123,
+    -202.007
+   ],
+   "faces": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ]
+  },
+  {
+   "name": "Object",
+   "uuid": "bb843ce5-54bf-466c-b5e1-4a28e906788b",
+   "position": [
+    5.659,
+    23.747,
+    -204.438
+   ],
+   "faces": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ]
+  },
+  {
+   "name": "Object",
+   "uuid": "bdab6a1d-a0a3-421c-b019-1af6edeb0cc0",
+   "position": [
+    5.217,
+    21.796,
+    -208.373
+   ],
+   "faces": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ]
+  },
+  {
+   "name": "Object",
+   "uuid": "be1c1b55-3c39-4678-8622-c4c0c2058562",
+   "position": [
+    5.186,
+    23.746,
+    -199.391
+   ],
+   "faces": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ]
+  },
+  {
+   "name": "Object",
+   "uuid": "c405a457-eaac-413b-af1f-d35a33da1083",
+   "position": [
+    5.659,
+    24.534,
+    -208.334
+   ],
+   "faces": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ]
+  },
+  {
+   "name": "Object",
+   "uuid": "cd883d37-d378-4650-9b2c-4b7bc1436b4a",
+   "position": [
+    5.659,
+    24.534,
+    -209.921
+   ],
+   "faces": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ]
+  },
+  {
+   "name": "Object",
+   "uuid": "d249ab94-b430-4119-930a-21d62ad7e329",
+   "position": [
+    5.213,
+    23.086,
+    -210.56
+   ],
+   "faces": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ]
+  },
+  {
+   "name": "Object",
+   "uuid": "d2c923f2-e685-49be-ad50-a7ea072f5113",
+   "position": [
+    5.659,
+    25.324,
+    -206.024
+   ],
+   "faces": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ]
+  },
+  {
+   "name": "Object",
+   "uuid": "d32b6df7-7868-42e8-9343-a882c3f397f3",
+   "position": [
+    5.315,
+    23.818,
+    -198.975
+   ],
+   "faces": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ]
+  },
+  {
+   "name": "Object",
+   "uuid": "d8055cfe-dc1f-45ee-96dc-6b59e59fa79e",
+   "position": [
+    5.659,
+    22.97,
+    -209.127
+   ],
+   "faces": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ]
+  },
+  {
+   "name": "Object",
+   "uuid": "df4bae27-2f0e-425a-915e-e8fb159539d2",
+   "position": [
+    5.268,
+    24.526,
+    -210.544
+   ],
+   "faces": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ]
+  },
+  {
+   "name": "Object",
+   "uuid": "e33f3ccd-1543-49fc-96e4-f7e17b4a9a36",
+   "position": [
+    5.659,
+    23.761,
+    -209.921
+   ],
+   "faces": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ]
+  },
+  {
+   "name": "Object",
+   "uuid": "e3f336f5-259a-44b0-ac41-8fec46d548f7",
+   "position": [
+    5.659,
+    22.183,
+    -208.334
+   ],
+   "faces": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ]
+  },
+  {
+   "name": "Object",
+   "uuid": "e4230a6a-489e-4db7-a19a-c76b43f11f12",
+   "position": [
+    5.218,
+    23.92,
+    -198.902
+   ],
+   "faces": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ]
+  },
+  {
+   "name": "Object",
+   "uuid": "e5937603-31e5-4545-a5b3-8b8c146757e0",
+   "position": [
+    5.659,
+    25.324,
+    -205.23
+   ],
+   "faces": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ]
+  },
+  {
+   "name": "Object",
+   "uuid": "e5d2d3d2-7da6-4e2a-a889-d15c937379a3",
+   "position": [
+    5.659,
+    22.183,
+    -209.127
+   ],
+   "faces": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ]
+  },
+  {
+   "name": "Object",
+   "uuid": "edc25cbe-1413-4430-bc1d-3dc0c01bdda0",
+   "position": [
+    5.659,
+    22.97,
+    -209.921
+   ],
+   "faces": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ]
+  },
+  {
+   "name": "Object",
+   "uuid": "f0bc0968-ab1b-469e-ab65-cedcd4729497",
+   "position": [
+    5.659,
+    22.183,
+    -209.921
+   ],
+   "faces": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ]
+  },
+  {
+   "name": "SCULPTMAP-Arched Doorways",
+   "uuid": "bc2427b7-3b3f-4d4d-bd07-6076460ec01f",
+   "position": [
+    2.914,
+    37.099,
+    -254.837
+   ],
+   "faces": [
+    4
+   ]
+  },
+  {
+   "name": "boxed poseball scripts",
+   "uuid": "bc7a50cc-20d2-4d49-a21a-9495de7bc9d6",
+   "position": [
+    93.26,
+    22.817,
+    -255.601
+   ],
+   "faces": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ]
+  },
+  {
+   "name": "Free mesh-sweet tea dress",
+   "uuid": "bd8ae9ac-c4b2-4b1c-8171-94b4def50cb1",
+   "position": [
+    57.512,
+    34.13,
+    -254.8
+   ],
+   "faces": [
+    1
+   ]
+  },
+  {
+   "name": "CLUTTERFLY MESH-snowy rocks",
+   "uuid": "be3f6b35-3a66-4f68-bf28-f709703172c3",
+   "position": [
+    39.313,
+    27.501,
+    -254.795
+   ],
+   "faces": [
+    3
+   ]
+  },
+  {
+   "name": "boxed steam particle",
+   "uuid": "bfec2514-2d61-4861-89d4-246eccdcb82d",
+   "position": [
+    94.96,
+    21.967,
+    -255.601
+   ],
+   "faces": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ]
+  },
+  {
+   "name": "boxed hovering text script",
+   "uuid": "c023d551-9b8f-46de-984c-bfe0df244917",
+   "position": [
+    91.56,
+    21.117,
+    -255.601
+   ],
+   "faces": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ]
+  },
+  {
+   "name": "Sculpty Sorter & MORE",
+   "uuid": "c2760472-0f39-4e8d-a1f4-d57e9fa5ccec",
+   "position": [
+    16.875,
+    21.859,
+    -232.183
+   ],
+   "faces": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ]
+  },
+  {
+   "name": "boxed float on water script",
+   "uuid": "c301178c-be5c-4033-82da-0d330c216a88",
+   "position": [
+    98.344,
+    22.817,
+    -255.598
+   ],
+   "faces": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ]
+  },
+  {
+   "name": "SCULPTMAP-santa hat",
+   "uuid": "c397ec23-7ea9-4361-9748-1cd1765cb4e9",
+   "position": [
+    20.046,
+    39.275,
+    -254.733
+   ],
+   "faces": [
+    4
+   ]
+  },
+  {
+   "name": "boxed bounce script",
+   "uuid": "c4185f57-6414-44ee-a6fa-90291918b282",
+   "position": [
+    89.86,
+    22.817,
+    -255.601
+   ],
+   "faces": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ]
+  },
+  {
+   "name": "SCULPTMAP-Roofs",
+   "uuid": "c47d4b9a-61b1-41fb-9220-f46fd0cfece5",
+   "position": [
+    17.918,
+    34.791,
+    -254.746
+   ],
+   "faces": [
+    4
+   ]
+  },
+  {
+   "name": "SCULPTMAP-Stairs and steps",
+   "uuid": "c4cc79d6-6ef3-4957-941e-bf4f3ab20e6a",
+   "position": [
+    13.668,
+    37.097,
+    -254.774
+   ],
+   "faces": [
+    4
+   ]
+  },
+  {
+   "name": "Free mesh-Folded waist pencil skirt",
+   "uuid": "c5f51ded-f246-4bfa-aa84-9524ffbe41c8",
+   "position": [
+    65.088,
+    34.141,
+    -254.8
+   ],
+   "faces": [
+    1
+   ]
+  },
+  {
+   "name": "CLUTTERFLY MESH-Hot Tub",
+   "uuid": "c687056d-55c5-46a8-bf03-13b2f3fb6fdc",
+   "position": [
+    50.911,
+    30.019,
+    -254.619
+   ],
+   "faces": [
+    3
+   ]
+  },
+  {
+   "name": "CLUTTERFLY MESH-Dome Building",
+   "uuid": "c6c980b7-f8ae-4649-8fff-4cd6dd84bb6c",
+   "position": [
+    12.783,
+    32.559,
+    -254.522
+   ],
+   "faces": [
+    3
+   ]
+  },
+  {
+   "name": "CLUTTERFLY MESH-Box Shelves",
+   "uuid": "c8941c94-e739-4a74-9d05-81a875ae30ed",
+   "position": [
+    52.783,
+    25.06,
+    -254.718
+   ],
+   "faces": [
+    3
+   ]
+  },
+  {
+   "name": "boxed Ambiant sound",
+   "uuid": "c92ebb9d-14d9-44cb-b496-a4cff5a8d485",
+   "position": [
+    89.86,
+    24.517,
+    -255.601
+   ],
+   "faces": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ]
+  },
+  {
+   "name": "Free mesh-Crossedback Formal Gown Kit",
+   "uuid": "c93a0fa7-8665-4008-b32a-354caa144ec8",
+   "position": [
+    55.727,
+    32.315,
+    -254.597
+   ],
+   "faces": [
+    1
+   ]
+  },
+  {
+   "name": "SCULPTMAP-Dishes",
+   "uuid": "c990f462-ea2d-477a-83ff-ac5af25ac231",
+   "position": [
+    9.343,
+    34.847,
+    -254.799
+   ],
+   "faces": [
+    4
+   ]
+  },
+  {
+   "name": "boxed Teleporter scripts",
+   "uuid": "c9cc69f4-b78c-4673-a3b0-bd3cc7ec1427",
+   "position": [
+    95.81,
+    22.817,
+    -255.601
+   ],
+   "faces": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ]
+  },
+  {
+   "name": "CLUTTERFLY MESH-Round Stepping stones",
+   "uuid": "cc21eb93-94e4-462b-8259-1273ef6a8b31",
+   "position": [
+    19.816,
+    30.034,
+    -254.618
+   ],
+   "faces": [
+    3
+   ]
+  },
+  {
+   "name": "SCULPTMAP-Walkways",
+   "uuid": "cca26d75-b1c9-46e5-9784-e8164ecb1468",
+   "position": [
+    13.668,
+    34.817,
+    -254.774
+   ],
+   "faces": [
+    4
+   ]
+  },
+  {
+   "name": "CLUTTERFLY MESH-Gathered Curtains",
+   "uuid": "cca6d33d-9ca9-4f8f-ad6c-c7df4e6905a1",
+   "position": [
+    3.235,
+    32.53,
+    -254.545
+   ],
+   "faces": [
+    3
+   ]
+  },
+  {
+   "name": "TEXT SCROLLER",
+   "uuid": "ccbbc745-c290-4335-b727-8bf5dd839007",
+   "position": [
+    84.412,
+    24.604,
+    -255.709
+   ],
+   "faces": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ]
+  },
+  {
+   "name": "Primitive",
+   "uuid": "1ea08772-dc98-498d-b61c-c178f6b6c444",
+   "position": [
+    86.912,
+    24.604,
+    -255.709
+   ],
+   "faces": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ]
+  },
+  {
+   "name": "Primitive",
+   "uuid": "49b83e3a-6c14-48ed-89ae-d611f092b6a9",
+   "position": [
+    88.912,
+    24.604,
+    -255.709
+   ],
+   "faces": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ]
+  },
+  {
+   "name": "Primitive",
+   "uuid": "510849f9-9e78-4d01-b5c5-441ba34cfb9e",
+   "position": [
+    87.412,
+    24.604,
+    -255.709
+   ],
+   "faces": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ]
+  },
+  {
+   "name": "Primitive",
+   "uuid": "6d9d53e1-3b92-4e94-9fc0-6f943dcf08ce",
+   "position": [
+    88.412,
+    24.604,
+    -255.709
+   ],
+   "faces": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ]
+  },
+  {
+   "name": "Primitive",
+   "uuid": "8a6cd526-5fe4-4edd-9643-d6b36bc32d7e",
+   "position": [
+    85.412,
+    24.604,
+    -255.709
+   ],
+   "faces": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ]
+  },
+  {
+   "name": "Primitive",
+   "uuid": "982314b7-5778-4798-b7b5-d07bc6ce66e5",
+   "position": [
+    87.912,
+    24.604,
+    -255.709
+   ],
+   "faces": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ]
+  },
+  {
+   "name": "Primitive",
+   "uuid": "bcbbdc54-aaa3-42a3-b0ac-aa5893fdc6e6",
+   "position": [
+    86.412,
+    24.604,
+    -255.709
+   ],
+   "faces": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ]
+  },
+  {
+   "name": "Primitive",
+   "uuid": "cc2ed557-5cd8-424c-b85c-b364bcde4e23",
+   "position": [
+    85.912,
+    24.604,
+    -255.709
+   ],
+   "faces": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ]
+  },
+  {
+   "name": "Primitive",
+   "uuid": "eb0f4018-3b78-462d-a9ff-917b8596a323",
+   "position": [
+    84.912,
+    24.604,
+    -255.709
+   ],
+   "faces": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ]
+  },
+  {
+   "name": "boxed email script",
+   "uuid": "cde4829c-3d8e-4372-bec6-b4cb286059cd",
+   "position": [
+    90.71,
+    21.117,
+    -255.601
+   ],
+   "faces": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ]
+  },
+  {
+   "name": "SCULPTMAP-Picnic Table",
+   "uuid": "cea955d7-b13f-4069-9e08-a6351983ff71",
+   "position": [
+    2.914,
+    39.337,
+    -254.837
+   ],
+   "faces": [
+    4
+   ]
+  },
+  {
+   "name": "CLUTTERFLY MESH-round bed",
+   "uuid": "d00df0fb-1a1e-4df0-a8e8-5bfe5471d11c",
+   "position": [
+    37.491,
+    22.58,
+    -254.795
+   ],
+   "faces": [
+    3
+   ]
+  },
+  {
+   "name": "CLUTTERFLY MESH-Tea Set",
+   "uuid": "d2e677fa-e3cd-457e-a5ff-1de72e048930",
+   "position": [
+    15.167,
+    32.567,
+    -254.516
+   ],
+   "faces": [
+    3
+   ]
+  },
+  {
+   "name": "boxed Propelor script",
+   "uuid": "d32a42e0-c076-4541-8eff-8c2fe05db6f0",
+   "position": [
+    94.11,
+    24.517,
+    -255.601
+   ],
+   "faces": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ]
+  },
+  {
+   "name": "EEP  (BOXED) v.16MAR22",
+   "uuid": "d3dea539-e1aa-4452-8dc9-78db23348882",
+   "position": [
+    111.757,
+    23.244,
+    -253.717
+   ],
+   "faces": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ]
+  },
+  {
+   "name": "CLUTTERFLY MESH-double store building",
+   "uuid": "d40b7d73-dc2f-4cf9-8323-1eee8240d6a5",
+   "position": [
+    5.565,
+    27.679,
+    -254.371
+   ],
+   "faces": [
+    3
+   ]
+  },
+  {
+   "name": "SCULPTMAP-Fences",
+   "uuid": "d42478f4-dcfa-4208-a52d-05c7fe144e74",
+   "position": [
+    13.685,
+    39.311,
+    -254.774
+   ],
+   "faces": [
+    4
+   ]
+  },
+  {
+   "name": "boxed Rain scripts",
+   "uuid": "d4abba1c-223e-4c82-ab2c-188bc86b85d1",
+   "position": [
+    94.11,
+    22.817,
+    -255.601
+   ],
+   "faces": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ]
+  },
+  {
+   "name": "CLUTTERFLY MESH-Rounded Corner Frames",
+   "uuid": "d4c0d73a-6846-4c54-89d7-1814ed08c309",
+   "position": [
+    10.268,
+    30.034,
+    -254.618
+   ],
+   "faces": [
+    3
+   ]
+  },
+  {
+   "name": "Primitive",
+   "uuid": "50437861-c817-4253-b53b-869a5aca3b69",
+   "position": [
+    27.211,
+    42.092,
+    -254.23
+   ],
+   "faces": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ]
+  },
+  {
+   "name": "Primitive",
+   "uuid": "bdaafdff-ddfe-4b4e-8d84-7d423da04ae0",
+   "position": [
+    27.187,
+    42.235,
+    -254.316
+   ],
+   "faces": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ]
+  },
+  {
+   "name": "Primitive",
+   "uuid": "e76f22c4-8c6a-45d4-bb66-e2814eede953",
+   "position": [
+    27.22,
+    42.079,
+    -254.318
+   ],
+   "faces": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ]
+  },
+  {
+   "name": "Primitive",
+   "uuid": "ed4d193c-c3fd-4854-b9d2-df1b36930685",
+   "position": [
+    27.209,
+    42.092,
+    -254.397
+   ],
+   "faces": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ]
+  },
+  {
+   "name": "Primitive",
+   "uuid": "fedc1612-79d2-4318-be63-826510686a23",
+   "position": [
+    27.228,
+    42.093,
+    -254.315
+   ],
+   "faces": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ]
+  },
+  {
+   "name": "boxed Watermelon Gun script",
+   "uuid": "d6ac37de-9f31-4cbb-8763-ff786a0d7cdf",
+   "position": [
+    103.444,
+    21.117,
+    -255.598
+   ],
+   "faces": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ]
+  },
+  {
+   "name": "Primitive",
+   "uuid": "d74f7e66-a8b6-4e82-a228-245cb46602f3",
+   "position": [
+    173.284,
+    25.369,
+    -2.397
+   ],
+   "faces": [
+    2
+   ]
+  },
+  {
+   "name": "Primitive 4",
+   "uuid": "0363597a-5108-4ba0-abe7-347f23e51d82",
+   "position": [
+    150.369,
+    25.369,
+    -2.281
+   ],
+   "faces": [
+    2
+   ]
+  },
+  {
+   "name": "Primitive 6",
+   "uuid": "11b24e78-58b1-4438-8fb3-6e26f24a5eca",
+   "position": [
+    138.958,
+    25.369,
+    -2.139
+   ],
+   "faces": [
+    2
+   ]
+  },
+  {
+   "name": "Primitive 14",
+   "uuid": "30c4ae5c-eab8-45da-83b7-f26ffdab7b9f",
+   "position": [
+    89.13,
+    25.369,
+    -2.094
+   ],
+   "faces": [
+    2
+   ]
+  },
+  {
+   "name": "Primitive 12",
+   "uuid": "52563ea0-0456-4aaa-9c57-aa2917755945",
+   "position": [
+    106.044,
+    25.369,
+    -2.181
+   ],
+   "faces": [
+    2
+   ]
+  },
+  {
+   "name": "Primitive 8",
+   "uuid": "52ba21cd-0c7d-442b-8c7f-ab0058d3fc03",
+   "position": [
+    128.235,
+    25.369,
+    -2.136
+   ],
+   "faces": [
+    2
+   ]
+  },
+  {
+   "name": "Primitive 1",
+   "uuid": "5e055175-7308-4de4-b450-32cd913a470a",
+   "position": [
+    167.44,
+    25.369,
+    -2.418
+   ],
+   "faces": [
+    2
+   ]
+  },
+  {
+   "name": "Primitive 3",
+   "uuid": "716b754e-fdc3-45f3-9994-d0541f745c94",
+   "position": [
+    156.073,
+    25.369,
+    -2.277
+   ],
+   "faces": [
+    2
+   ]
+  },
+  {
+   "name": "Primitive 13",
+   "uuid": "795f768c-64da-4f4a-af2b-6c0acc8b115c",
+   "position": [
+    100.315,
+    25.369,
+    -2.139
+   ],
+   "faces": [
+    2
+   ]
+  },
+  {
+   "name": "Primitive 11",
+   "uuid": "83c7302a-6132-41f2-84b8-c830728492ad",
+   "position": [
+    111.796,
+    25.369,
+    -2.147
+   ],
+   "faces": [
+    2
+   ]
+  },
+  {
+   "name": "Primitive 9",
+   "uuid": "915fc644-cbf8-4249-9cdb-a0aa4e8ddb11",
+   "position": [
+    123.138,
+    25.369,
+    -2.187
+   ],
+   "faces": [
+    2
+   ]
+  },
+  {
+   "name": "Primitive 7",
+   "uuid": "9b5023b9-a208-4b0b-8a46-da6e0d87d490",
+   "position": [
+    133.801,
+    25.369,
+    -2.175
+   ],
+   "faces": [
+    2
+   ]
+  },
+  {
+   "name": "Primitive 5",
+   "uuid": "a16d6406-602d-4075-905c-fdf1c4062837",
+   "position": [
+    144.491,
+    25.369,
+    -2.15
+   ],
+   "faces": [
+    2
+   ]
+  },
+  {
+   "name": "Primitive 2",
+   "uuid": "d90a3fa5-f66e-443c-bb7b-c1cdb0509876",
+   "position": [
+    161.633,
+    25.369,
+    -2.349
+   ],
+   "faces": [
+    2
+   ]
+  },
+  {
+   "name": "Primitive 10",
+   "uuid": "d9e2a61c-f840-4f77-95e6-ebfcd64aff68",
+   "position": [
+    117.351,
+    25.369,
+    -2.173
+   ],
+   "faces": [
+    2
+   ]
+  },
+  {
+   "name": "Primitive 15",
+   "uuid": "ed6f5dcf-b9bb-4f8a-8d51-e45e2b336ca6",
+   "position": [
+    94.71,
+    25.369,
+    -2.069
+   ],
+   "faces": [
+    2
+   ]
+  },
+  {
+   "name": "SCULPTMAP-Hats",
+   "uuid": "d7589a4b-d395-41ec-8256-65a787a425f5",
+   "position": [
+    5.083,
+    34.892,
+    -254.824
+   ],
+   "faces": [
+    4
+   ]
+  },
+  {
+   "name": "Object",
+   "uuid": "24e1a034-2df7-4776-b632-1fda464054d4",
+   "position": [
+    1.368,
+    28.476,
+    -83.899
+   ],
+   "faces": [
+    0,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ]
+  },
+  {
+   "name": "CLUTTERFLY MESH-bacon and egg",
+   "uuid": "daf34e5d-f50e-4632-9382-5431dea8b1ea",
+   "position": [
+    53.736,
+    27.501,
+    -254.795
+   ],
+   "faces": [
+    3
+   ]
+  },
+  {
+   "name": "Free Full perm Mesh Ruffled Skirt Kit",
+   "uuid": "dbf7f6ad-b0b0-49ca-a9f8-eb197d7041be",
+   "position": [
+    40.446,
+    35.913,
+    -254.597
+   ],
+   "faces": [
+    1
+   ]
+  },
+  {
+   "name": "X25 Organizer - 5 pour Vlad",
+   "uuid": "dc62e460-6e90-4f90-98f4-6fc9f847be6b",
+   "position": [
+    2.059,
+    23.817,
+    -244.713
+   ],
+   "faces": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ]
+  },
+  {
+   "name": "Primitive",
+   "uuid": "0279ca3b-6311-4e92-9dff-f866a66f15b3",
+   "position": [
+    2.103,
+    25.242,
+    -243.905
+   ],
+   "faces": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ]
+  },
+  {
+   "name": "Primitive",
+   "uuid": "09224f4b-67f1-4689-a54b-daacc57abe59",
+   "position": [
+    2.103,
+    22.875,
+    -245.491
+   ],
+   "faces": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ]
+  },
+  {
+   "name": "Primitive",
+   "uuid": "0ad0646c-2d7d-46cc-8465-9b4455e8f715",
+   "position": [
+    2.103,
+    23.979,
+    -248.497
+   ],
+   "faces": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ]
+  },
+  {
+   "name": "Primitive",
+   "uuid": "0c3951ba-6697-40b5-b548-fb5ba4824161",
+   "position": [
+    2.092,
+    21.701,
+    -240.768
+   ],
+   "faces": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ]
+  },
+  {
+   "name": "Primitive",
+   "uuid": "0c6a3ccd-af19-40f5-b7d6-b6da764412f9",
+   "position": [
+    2.19,
+    21.984,
+    -242.141
+   ],
+   "faces": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ]
+  },
+  {
+   "name": "Primitive",
+   "uuid": "0c77ea56-8579-4ce0-be2c-904ae1bf3454",
+   "position": [
+    2.103,
+    22.875,
+    -246.285
+   ],
+   "faces": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ]
+  },
+  {
+   "name": "Primitive",
+   "uuid": "18c2e478-41b9-4189-99ff-3f4ccabe6111",
+   "position": [
+    2.103,
+    23.666,
+    -245.491
+   ],
+   "faces": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ]
+  },
+  {
+   "name": "Primitive",
+   "uuid": "2f5d1d78-5a39-4667-9f43-048dfd156ca2",
+   "position": [
+    2.103,
+    22.875,
+    -243.112
+   ],
+   "faces": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ]
+  },
+  {
+   "name": "Primitive",
+   "uuid": "34cba377-7af2-4410-b713-a1496b884108",
+   "position": [
+    2.103,
+    22.087,
+    -246.285
+   ],
+   "faces": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ]
+  },
+  {
+   "name": "Primitive",
+   "uuid": "365748b7-81b6-49f1-8593-bb3156fb96ac",
+   "position": [
+    2.103,
+    23.666,
+    -243.112
+   ],
+   "faces": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ]
+  },
+  {
+   "name": "Primitive",
+   "uuid": "3a19e7ef-9406-41b4-a4c8-971c9b07782c",
+   "position": [
+    2.086,
+    22.021,
+    -249.695
+   ],
+   "faces": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ]
+  },
+  {
+   "name": "Primitive",
+   "uuid": "45944e53-427b-49ce-bae5-a2dee253d790",
+   "position": [
+    2.274,
+    22.122,
+    -247.217
+   ],
+   "faces": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ]
+  },
+  {
+   "name": "Primitive",
+   "uuid": "4eedbdb7-21d9-4167-93d4-8d2e42dcc69a",
+   "position": [
+    2.103,
+    24.453,
+    -245.491
+   ],
+   "faces": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ]
+  },
+  {
+   "name": "Primitive",
+   "uuid": "56f2311e-8881-496a-ba54-9da05342893b",
+   "position": [
+    2.13,
+    23.962,
+    -240.89
+   ],
+   "faces": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ]
+  },
+  {
+   "name": "Primitive",
+   "uuid": "67bf26c5-4e09-4277-a25f-e34e35725d1d",
+   "position": [
+    2.103,
+    22.087,
+    -245.491
+   ],
+   "faces": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ]
+  },
+  {
+   "name": "Primitive",
+   "uuid": "720018a3-8dce-4167-be07-2fe817fd31c4",
+   "position": [
+    2.103,
+    23.666,
+    -246.285
+   ],
+   "faces": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ]
+  },
+  {
+   "name": "Primitive",
+   "uuid": "72e7d1d2-4c27-4730-92e0-6496a4b96a0b",
+   "position": [
+    2.103,
+    25.242,
+    -244.698
+   ],
+   "faces": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ]
+  },
+  {
+   "name": "Primitive",
+   "uuid": "7c281eb6-1a72-42bc-a23c-188a592bcd88",
+   "position": [
+    2.13,
+    23.962,
+    -248.495
+   ],
+   "faces": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ]
+  },
+  {
+   "name": "Primitive",
+   "uuid": "80843af6-b9c6-46fa-abae-b3de989809d8",
+   "position": [
+    2.103,
+    24.453,
+    -244.698
+   ],
+   "faces": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ]
+  },
+  {
+   "name": "Primitive",
+   "uuid": "812dc6d5-6362-41f2-8106-022e5f42e6e8",
+   "position": [
+    2.103,
+    22.087,
+    -243.905
+   ],
+   "faces": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ]
+  },
+  {
+   "name": "Primitive",
+   "uuid": "8717b4d5-57f5-42fb-9c29-b4452e966c50",
+   "position": [
+    2.103,
+    22.875,
+    -243.905
+   ],
+   "faces": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ]
+  },
+  {
+   "name": "Primitive",
+   "uuid": "87f1f519-d684-4811-b6be-5bba5691a50e",
+   "position": [
+    2.103,
+    23.666,
+    -244.698
+   ],
+   "faces": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ]
+  },
+  {
+   "name": "Primitive",
+   "uuid": "9a476265-ddc1-4a2a-9021-bb4ea0408a38",
+   "position": [
+    2.103,
+    24.453,
+    -246.285
+   ],
+   "faces": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ]
+  },
+  {
+   "name": "Primitive",
+   "uuid": "9e396fe9-7f8a-41bb-9f82-d9b7b4ce0258",
+   "position": [
+    2.103,
+    25.242,
+    -246.285
+   ],
+   "faces": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ]
+  },
+  {
+   "name": "Primitive",
+   "uuid": "a1a97241-f3f5-4fff-b525-e2ce2d655c47",
+   "position": [
+    2.092,
+    21.701,
+    -248.663
+   ],
+   "faces": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ]
+  },
+  {
+   "name": "Primitive",
+   "uuid": "a45b38f0-3289-4641-88af-d74316a70b5c",
+   "position": [
+    2.103,
+    22.875,
+    -244.698
+   ],
+   "faces": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ]
+  },
+  {
+   "name": "Primitive",
+   "uuid": "ab231697-c841-4143-9d67-0eeb4e0b4009",
+   "position": [
+    2.103,
+    25.242,
+    -243.112
+   ],
+   "faces": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ]
+  },
+  {
+   "name": "Primitive",
+   "uuid": "af51a9b5-482c-4593-a6bc-04b779213120",
+   "position": [
+    2.103,
+    22.087,
+    -244.698
+   ],
+   "faces": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ]
+  },
+  {
+   "name": "Primitive",
+   "uuid": "bc4495f8-7bad-49f6-a9b4-d3538c0e2908",
+   "position": [
+    2.103,
+    23.666,
+    -243.905
+   ],
+   "faces": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ]
+  },
+  {
+   "name": "Primitive",
+   "uuid": "d0e48119-5579-4ed3-adba-dfd705d28d44",
+   "position": [
+    2.103,
+    23.979,
+    -240.9
+   ],
+   "faces": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ]
+  },
+  {
+   "name": "Primitive",
+   "uuid": "d564285e-d284-4784-89d1-18aa9c3f5623",
+   "position": [
+    2.103,
+    24.453,
+    -243.905
+   ],
+   "faces": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ]
+  },
+  {
+   "name": "Primitive",
+   "uuid": "e2d7cfd2-f762-493e-9f6e-48c3b539f795",
+   "position": [
+    2.103,
+    25.242,
+    -245.491
+   ],
+   "faces": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ]
+  },
+  {
+   "name": "Primitive",
+   "uuid": "eab7adc0-f25e-4bdb-bb78-70eeb60d88a7",
+   "position": [
+    2.093,
+    22.021,
+    -249.142
+   ],
+   "faces": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ]
+  },
+  {
+   "name": "Primitive",
+   "uuid": "f0f28ea8-9866-46d0-a95c-a7a211380105",
+   "position": [
+    2.103,
+    22.087,
+    -243.112
+   ],
+   "faces": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ]
+  },
+  {
+   "name": "Primitive",
+   "uuid": "f5993da9-7f78-433d-b712-504386eb700d",
+   "position": [
+    2.103,
+    24.453,
+    -243.112
+   ],
+   "faces": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ]
+  },
+  {
+   "name": "Object",
+   "uuid": "8cb71767-789e-4eea-b0c7-dbbbde025509",
+   "position": [
+    1.368,
+    34.001,
+    -99.104
+   ],
+   "faces": [
+    0,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ]
+  },
+  {
+   "name": "CLUTTERFLY MESH-Arrown Signs",
+   "uuid": "ddc8d325-2686-4f0e-a87f-89118736955f",
+   "position": [
+    27.199,
+    32.603,
+    -254.487
+   ],
+   "faces": [
+    3
+   ]
+  },
+  {
+   "name": "CLUTTERFLY MESH-store signs",
+   "uuid": "de98ebbc-c9fa-4918-91f4-41e28047506f",
+   "position": [
+    50.431,
+    25.06,
+    -254.718
+   ],
+   "faces": [
+    3
+   ]
+  },
+  {
+   "name": "boxed NPC scripts",
+   "uuid": "df8b6cdb-40e8-441c-83c1-5893958da87b",
+   "position": [
+    100.894,
+    21.117,
+    -255.598
+   ],
+   "faces": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ]
+  },
+  {
+   "name": "Free mesh-Thin strap mini dress",
+   "uuid": "dfcc83a4-38ee-4a84-8025-f53535133425",
+   "position": [
+    61.319,
+    32.338,
+    -254.799
+   ],
+   "faces": [
+    1
+   ]
+  },
+  {
+   "name": "CLUTTERFLY MESH-Pool Floaty",
+   "uuid": "e0440fa7-585a-4fae-af40-f159355965e8",
+   "position": [
+    53.345,
+    30.019,
+    -254.619
+   ],
+   "faces": [
+    3
+   ]
+  },
+  {
+   "name": "CLUTTERFLY MESH-Christmas tree",
+   "uuid": "e2e1a851-5f3b-4eac-8439-1207ee4d5e70",
+   "position": [
+    20.293,
+    27.501,
+    -254.795
+   ],
+   "faces": [
+    3
+   ]
+  },
+  {
+   "name": "CLUTTERFLY MESH-deck gazebo",
+   "uuid": "e3d05817-a834-4490-8191-38d3c9c837a9",
+   "position": [
+    26.723,
+    25.075,
+    -254.62
+   ],
+   "faces": [
+    3
+   ]
+  },
+  {
+   "name": "CLUTTERFLY MESH-bed #1",
+   "uuid": "e3f41fd2-a472-4c6d-94f2-52ba1f266805",
+   "position": [
+    25.263,
+    22.58,
+    -254.795
+   ],
+   "faces": [
+    3
+   ]
+  },
+  {
+   "name": "Solitaire Draw 3",
+   "uuid": "e431e40a-d8c6-43dd-904d-820d4becf877",
+   "position": [
+    126.196,
+    21.223,
+    -250.865
+   ],
+   "faces": [
+    0
+   ]
+  },
+  {
+   "name": "25",
+   "uuid": "00769462-804a-4b03-aef4-ccccfbd63237",
+   "position": [
+    126.196,
+    23.603,
+    -250.86
+   ],
+   "faces": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ]
+  },
+  {
+   "name": "Object",
+   "uuid": "05c10271-53eb-43d9-b0a7-cd868577cbb9",
+   "position": [
+    122.479,
+    24.902,
+    -250.993
+   ],
+   "faces": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ]
+  },
+  {
+   "name": "41",
+   "uuid": "0cff557f-0e6d-44b9-8bd7-4f2497178164",
+   "position": [
+    128.294,
+    24.683,
+    -250.761
+   ],
+   "faces": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ]
+  },
+  {
+   "name": "45",
+   "uuid": "151cc7e1-d5c1-4aee-b2e5-49e278dd15c8",
+   "position": [
+    128.292,
+    24.683,
+    -250.721
+   ],
+   "faces": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ]
+  },
+  {
+   "name": "2",
+   "uuid": "17e77f3d-f98f-4b7d-aef3-4a27581efe39",
+   "position": [
+    128.295,
+    23.723,
+    -250.796
+   ],
+   "faces": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ]
+  },
+  {
+   "name": "39",
+   "uuid": "1a575ae0-881d-467a-9ae5-2f9866b0dcd4",
+   "position": [
+    125.496,
+    23.603,
+    -250.883
+   ],
+   "faces": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ]
+  },
+  {
+   "name": "5",
+   "uuid": "2232c54e-31ba-4dbe-a8d6-0c393316e3d3",
+   "position": [
+    128.295,
+    23.603,
+    -250.791
+   ],
+   "faces": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ]
+  },
+  {
+   "name": "6",
+   "uuid": "25d2bb69-3a9f-4f2e-99ba-9ca6d7f2dcfd",
+   "position": [
+    128.291,
+    24.683,
+    -250.691
+   ],
+   "faces": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ]
+  },
+  {
+   "name": "33",
+   "uuid": "26fa8dce-b5eb-4dd4-b0f7-e55e50e4c672",
+   "position": [
+    128.292,
+    24.683,
+    -250.701
+   ],
+   "faces": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ]
+  },
+  {
+   "name": "13",
+   "uuid": "27a2420b-0a31-4170-91bf-bdcd6d0fb4bb",
+   "position": [
+    128.293,
+    24.683,
+    -250.751
+   ],
+   "faces": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ]
+  },
+  {
+   "name": "27",
+   "uuid": "284d6597-54f9-4909-84a1-b80fe8fb47e5",
+   "position": [
+    128.294,
+    24.683,
+    -250.766
+   ],
+   "faces": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ]
+  },
+  {
+   "name": "48",
+   "uuid": "2fecbbc1-04b4-4cbb-9728-cff71e633921",
+   "position": [
+    128.292,
+    24.683,
+    -250.711
+   ],
+   "faces": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ]
+  },
+  {
+   "name": "20",
+   "uuid": "33c539b3-19a0-406a-afaa-946ce205d500",
+   "position": [
+    128.294,
+    24.683,
+    -250.756
+   ],
+   "faces": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ]
+  },
+  {
+   "name": "34",
+   "uuid": "43c56e5e-8b77-47d8-a19d-03dad2ba8dbf",
+   "position": [
+    126.896,
+    23.723,
+    -250.842
+   ],
+   "faces": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ]
+  },
+  {
+   "name": "43",
+   "uuid": "45514eb9-6d11-49fb-99a1-428a98f1aea8",
+   "position": [
+    128.294,
+    23.003,
+    -250.766
+   ],
+   "faces": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ]
+  },
+  {
+   "name": "AutoUp",
+   "uuid": "47fbf02e-b24f-42fe-9058-3e64ddf04d95",
+   "position": [
+    127.204,
+    21.415,
+    -250.803
+   ],
+   "faces": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ]
+  },
+  {
+   "name": "15",
+   "uuid": "4f8b839a-d672-42cb-80a8-b340e708f758",
+   "position": [
+    128.293,
+    24.683,
+    -250.726
+   ],
+   "faces": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ]
+  },
+  {
+   "name": "10",
+   "uuid": "55a6b79f-eb77-458e-b6c4-11bd6f6db892",
+   "position": [
+    128.292,
+    24.683,
+    -250.706
+   ],
+   "faces": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ]
+  },
+  {
+   "name": "35",
+   "uuid": "56f85bc9-870d-4d58-ba40-4d54ba10e92f",
+   "position": [
+    125.496,
+    23.723,
+    -250.888
+   ],
+   "faces": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ]
+  },
+  {
+   "name": "17",
+   "uuid": "588cbdec-547b-4e73-8e29-bc6000f18720",
+   "position": [
+    128.295,
+    24.683,
+    -250.786
+   ],
+   "faces": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ]
+  },
+  {
+   "name": "9",
+   "uuid": "5c16c3ba-f3a0-4da2-880f-7e83c47ce35c",
+   "position": [
+    128.293,
+    24.683,
+    -250.746
+   ],
+   "faces": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ]
+  },
+  {
+   "name": "1",
+   "uuid": "606da4ab-47d8-437d-bb75-2dddff6bfc1c",
+   "position": [
+    128.293,
+    24.683,
+    -250.731
+   ],
+   "faces": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ]
+  },
+  {
+   "name": "11",
+   "uuid": "639c3d7f-509c-4da0-823b-48a7dea2acb0",
+   "position": [
+    126.196,
+    23.483,
+    -250.855
+   ],
+   "faces": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ]
+  },
+  {
+   "name": "BlankCard",
+   "uuid": "670bfbc1-c1bf-4f0a-a2dc-9935c2113739",
+   "position": [
+    128.295,
+    24.683,
+    -250.812
+   ],
+   "faces": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ]
+  },
+  {
+   "name": "23",
+   "uuid": "6c87fb95-b579-4725-ab79-bf4923a2d080",
+   "position": [
+    128.294,
+    23.243,
+    -250.776
+   ],
+   "faces": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ]
+  },
+  {
+   "name": "8",
+   "uuid": "711f0314-d43b-4832-9f62-6f5568e9cb40",
+   "position": [
+    125.496,
+    23.483,
+    -250.878
+   ],
+   "faces": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ]
+  },
+  {
+   "name": "38",
+   "uuid": "77ca8451-90ea-4329-9e5a-35f4b644e727",
+   "position": [
+    128.293,
+    24.683,
+    -250.736
+   ],
+   "faces": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ]
+  },
+  {
+   "name": "Object",
+   "uuid": "7bdde40b-0c99-47ca-863b-98735bba74e8",
+   "position": [
+    122.479,
+    22.68,
+    -250.993
+   ],
+   "faces": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ]
+  },
+  {
+   "name": "NewDeal",
+   "uuid": "8294a3a0-3996-4c29-97dd-febe984aa01d",
+   "position": [
+    125.185,
+    21.415,
+    -250.869
+   ],
+   "faces": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ]
+  },
+  {
+   "name": "3",
+   "uuid": "83328901-bbb3-4727-a019-6882df92b058",
+   "position": [
+    128.295,
+    23.483,
+    -250.786
+   ],
+   "faces": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ]
+  },
+  {
+   "name": "51",
+   "uuid": "858a67aa-71cc-4553-956f-d37b3310e8fe",
+   "position": [
+    127.594,
+    23.123,
+    -250.794
+   ],
+   "faces": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ]
+  },
+  {
+   "name": "7",
+   "uuid": "884f145d-00b3-438d-8b47-1755070f49a4",
+   "position": [
+    128.293,
+    24.683,
+    -250.741
+   ],
+   "faces": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ]
+  },
+  {
+   "name": "40",
+   "uuid": "92637924-21c0-4428-a2f6-a72c21012bb8",
+   "position": [
+    128.292,
+    24.683,
+    -250.716
+   ],
+   "faces": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ]
+  },
+  {
+   "name": "14",
+   "uuid": "929e81a5-4343-4519-9cb9-b7e885564f86",
+   "position": [
+    127.595,
+    23.243,
+    -250.799
+   ],
+   "faces": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ]
+  },
+  {
+   "name": "24",
+   "uuid": "941bb04a-b930-41e0-95ed-74c22a004ec1",
+   "position": [
+    124.097,
+    23.723,
+    -250.934
+   ],
+   "faces": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ]
+  },
+  {
+   "name": "29",
+   "uuid": "94ad8911-f865-4e86-8806-4b7cd3a8cf66",
+   "position": [
+    126.895,
+    23.363,
+    -250.827
+   ],
+   "faces": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ]
+  },
+  {
+   "name": "0",
+   "uuid": "a61a3bcb-d730-41b2-a48d-3f08476e8d4b",
+   "position": [
+    128.295,
+    24.683,
+    -250.791
+   ],
+   "faces": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ]
+  },
+  {
+   "name": "28",
+   "uuid": "a8665b05-f279-43ba-9f82-7cc0d8315a49",
+   "position": [
+    128.291,
+    24.683,
+    -250.681
+   ],
+   "faces": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ]
+  },
+  {
+   "name": "16",
+   "uuid": "af735962-1ac8-4ebe-8e62-2e644358ab71",
+   "position": [
+    126.196,
+    23.363,
+    -250.85
+   ],
+   "faces": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ]
+  },
+  {
+   "name": "18",
+   "uuid": "b3c27148-4cda-4d8d-9d60-4c4589a5fb8b",
+   "position": [
+    126.196,
+    23.723,
+    -250.865
+   ],
+   "faces": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ]
+  },
+  {
+   "name": "32",
+   "uuid": "b61f824a-e0e9-41ed-9484-1900aa4a7b38",
+   "position": [
+    128.291,
+    24.683,
+    -250.686
+   ],
+   "faces": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ]
+  },
+  {
+   "name": "36",
+   "uuid": "bab0cea3-1437-4c08-8fc4-c53be2160c45",
+   "position": [
+    127.595,
+    23.603,
+    -250.814
+   ],
+   "faces": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ]
+  },
+  {
+   "name": "44",
+   "uuid": "bf130c07-9901-4c85-bea8-5e435e858c33",
+   "position": [
+    128.294,
+    24.683,
+    -250.776
+   ],
+   "faces": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ]
+  },
+  {
+   "name": "50",
+   "uuid": "bf56f27a-fe21-49d5-9cea-69f7a04695c6",
+   "position": [
+    128.294,
+    23.123,
+    -250.771
+   ],
+   "faces": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ]
+  },
+  {
+   "name": "37",
+   "uuid": "c01562ed-f03c-47f7-98fc-b599f693f099",
+   "position": [
+    127.595,
+    23.363,
+    -250.804
+   ],
+   "faces": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ]
+  },
+  {
+   "name": "47",
+   "uuid": "c1c23b0f-3d40-47c3-aacc-5b052b46f78e",
+   "position": [
+    128.294,
+    24.683,
+    -250.781
+   ],
+   "faces": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ]
+  },
+  {
+   "name": "4",
+   "uuid": "c9b174ec-9c2f-4ed2-9435-3311d4ced8f1",
+   "position": [
+    128.294,
+    23.363,
+    -250.781
+   ],
+   "faces": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ]
+  },
+  {
+   "name": "49",
+   "uuid": "c9b6995f-7014-4b87-86a4-6d5b7f5ecbc1",
+   "position": [
+    126.895,
+    23.603,
+    -250.837
+   ],
+   "faces": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ]
+  },
+  {
+   "name": "12",
+   "uuid": "c9e6e9bf-0e17-427b-baef-d41b91d569e0",
+   "position": [
+    128.295,
+    24.683,
+    -250.796
+   ],
+   "faces": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ]
+  },
+  {
+   "name": "22",
+   "uuid": "d1d57fac-baa5-442f-a188-4de4531f1d31",
+   "position": [
+    128.294,
+    24.683,
+    -250.771
+   ],
+   "faces": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ]
+  },
+  {
+   "name": "42",
+   "uuid": "d799d70b-21a5-483f-9440-3ee55ae7cb83",
+   "position": [
+    128.292,
+    24.683,
+    -250.696
+   ],
+   "faces": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ]
+  },
+  {
+   "name": "19",
+   "uuid": "d8135079-61d8-489d-98d6-c225f867951e",
+   "position": [
+    126.895,
+    23.243,
+    -250.822
+   ],
+   "faces": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ]
+  },
+  {
+   "name": "30",
+   "uuid": "e8480f4d-1cf0-4e2a-8d6b-c632d9ea280e",
+   "position": [
+    124.797,
+    23.603,
+    -250.906
+   ],
+   "faces": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ]
+  },
+  {
+   "name": "21",
+   "uuid": "eab2d100-0025-42f2-9002-c01c461c9c5a",
+   "position": [
+    124.797,
+    23.723,
+    -250.911
+   ],
+   "faces": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ]
+  },
+  {
+   "name": "46",
+   "uuid": "eb256dfe-54cb-4ca0-b26d-a2d5e3adaabb",
+   "position": [
+    127.595,
+    23.723,
+    -250.819
+   ],
+   "faces": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ]
+  },
+  {
+   "name": "26",
+   "uuid": "ecb11fa4-6c80-4ff3-acd4-b282707ba06d",
+   "position": [
+    126.895,
+    23.483,
+    -250.832
+   ],
+   "faces": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ]
+  },
+  {
+   "name": "31",
+   "uuid": "f745f5d1-aa2f-48be-985c-52d47e022bc8",
+   "position": [
+    127.595,
+    23.483,
+    -250.809
+   ],
+   "faces": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ]
+  },
+  {
+   "name": "boxed Climb ladder script",
+   "uuid": "e46e9400-af70-42e6-a591-9a2a7df1ac80",
+   "position": [
+    97.494,
+    22.817,
+    -255.598
+   ],
+   "faces": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ]
+  },
+  {
+   "name": "TEMPLATES-Sports capris and tied top",
+   "uuid": "e4ad610a-b0be-4a38-881e-58ac4fb9cc57",
+   "position": [
+    57.328,
+    37.428,
+    -254.635
+   ],
+   "faces": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ]
+  },
+  {
+   "name": "Free mesh-Halter Dress",
+   "uuid": "e5152c98-5e02-4db6-bc98-d00c3514cb89",
+   "position": [
+    44.274,
+    35.913,
+    -254.597
+   ],
+   "faces": [
+    1
+   ]
+  },
+  {
+   "name": "SCULPTMAP-Chairs",
+   "uuid": "e563663f-215c-477d-9236-386530518c01",
+   "position": [
+    9.372,
+    39.342,
+    -254.799
+   ],
+   "faces": [
+    4
+   ]
+  },
+  {
+   "name": "boxed Orb and whitelist",
+   "uuid": "e573f72b-b71e-499e-95e8-a96eee5e7680",
+   "position": [
+    93.26,
+    23.667,
+    -255.601
+   ],
+   "faces": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ]
+  },
+  {
+   "name": "CLUTTERFLY MESH-Teddy Bears",
+   "uuid": "e621a7ff-402a-42f5-b825-cbaae915ec0d",
+   "position": [
+    12.652,
+    30.034,
+    -254.618
+   ],
+   "faces": [
+    3
+   ]
+  },
+  {
+   "name": "SCULPTMAP-Vases",
+   "uuid": "e640a10f-299f-4f09-9f5c-47693bb3448a",
+   "position": [
+    22.201,
+    37.062,
+    -254.721
+   ],
+   "faces": [
+    4
+   ]
+  },
+  {
+   "name": "SCULPTMAP-Pockets",
+   "uuid": "e6bf2f8d-ca5b-4daa-84dc-50b485dad49f",
+   "position": [
+    26.403,
+    39.266,
+    -254.749
+   ],
+   "faces": [
+    4
+   ]
+  },
+  {
+   "name": "CLUTTERFLY MESH-stars",
+   "uuid": "e8062f9b-b281-437b-8df8-23077f4d328d",
+   "position": [
+    44.062,
+    27.501,
+    -254.795
+   ],
+   "faces": [
+    3
+   ]
+  },
+  {
+   "name": "boxed Fireworks particle script",
+   "uuid": "e85fe301-9c90-40a0-add6-1c46f8c6b8c1",
+   "position": [
+    98.344,
+    24.517,
+    -255.598
+   ],
+   "faces": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ]
+  },
+  {
+   "name": "CLUTTERFLY MESH-stone path",
+   "uuid": "e86243cf-da14-4569-a65d-28b73fc06762",
+   "position": [
+    46.63,
+    27.501,
+    -254.795
+   ],
+   "faces": [
+    3
+   ]
+  },
+  {
+   "name": "boxed Sunbathing script",
+   "uuid": "e8c7641c-bf62-499f-8d48-84716ac91d91",
+   "position": [
+    94.96,
+    21.117,
+    -255.601
+   ],
+   "faces": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ]
+  },
+  {
+   "name": "Free mesh-Short Ruffled Top Kit",
+   "uuid": "e9946edd-cc17-4914-9a5c-d64937977616",
+   "position": [
+    48.113,
+    34.136,
+    -254.597
+   ],
+   "faces": [
+    1
+   ]
+  },
+  {
+   "name": "SCULPTMAP-Hair pieces",
+   "uuid": "e9a73ad4-2678-4d2a-9c72-01ce93507983",
+   "position": [
+    11.526,
+    39.323,
+    -254.774
+   ],
+   "faces": [
+    4
+   ]
+  },
+  {
+   "name": "CLUTTERFLY MESH-Letter, envelope and pencil",
+   "uuid": "ea35c85f-3262-4249-afb9-2be7ff918148",
+   "position": [
+    15.03,
+    30.034,
+    -254.618
+   ],
+   "faces": [
+    3
+   ]
+  },
+  {
+   "name": "CLUTTERFLY MESH-shoe wall decor",
+   "uuid": "eb285d21-7113-442e-b370-6ae52f6d3e1b",
+   "position": [
+    7.911,
+    30.121,
+    -254.371
+   ],
+   "faces": [
+    3
+   ]
+  },
+  {
+   "name": "CLUTTERFLY MESH-floral wall decor",
+   "uuid": "eba720e8-2a32-41ff-9108-3a47faf34882",
+   "position": [
+    62.255,
+    25.06,
+    -254.718
+   ],
+   "faces": [
+    3
+   ]
+  },
+  {
+   "name": "boxed Mailbox script",
+   "uuid": "ebea9dfc-0752-4ebe-aaa1-6c955820fe4f",
+   "position": [
+    100.044,
+    21.117,
+    -255.598
+   ],
+   "faces": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ]
+  },
+  {
+   "name": "Free mesh- Rolled Pants Kit",
+   "uuid": "ec6e4cff-d382-41fb-979e-92090d16e043",
+   "position": [
+    40.41,
+    37.743,
+    -254.597
+   ],
+   "faces": [
+    1
+   ]
+  },
+  {
+   "name": "boxed slow rotate script",
+   "uuid": "ecfc09cf-6e96-4d5b-8129-515ccbe3b49f",
+   "position": [
+    94.96,
+    24.517,
+    -255.601
+   ],
+   "faces": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ]
+  },
+  {
+   "name": "CLUTTERFLY MESH-window",
+   "uuid": "ed2bb097-aa12-4777-8cb6-975e2cff0fca",
+   "position": [
+    41.153,
+    25.06,
+    -254.718
+   ],
+   "faces": [
+    3
+   ]
+  },
+  {
+   "name": "SCULPTMAP-Pants legs and cuffs",
+   "uuid": "edc8b478-7b04-45f7-9a97-d4c0ecba5dba",
+   "position": [
+    17.918,
+    39.285,
+    -254.746
+   ],
+   "faces": [
+    4
+   ]
+  },
+  {
+   "name": "boxed puppetree script",
+   "uuid": "ee868ab0-0d72-4038-93f3-9ab24fa3e5aa",
+   "position": [
+    102.594,
+    24.517,
+    -255.598
+   ],
+   "faces": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ]
+  },
+  {
+   "name": "TEMPLATES-Willow Creek Shirts",
+   "uuid": "ef4efe44-aef5-4bd9-bbd1-9ec9b6e39f82",
+   "position": [
+    62.202,
+    37.428,
+    -254.693
+   ],
+   "faces": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ]
+  },
+  {
+   "name": "CLUTTERFLY MESH-Smith and Wesson Gun",
+   "uuid": "f00618aa-54e4-4664-90df-1ff48398895e",
+   "position": [
+    17.609,
+    32.574,
+    -254.51
+   ],
+   "faces": [
+    3
+   ]
+  },
+  {
+   "name": "CLUTTERFLY MESH-Picket Fence",
+   "uuid": "f018b394-c3a3-4632-8b8b-f57613ae3261",
+   "position": [
+    59.042,
+    22.58,
+    -254.795
+   ],
+   "faces": [
+    3
+   ]
+  },
+  {
+   "name": "CLUTTERFLY MESH-future firepit",
+   "uuid": "f0675f17-93de-4ad3-a757-4a1c2394c380",
+   "position": [
+    59.887,
+    25.06,
+    -254.718
+   ],
+   "faces": [
+    3
+   ]
+  },
+  {
+   "name": "boxed Snow script",
+   "uuid": "f0bbb064-946b-42f2-8a6d-bf1a7eb5e72e",
+   "position": [
+    102.594,
+    22.817,
+    -255.598
+   ],
+   "faces": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ]
+  },
+  {
+   "name": "Texture menu management sample",
+   "uuid": "f10200df-471a-4ef4-9573-d92f0e11503f",
+   "position": [
+    87.581,
+    23.335,
+    -255.322
+   ],
+   "faces": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ]
+  },
+  {
+   "name": "Primitive",
+   "uuid": "62060267-5791-4afb-81ac-f6d45af9b33d",
+   "position": [
+    87.559,
+    23.314,
+    -255.492
+   ],
+   "faces": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ]
+  },
+  {
+   "name": "Fresh Nature Art #1",
+   "uuid": "da34391e-78e8-4aea-a3dc-67237f97ce39",
+   "position": [
+    87.582,
+    23.334,
+    -255.341
+   ],
+   "faces": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ]
+  },
+  {
+   "name": "boxed password door script",
+   "uuid": "f102bb0b-b1b5-4d07-88fb-76e89c045e26",
+   "position": [
+    101.744,
+    23.667,
+    -255.598
+   ],
+   "faces": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ]
+  },
+  {
+   "name": "TEMPLATES-Belbrook tops",
+   "uuid": "f166b796-7520-4e3f-bfda-a66227bc0a68",
+   "position": [
+    65.892,
+    38.655,
+    -254.66
+   ],
+   "faces": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ]
+  },
+  {
+   "name": "Object",
+   "uuid": "fef5e0fe-426c-4e62-85f7-61bebc84b28e",
+   "position": [
+    1.569,
+    28.62,
+    -140.274
+   ],
+   "faces": [
+    0,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ]
+  },
+  {
+   "name": "boxed ripples script",
+   "uuid": "f3024d1a-7989-452d-9251-57affb93d8ac",
+   "position": [
+    94.11,
+    21.967,
+    -255.601
+   ],
+   "faces": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ]
+  },
+  {
+   "name": "SCULPTMAP-Tablecloths",
+   "uuid": "f46b0cef-2be2-49e0-948c-b19ca55b2832",
+   "position": [
+    24.301,
+    34.795,
+    -254.749
+   ],
+   "faces": [
+    4
+   ]
+  },
+  {
+   "name": "boxed Smoke script",
+   "uuid": "f5cae734-bed1-4727-a7a9-9eaaf94b02b4",
+   "position": [
+    94.96,
+    22.817,
+    -255.601
+   ],
+   "faces": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ]
+  },
+  {
+   "name": "boxed rotating fan script",
+   "uuid": "f5d05b0c-a0cb-4af6-8855-9fbb0c8e84cc",
+   "position": [
+    94.11,
+    21.117,
+    -255.601
+   ],
+   "faces": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ]
+  },
+  {
+   "name": "Particle Script Maker v1.0 - July 2016 (Boxed)",
+   "uuid": "f7961cb6-5d97-482b-891a-feaae7a7e396",
+   "position": [
+    116.094,
+    21.845,
+    -249.157
+   ],
+   "faces": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ]
+  },
+  {
+   "name": "CLUTTERFLY MESH-blankets",
+   "uuid": "f7ce43b9-2a85-4649-8b32-5794b4c0d2f1",
+   "position": [
+    48.555,
+    30.019,
+    -254.619
+   ],
+   "faces": [
+    3
+   ]
+  },
+  {
+   "name": "Free mesh- Ruffled Panties",
+   "uuid": "f83455bf-a745-4a44-b1b1-811331619be1",
+   "position": [
+    55.75,
+    37.742,
+    -254.597
+   ],
+   "faces": [
+    1
+   ]
+  },
+  {
+   "name": "SCULPTMAP-Cushions and Pillows",
+   "uuid": "f85e2be1-ef8b-4587-8b14-0d9d20a3681b",
+   "position": [
+    9.343,
+    37.127,
+    -254.799
+   ],
+   "faces": [
+    4
+   ]
+  },
+  {
+   "name": "CLUTTERFLY MESH-pet bed, house and bowl",
+   "uuid": "f8689f03-31b7-438a-9d7f-86c7cd87360a",
+   "position": [
+    7.678,
+    25.075,
+    -254.62
+   ],
+   "faces": [
+    3
+   ]
+  },
+  {
+   "name": "Free Mesh Pocket Dress full perm kit",
+   "uuid": "f9f238ee-eb7a-4e7f-b749-8b3fac3e3e1e",
+   "position": [
+    51.941,
+    35.939,
+    -254.597
+   ],
+   "faces": [
+    1
+   ]
+  },
+  {
+   "name": "CLUTTERFLY MESH-dishes",
+   "uuid": "fac68d56-1327-4ff5-b90c-c7d0cd419aa9",
+   "position": [
+    19.552,
+    25.075,
+    -254.62
+   ],
+   "faces": [
+    3
+   ]
+  },
+  {
+   "name": "SCULPTMAP-Books",
+   "uuid": "fb08c90f-e12c-4828-b3f3-4c6384defd3e",
+   "position": [
+    7.249,
+    37.126,
+    -254.812
+   ],
+   "faces": [
+    4
+   ]
+  },
+  {
+   "name": "CLUTTERFLY MESH-coffee cup wall decor",
+   "uuid": "fbba56ac-efe2-4f27-90e8-55c5bda0060b",
+   "position": [
+    61.394,
+    22.58,
+    -254.795
+   ],
+   "faces": [
+    3
+   ]
+  },
+  {
+   "name": "boxed Lucky chair script",
+   "uuid": "fc3036c4-402c-4c4d-8857-8d7a1ad7ce6e",
+   "position": [
+    92.41,
+    23.667,
+    -255.601
+   ],
+   "faces": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ]
+  },
+  {
+   "name": "boxed Tic tac toe script",
+   "uuid": "fde85f25-5192-4f54-9105-f4504698122c",
+   "position": [
+    103.444,
+    24.517,
+    -255.598
+   ],
+   "faces": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ]
+  },
+  {
+   "name": "CLUTTERFLY MESH-Triple Shelves",
+   "uuid": "fe16168a-844f-4d20-a301-e311bda5549e",
+   "position": [
+    7.591,
+    22.61,
+    -254.753
+   ],
+   "faces": [
+    3
+   ]
+  },
+  {
+   "name": "Trans Letter Text",
+   "uuid": "7893fadc-af52-4450-a522-23adb8b770ae",
+   "position": [
+    23.188,
+    21.66,
+    -78.405
+   ],
+   "faces": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ]
+  },
+  {
+   "name": "OpenSimWorld Beacon Terminal",
+   "uuid": "2e7ec0a4-4bdc-4198-90fa-f006f6d03c44",
+   "position": [
+    3.36,
+    24.214,
+    -109.751
+   ],
+   "faces": [
+    0,
+    1,
+    3,
+    5,
+    6,
+    7,
+    8
+   ]
+  }
+ ]
+}

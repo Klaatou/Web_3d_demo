@@ -2,10 +2,10 @@
  "rotate": 0,
  "hole": 180,
  "holeFade": 60,
- "holeX": 0,
- "holeZ": 0,
+ "holeX": 0.0,
+ "holeZ": 0.0,
  "wave": 0.5,
- "seaY": 10,
+ "seaY": 10.0,
  "zoom": 0.41812,
  "camDir": [
   -0.902414,
@@ -13,9 +13,9 @@
   0.355418
  ],
  "target": [
-  -1,
-  13,
-  32
+  -1.0,
+  13.0,
+  32.0
  ],
  "sea": true,
  "anim": false,
@@ -33,7 +33,7 @@
  "names": false,
  "chat": true,
  "profile": "public",
- "version": "1.15.253 (18/12/2026)",
+ "version": "1.15.297 (24/12/2026)",
  "panel": true,
  "zonesLive": "",
  "map": [

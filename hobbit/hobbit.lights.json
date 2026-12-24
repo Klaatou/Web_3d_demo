@@ -1,0 +1,455 @@
+{
+ "version": 1,
+ "generator": "oar2glb 1.15.273 (22/12/2026)",
+ "frame": "gltf",
+ "lights": [
+  {
+   "name": "Eye Of the beholder",
+   "uuid": "6433406b-7425-4c50-9b5e-96cd6281e7d3",
+   "position": [
+    118.101,
+    23.475,
+    -140.444
+   ],
+   "color": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "intensity": 1.0,
+   "radius": 5.0,
+   "falloff": 0.75,
+   "cutoff": 0.0,
+   "invisible": false,
+   "faces": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ]
+  },
+  {
+   "name": "Trompe Loeil - Zephyr Windmill",
+   "uuid": "47d178bc-168c-4a90-9d02-fb6939c8bd85",
+   "position": [
+    180.643,
+    29.511,
+    -26.168
+   ],
+   "color": [
+    1.0,
+    0.9294,
+    0.8588
+   ],
+   "intensity": 1.0,
+   "radius": 10.0,
+   "falloff": 0.75,
+   "cutoff": 0.0,
+   "invisible": false,
+   "faces": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ]
+  },
+  {
+   "name": "Trompe Loeil - Zephyr Windmill",
+   "uuid": "79a4829a-702e-44c8-b592-742467966ec7",
+   "position": [
+    187.726,
+    28.208,
+    -32.967
+   ],
+   "color": [
+    1.0,
+    0.9294,
+    0.8588
+   ],
+   "intensity": 1.0,
+   "radius": 10.0,
+   "falloff": 0.75,
+   "cutoff": 0.0,
+   "invisible": false,
+   "faces": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ]
+  },
+  {
+   "name": "Trompe Loeil - Zephyr Windmill",
+   "uuid": "2463f978-efbb-4c86-9c5a-8b2c8a251aa8",
+   "position": [
+    168.316,
+    28.208,
+    -27.538
+   ],
+   "color": [
+    1.0,
+    0.9294,
+    0.8588
+   ],
+   "intensity": 1.0,
+   "radius": 10.0,
+   "falloff": 0.75,
+   "cutoff": 0.0,
+   "invisible": false,
+   "faces": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ]
+  },
+  {
+   "name": "Trompe Loeil - Zephyr Windmill",
+   "uuid": "03f0bc90-a169-471b-bfc8-2531708e03fe",
+   "position": [
+    177.87,
+    25.436,
+    -24.386
+   ],
+   "color": [
+    1.0,
+    0.9294,
+    0.8588
+   ],
+   "intensity": 1.0,
+   "radius": 10.0,
+   "falloff": 0.75,
+   "cutoff": 0.0,
+   "invisible": false,
+   "faces": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ]
+  },
+  {
+   "name": "Trompe Loeil - Zephyr Windmill",
+   "uuid": "bd668318-e17a-43ad-a115-c036801cca65",
+   "position": [
+    170.818,
+    28.208,
+    -37.3
+   ],
+   "color": [
+    1.0,
+    0.9294,
+    0.8588
+   ],
+   "intensity": 1.0,
+   "radius": 10.0,
+   "falloff": 0.75,
+   "cutoff": 0.0,
+   "invisible": false,
+   "faces": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ]
+  },
+  {
+   "name": "Trompe Loeil - Zephyr Windmill",
+   "uuid": "e4dd57c3-99ec-4719-b703-c05fa49ea61d",
+   "position": [
+    177.898,
+    29.511,
+    -25.4
+   ],
+   "color": [
+    1.0,
+    0.9294,
+    0.8588
+   ],
+   "intensity": 1.0,
+   "radius": 10.0,
+   "falloff": 0.75,
+   "cutoff": 0.0,
+   "invisible": false,
+   "faces": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ]
+  },
+  {
+   "name": "Trompe Loeil - Zephyr Windmill",
+   "uuid": "5059edd5-3c5e-44ba-b931-0019cc92eaa6",
+   "position": [
+    185.224,
+    28.208,
+    -23.205
+   ],
+   "color": [
+    1.0,
+    0.9294,
+    0.8588
+   ],
+   "intensity": 1.0,
+   "radius": 10.0,
+   "falloff": 0.75,
+   "cutoff": 0.0,
+   "invisible": false,
+   "faces": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ]
+  },
+  {
+   "name": "Trompe Loeil - Zephyr Windmill",
+   "uuid": "a5d3b72b-15ca-4c83-99fa-a5d7ef1685ca",
+   "position": [
+    175.519,
+    28.208,
+    -20.491
+   ],
+   "color": [
+    1.0,
+    0.9294,
+    0.8588
+   ],
+   "intensity": 1.0,
+   "radius": 10.0,
+   "falloff": 0.75,
+   "cutoff": 0.0,
+   "invisible": false,
+   "faces": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ]
+  },
+  {
+   "name": "Trompe Loeil - Zephyr Windmill",
+   "uuid": "fb4025f4-38e4-4c05-8240-41d1bbe5450c",
+   "position": [
+    180.523,
+    28.208,
+    -40.015
+   ],
+   "color": [
+    1.0,
+    0.9294,
+    0.8588
+   ],
+   "intensity": 1.0,
+   "radius": 10.0,
+   "falloff": 0.75,
+   "cutoff": 0.0,
+   "invisible": false,
+   "faces": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ]
+  },
+  {
+   "name": "Trompe Loeil - Zephyr Windmill",
+   "uuid": "1d263798-895e-43dc-81c2-b57012684f80",
+   "position": [
+    181.193,
+    25.436,
+    -25.315
+   ],
+   "color": [
+    1.0,
+    0.9294,
+    0.8588
+   ],
+   "intensity": 1.0,
+   "radius": 10.0,
+   "falloff": 0.75,
+   "cutoff": 0.0,
+   "invisible": false,
+   "faces": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ]
+  }
+ ],
+ "bright": [
+  {
+   "name": "groupe floral",
+   "uuid": "8589e638-1dae-4d92-b261-fc4de571d695",
+   "position": [
+    178.08,
+    25.23,
+    -108.219
+   ],
+   "faces": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ]
+  },
+  {
+   "name": "FLOWERS DAISIES yellow lots 1 prim -Fleurs jaune",
+   "uuid": "135661f6-786f-4440-a3af-459f43cee0a3",
+   "position": [
+    177.852,
+    23.721,
+    -109.133
+   ],
+   "faces": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ]
+  },
+  {
+   "name": "Carrots crop (x192) 6 lines 01 prim",
+   "uuid": "aecb9b3a-9347-4847-84cd-15f3658633e5",
+   "position": [
+    159.82,
+    23.1,
+    -112.123
+   ],
+   "faces": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ]
+  },
+  {
+   "name": "Campfire flames with sparks 01 prim",
+   "uuid": "3c37be58-e4cc-4ac8-b3cf-67f7bfa23108",
+   "position": [
+    117.884,
+    22.73,
+    -158.52
+   ],
+   "faces": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ]
+  },
+  {
+   "name": "Carrots crop (x192) 6 lines 01 prim",
+   "uuid": "02c662aa-e5f4-4577-a82c-3301970bef68",
+   "position": [
+    159.075,
+    23.1,
+    -108.016
+   ],
+   "faces": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ]
+  },
+  {
+   "name": "firePrim",
+   "uuid": "16f59e5c-4952-4ac5-b98f-adb834da7345",
+   "position": [
+    117.841,
+    22.88,
+    -158.52
+   ],
+   "faces": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ]
+  }
+ ]
+}

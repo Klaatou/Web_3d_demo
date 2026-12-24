@@ -39,7 +39,7 @@
   "showName": false,
   "mesh": ""
  },
-  {
+ {
   "id": "vers-skyshop",
   "type": "portal",
   "label": "Vers SkyShop",
@@ -79,7 +79,7 @@
   "showName": false,
   "mesh": ""
  },
-  {
+ {
   "id": "vers-ballon",
   "type": "portal",
   "label": "Vers Ballon",
@@ -124,7 +124,7 @@
   "type": "spawn",
   "label": "Grue",
   "x": 500.4,
-  "y":  66.5,
+  "y": 66.5,
   "z": -245.0,
   "yaw": -1.0361692747505922,
   "shape": "ring",
@@ -163,7 +163,7 @@
   "type": "url",
   "label": "Vers la Grille OpenSim BloodMoon",
   "x": 385.5,
-  "y":  20.7, 
+  "y": 20.7,
   "z": -371.0,
   "yaw": -3,
   "shape": "board",
@@ -177,5 +177,1274 @@
   "private": false,
   "showName": true,
   "mesh": ""
+ },
+ {
+  "id": "son-081-303-021",
+  "label": "Object",
+  "x": 81.301,
+  "y": 20.76,
+  "z": -302.61,
+  "oar": [
+   81.301,
+   20.76,
+   -302.61
+  ],
+  "music": "sons/screech1-4c6677",
+  "radius": 20.0,
+  "ambient": true
+ },
+ {
+  "id": "son-008-015-021",
+  "label": "Primitive",
+  "x": 8.051,
+  "y": 21.421,
+  "z": -14.734,
+  "oar": [
+   8.051,
+   21.421,
+   -14.734
+  ],
+  "music": "sons/crackling_fire_peak-f897f3",
+  "radius": 20.0,
+  "ambient": true
+ },
+ {
+  "id": "son-482-251-021",
+  "label": "Primitive",
+  "x": 481.783,
+  "y": 20.6,
+  "z": -250.761,
+  "oar": [
+   481.783,
+   20.6,
+   -250.761
+  ],
+  "music": "sons/primitive-8f55a9",
+  "radius": 20.0,
+  "ambient": true
+ },
+ {
+  "id": "son-729-287-021",
+  "label": "Object",
+  "x": 728.516,
+  "y": 20.924,
+  "z": -286.714,
+  "oar": [
+   728.516,
+   20.924,
+   -286.714
+  ],
+  "music": "sons/screech1-4c6677",
+  "radius": 20.0,
+  "ambient": true
+ },
+ {
+  "id": "son-784-449-021",
+  "label": "Bmw Z4 Silver",
+  "x": 783.629,
+  "y": 21.077,
+  "z": -449.103,
+  "oar": [
+   783.629,
+   21.077,
+   -449.103
+  ],
+  "music": "sons/screech1-cea932",
+  "radius": 20.0,
+  "ambient": true
+ },
+ {
+  "id": "son-784-447-021",
+  "label": "Bmw Z4 Silver",
+  "x": 783.629,
+  "y": 21.077,
+  "z": -447.147,
+  "oar": [
+   783.629,
+   21.077,
+   -447.147
+  ],
+  "music": "sons/screech2-cea932",
+  "radius": 20.0,
+  "ambient": true
+ },
+ {
+  "id": "son-412-468-021",
+  "label": "Object",
+  "x": 412.483,
+  "y": 20.924,
+  "z": -468.182,
+  "oar": [
+   412.483,
+   20.924,
+   -468.182
+  ],
+  "music": "sons/screech1-4c6677",
+  "radius": 20.0,
+  "ambient": true
+ },
+ {
+  "id": "son-410-468-021",
+  "label": "Object",
+  "x": 409.989,
+  "y": 20.921,
+  "z": -468.182,
+  "oar": [
+   409.989,
+   20.921,
+   -468.182
+  ],
+  "music": "sons/screech1-4c6677",
+  "radius": 20.0,
+  "ambient": true
+ },
+ {
+  "id": "son-727-019-023",
+  "label": "Fire - Casolare Fireplace mesh",
+  "x": 726.53,
+  "y": 23.436,
+  "z": -18.536,
+  "oar": [
+   726.53,
+   23.436,
+   -18.536
+  ],
+  "music": "sons/fire-c93898",
+  "radius": 20.0,
+  "ambient": true
+ },
+ {
+  "id": "son-727-018-023",
+  "label": "Fire - Casolare Fireplace mesh",
+  "x": 726.565,
+  "y": 23.47,
+  "z": -18.159,
+  "oar": [
+   726.565,
+   23.47,
+   -18.159
+  ],
+  "music": "sons/fire-c93898",
+  "radius": 20.0,
+  "ambient": true
+ },
+ {
+  "id": "son-979-292-021",
+  "label": "Object",
+  "x": 979.072,
+  "y": 20.796,
+  "z": -292.05,
+  "oar": [
+   979.072,
+   20.796,
+   -292.05
+  ],
+  "music": "sons/screech1-4c6677",
+  "radius": 20.0,
+  "ambient": true
+ },
+ {
+  "id": "son-449-131-021",
+  "label": "Sound looped ducks",
+  "x": 448.764,
+  "y": 20.651,
+  "z": -130.829,
+  "oar": [
+   448.764,
+   20.651,
+   -130.829
+  ],
+  "music": "sons/ducks-2a7cc2",
+  "radius": 20.0,
+  "ambient": true
+ },
+ {
+  "id": "son-830-287-021",
+  "label": "Object",
+  "x": 830.351,
+  "y": 20.924,
+  "z": -286.801,
+  "oar": [
+   830.351,
+   20.924,
+   -286.801
+  ],
+  "music": "sons/screech1-4c6677",
+  "radius": 20.0,
+  "ambient": true
+ },
+ {
+  "id": "son-400-468-021",
+  "label": "Object",
+  "x": 399.974,
+  "y": 20.924,
+  "z": -468.182,
+  "oar": [
+   399.974,
+   20.924,
+   -468.182
+  ],
+  "music": "sons/screech1-4c6677",
+  "radius": 20.0,
+  "ambient": true
+ },
+ {
+  "id": "son-830-279-021",
+  "label": "Object",
+  "x": 830.351,
+  "y": 20.924,
+  "z": -279.196,
+  "oar": [
+   830.351,
+   20.924,
+   -279.196
+  ],
+  "music": "sons/screech1-4c6677",
+  "radius": 20.0,
+  "ambient": true
+ },
+ {
+  "id": "son-159-287-021",
+  "label": "Object",
+  "x": 159.101,
+  "y": 20.924,
+  "z": -286.85,
+  "oar": [
+   159.101,
+   20.924,
+   -286.85
+  ],
+  "music": "sons/screech1-4c6677",
+  "radius": 20.0,
+  "ambient": true
+ },
+ {
+  "id": "son-305-281-032",
+  "label": "Fireworks with sound - full perm only - re sell is not alowe",
+  "x": 305.111,
+  "y": 32.328,
+  "z": -281.449,
+  "oar": [
+   305.111,
+   32.328,
+   -281.449
+  ],
+  "music": "sons/fw-sound-c7a33c",
+  "radius": 20.0,
+  "ambient": true
+ },
+ {
+  "id": "son-300-281-032",
+  "label": "Fireworks with sound - full perm only - re sell is not alowe",
+  "x": 300.111,
+  "y": 32.328,
+  "z": -281.449,
+  "oar": [
+   300.111,
+   32.328,
+   -281.449
+  ],
+  "music": "sons/fw-sound-c7a33c",
+  "radius": 20.0,
+  "ambient": true
+ },
+ {
+  "id": "son-310-281-032",
+  "label": "Fireworks with sound - full perm only - re sell is not alowe",
+  "x": 310.111,
+  "y": 32.328,
+  "z": -281.449,
+  "oar": [
+   310.111,
+   32.328,
+   -281.449
+  ],
+  "music": "sons/fw-sound-c7a33c",
+  "radius": 20.0,
+  "ambient": true
+ },
+ {
+  "id": "son-830-274-021",
+  "label": "Object",
+  "x": 830.351,
+  "y": 20.924,
+  "z": -274.291,
+  "oar": [
+   830.351,
+   20.924,
+   -274.291
+  ],
+  "music": "sons/screech1-4c6677",
+  "radius": 20.0,
+  "ambient": true
+ },
+ {
+  "id": "son-1017-300-021",
+  "label": "Object",
+  "x": 1017.302,
+  "y": 20.893,
+  "z": -300.026,
+  "oar": [
+   1017.302,
+   20.893,
+   -300.026
+  ],
+  "music": "sons/screech1-4c6677",
+  "radius": 20.0,
+  "ambient": true
+ },
+ {
+  "id": "son-167-287-021",
+  "label": "Object",
+  "x": 166.706,
+  "y": 20.924,
+  "z": -286.85,
+  "oar": [
+   166.706,
+   20.924,
+   -286.85
+  ],
+  "music": "sons/screech1-4c6677",
+  "radius": 20.0,
+  "ambient": true
+ },
+ {
+  "id": "son-283-172-021",
+  "label": "Object",
+  "x": 282.854,
+  "y": 20.754,
+  "z": -171.839,
+  "oar": [
+   282.854,
+   20.754,
+   -171.839
+  ],
+  "music": "sons/screech1-4c6677",
+  "radius": 20.0,
+  "ambient": true
+ },
+ {
+  "id": "son-830-277-021",
+  "label": "Object",
+  "x": 830.351,
+  "y": 20.924,
+  "z": -276.714,
+  "oar": [
+   830.351,
+   20.924,
+   -276.714
+  ],
+  "music": "sons/screech1-4c6677",
+  "radius": 20.0,
+  "ambient": true
+ },
+ {
+  "id": "son-169-287-021",
+  "label": "Object",
+  "x": 169.188,
+  "y": 20.924,
+  "z": -286.85,
+  "oar": [
+   169.188,
+   20.924,
+   -286.85
+  ],
+  "music": "sons/screech1-4c6677",
+  "radius": 20.0,
+  "ambient": true
+ },
+ {
+  "id": "son-116-174-028",
+  "label": "prim0-mesh_0",
+  "x": 116.339,
+  "y": 28.466,
+  "z": -174.158,
+  "oar": [
+   116.339,
+   28.466,
+   -174.158
+  ],
+  "music": "sons/fireplace-acb2ca",
+  "radius": 20.0,
+  "ambient": true
+ },
+ {
+  "id": "son-126-177-026",
+  "label": "prim0-mesh_0",
+  "x": 125.858,
+  "y": 25.679,
+  "z": -176.987,
+  "oar": [
+   125.858,
+   25.679,
+   -176.987
+  ],
+  "music": "sons/water-flowing3-d16172",
+  "radius": 20.0,
+  "ambient": true
+ },
+ {
+  "id": "son-561-193-021",
+  "label": "Object",
+  "x": 561.493,
+  "y": 20.756,
+  "z": -192.828,
+  "oar": [
+   561.493,
+   20.756,
+   -192.828
+  ],
+  "music": "sons/screech1-4c6677",
+  "radius": 20.0,
+  "ambient": true
+ },
+ {
+  "id": "son-929-292-021",
+  "label": "Object",
+  "x": 928.508,
+  "y": 20.796,
+  "z": -292.043,
+  "oar": [
+   928.508,
+   20.796,
+   -292.043
+  ],
+  "music": "sons/screech1-4c6677",
+  "radius": 20.0,
+  "ambient": true
+ },
+ {
+  "id": "son-1008-287-021",
+  "label": "Object",
+  "x": 1008.296,
+  "y": 20.754,
+  "z": -286.918,
+  "oar": [
+   1008.296,
+   20.754,
+   -286.918
+  ],
+  "music": "sons/screech1-4c6677",
+  "radius": 20.0,
+  "ambient": true
+ },
+ {
+  "id": "son-1001-287-021",
+  "label": "Object",
+  "x": 1000.896,
+  "y": 20.756,
+  "z": -286.808,
+  "oar": [
+   1000.896,
+   20.756,
+   -286.808
+  ],
+  "music": "sons/screech1-4c6677",
+  "radius": 20.0,
+  "ambient": true
+ },
+ {
+  "id": "son-470-156-020",
+  "label": "Object",
+  "x": 470.416,
+  "y": 20.312,
+  "z": -156.308,
+  "oar": [
+   470.416,
+   20.312,
+   -156.308
+  ],
+  "music": "sons/thunder20-bb94ee",
+  "radius": 20.0,
+  "ambient": true,
+  "gap": 100.0
+ },
+ {
+  "id": "son-464-155-021",
+  "label": "Primitive",
+  "x": 464.404,
+  "y": 20.808,
+  "z": -154.893,
+  "oar": [
+   464.404,
+   20.808,
+   -154.893
+  ],
+  "music": "sons/frog03-f804c6",
+  "radius": 20.0,
+  "ambient": true,
+  "gap": 60.0
+ },
+ {
+  "id": "son-469-155-020",
+  "label": "Object",
+  "x": 469.199,
+  "y": 20.304,
+  "z": -155.316,
+  "oar": [
+   469.199,
+   20.304,
+   -155.316
+  ],
+  "music": "sons/rain_loop_01-b3970b",
+  "radius": 20.0,
+  "ambient": true
+ },
+ {
+  "id": "son-464-157-021",
+  "label": "Primitive",
+  "x": 463.599,
+  "y": 20.792,
+  "z": -156.567,
+  "oar": [
+   463.599,
+   20.792,
+   -156.567
+  ],
+  "music": "sons/rain_loop_01-b3970b",
+  "radius": 20.0,
+  "ambient": true
+ },
+ {
+  "id": "son-464-159-021",
+  "label": "Antique Wine Barrel 1",
+  "x": 463.934,
+  "y": 20.788,
+  "z": -158.982,
+  "oar": [
+   463.934,
+   20.788,
+   -158.982
+  ],
+  "music": "sons/frog01-4381ca",
+  "radius": 20.0,
+  "ambient": true,
+  "gap": 40.0
+ },
+ {
+  "id": "son-470-154-021",
+  "label": "Primitive",
+  "x": 469.765,
+  "y": 20.715,
+  "z": -154.362,
+  "oar": [
+   469.765,
+   20.715,
+   -154.362
+  ],
+  "music": "sons/frog03-f804c6",
+  "radius": 20.0,
+  "ambient": true,
+  "gap": 30.0
+ },
+ {
+  "id": "son-469-158-020",
+  "label": "Object",
+  "x": 469.19,
+  "y": 20.296,
+  "z": -157.994,
+  "oar": [
+   469.19,
+   20.296,
+   -157.994
+  ],
+  "music": "sons/rain_loop_01-b3970b",
+  "radius": 20.0,
+  "ambient": true
+ },
+ {
+  "id": "son-616-226-022",
+  "label": "Tramway",
+  "x": 616.5,
+  "y": 21.991,
+  "z": -225.787,
+  "oar": [
+   616.5,
+   21.991,
+   -225.787
+  ],
+  "music": "sons/zug-b2c84b",
+  "radius": 20.0,
+  "ambient": true
+ },
+ {
+  "id": "son-086-287-021",
+  "label": "Object",
+  "x": 85.709,
+  "y": 20.921,
+  "z": -286.85,
+  "oar": [
+   85.709,
+   20.921,
+   -286.85
+  ],
+  "music": "sons/screech1-4c6677",
+  "radius": 20.0,
+  "ambient": true
+ },
+ {
+  "id": "son-000-968-020",
+  "label": "Ocean Surf Animated - With Sound",
+  "x": 0.0,
+  "y": 20.035,
+  "z": -967.934,
+  "oar": [
+   0.0,
+   20.035,
+   -967.934
+  ],
+  "music": "sons/ocean_waves_loud-6ffc55",
+  "radius": 20.0,
+  "ambient": true
+ },
+ {
+  "id": "son-965-291-021",
+  "label": "Object",
+  "x": 965.124,
+  "y": 20.869,
+  "z": -291.073,
+  "oar": [
+   965.124,
+   20.869,
+   -291.073
+  ],
+  "music": "sons/screech1-4c6677",
+  "radius": 20.0,
+  "ambient": true
+ },
+ {
+  "id": "son-078-1024-020",
+  "label": "Ocean Surf Animated - With Sound",
+  "x": 77.643,
+  "y": 20.406,
+  "z": -1024.0,
+  "oar": [
+   77.643,
+   20.406,
+   -1024.0
+  ],
+  "music": "sons/ocean_waves_loud-6ffc55",
+  "radius": 20.0,
+  "ambient": true
+ },
+ {
+  "id": "son-172-287-021",
+  "label": "Object",
+  "x": 171.61,
+  "y": 20.756,
+  "z": -286.851,
+  "oar": [
+   171.61,
+   20.756,
+   -286.851
+  ],
+  "music": "sons/screech1-4c6677",
+  "radius": 20.0,
+  "ambient": true
+ },
+ {
+  "id": "son-690-059-022",
+  "label": "wood on fire 02 prims",
+  "x": 690.413,
+  "y": 22.214,
+  "z": -59.242,
+  "oar": [
+   690.413,
+   22.214,
+   -59.242
+  ],
+  "music": "sons/wood_on_fire_02_prims-680e98",
+  "radius": 20.0,
+  "ambient": true
+ },
+ {
+  "id": "son-1006-287-021",
+  "label": "Object",
+  "x": 1005.946,
+  "y": 20.924,
+  "z": -286.807,
+  "oar": [
+   1005.946,
+   20.924,
+   -286.807
+  ],
+  "music": "sons/screech1-4c6677",
+  "radius": 20.0,
+  "ambient": true
+ },
+ {
+  "id": "son-171-376-021",
+  "label": "hurch 5 bell sound loop",
+  "x": 170.857,
+  "y": 20.75,
+  "z": -376.152,
+  "oar": [
+   170.857,
+   20.75,
+   -376.152
+  ],
+  "music": "sons/bell01-cec2f9",
+  "radius": 20.0,
+  "ambient": true
+ },
+ {
+  "id": "son-171-376-021-2",
+  "label": "Object",
+  "x": 171.357,
+  "y": 20.75,
+  "z": -376.152,
+  "oar": [
+   171.357,
+   20.75,
+   -376.152
+  ],
+  "music": "sons/bell02-cbec4b",
+  "radius": 20.0,
+  "ambient": true
+ },
+ {
+  "id": "son-172-376-021",
+  "label": "Object",
+  "x": 171.857,
+  "y": 20.75,
+  "z": -376.152,
+  "oar": [
+   171.857,
+   20.75,
+   -376.152
+  ],
+  "music": "sons/bell03-710a0a",
+  "radius": 20.0,
+  "ambient": true
+ },
+ {
+  "id": "son-172-376-021-2",
+  "label": "Object",
+  "x": 172.357,
+  "y": 20.75,
+  "z": -376.152,
+  "oar": [
+   172.357,
+   20.75,
+   -376.152
+  ],
+  "music": "sons/bell04-e001fd",
+  "radius": 20.0,
+  "ambient": true
+ },
+ {
+  "id": "son-173-376-021",
+  "label": "Object",
+  "x": 172.857,
+  "y": 20.75,
+  "z": -376.152,
+  "oar": [
+   172.857,
+   20.75,
+   -376.152
+  ],
+  "music": "sons/bell05-61e8a7",
+  "radius": 20.0,
+  "ambient": true
+ },
+ {
+  "id": "son-164-287-021",
+  "label": "Object",
+  "x": 164.151,
+  "y": 20.924,
+  "z": -286.85,
+  "oar": [
+   164.151,
+   20.924,
+   -286.85
+  ],
+  "music": "sons/screech1-4c6677",
+  "radius": 20.0,
+  "ambient": true
+ },
+ {
+  "id": "son-1011-818-021",
+  "label": "Power Turbine Base",
+  "x": 1011.272,
+  "y": 21.07,
+  "z": -817.59,
+  "oar": [
+   1011.272,
+   21.07,
+   -817.59
+  ],
+  "music": "sons/turbine-cd1c51",
+  "radius": 20.0,
+  "ambient": true
+ },
+ {
+  "id": "son-1011-726-021",
+  "label": "Power Turbine Base",
+  "x": 1011.471,
+  "y": 21.143,
+  "z": -726.004,
+  "oar": [
+   1011.471,
+   21.143,
+   -726.004
+  ],
+  "music": "sons/turbine-cd1c51",
+  "radius": 20.0,
+  "ambient": true
+ },
+ {
+  "id": "son-1011-710-059",
+  "label": "Primitive",
+  "x": 1010.569,
+  "y": 59.141,
+  "z": -710.432,
+  "oar": [
+   1010.569,
+   59.141,
+   -710.432
+  ],
+  "music": "sons/windmill_03-add509",
+  "radius": 30.0,
+  "ambient": true
+ },
+ {
+  "id": "son-1011-833-059",
+  "label": "Primitive",
+  "x": 1010.569,
+  "y": 59.141,
+  "z": -833.432,
+  "oar": [
+   1010.569,
+   59.141,
+   -833.432
+  ],
+  "music": "sons/windmill_03-add509",
+  "radius": 30.0,
+  "ambient": true
+ },
+ {
+  "id": "son-459-010-022",
+  "label": "wood on fire 02 prims",
+  "x": 458.758,
+  "y": 22.262,
+  "z": -9.586,
+  "oar": [
+   458.758,
+   22.262,
+   -9.586
+  ],
+  "music": "sons/wood_on_fire_02_prims-680e98",
+  "radius": 20.0,
+  "ambient": true
+ },
+ {
+  "id": "son-083-287-021",
+  "label": "Object",
+  "x": 83.214,
+  "y": 20.924,
+  "z": -286.85,
+  "oar": [
+   83.214,
+   20.924,
+   -286.85
+  ],
+  "music": "sons/screech1-4c6677",
+  "radius": 20.0,
+  "ambient": true
+ },
+ {
+  "id": "son-407-468-021",
+  "label": "Object",
+  "x": 407.433,
+  "y": 20.924,
+  "z": -468.182,
+  "oar": [
+   407.433,
+   20.924,
+   -468.182
+  ],
+  "music": "sons/screech1-4c6677",
+  "radius": 20.0,
+  "ambient": true
+ },
+ {
+  "id": "son-053-300-021",
+  "label": "Object",
+  "x": 52.577,
+  "y": 20.816,
+  "z": -300.351,
+  "oar": [
+   52.577,
+   20.816,
+   -300.351
+  ],
+  "music": "sons/screech1-4c6677",
+  "radius": 20.0,
+  "ambient": true
+ },
+ {
+  "id": "son-405-468-021",
+  "label": "Object",
+  "x": 404.879,
+  "y": 20.924,
+  "z": -468.182,
+  "oar": [
+   404.879,
+   20.924,
+   -468.182
+  ],
+  "music": "sons/screech1-4c6677",
+  "radius": 20.0,
+  "ambient": true
+ },
+ {
+  "id": "son-266-035-022",
+  "label": "Trickling waters sound ball",
+  "x": 265.875,
+  "y": 22.099,
+  "z": -34.616,
+  "oar": [
+   265.875,
+   22.099,
+   -34.616
+  ],
+  "music": "sons/trickling_waters_1-914d1d",
+  "radius": 20.0,
+  "ambient": true
+ },
+ {
+  "id": "son-474-149-021",
+  "label": "Frog green",
+  "x": 473.511,
+  "y": 20.552,
+  "z": -148.879,
+  "oar": [
+   473.511,
+   20.552,
+   -148.879
+  ],
+  "music": "sons/frogs01-55ec32",
+  "radius": 20.0,
+  "ambient": true
+ },
+ {
+  "id": "son-731-287-021",
+  "label": "Object",
+  "x": 731.071,
+  "y": 20.924,
+  "z": -286.714,
+  "oar": [
+   731.071,
+   20.924,
+   -286.714
+  ],
+  "music": "sons/screech1-4c6677",
+  "radius": 20.0,
+  "ambient": true
+ },
+ {
+  "id": "son-830-282-021",
+  "label": "Object",
+  "x": 830.351,
+  "y": 20.924,
+  "z": -281.75,
+  "oar": [
+   830.351,
+   20.924,
+   -281.75
+  ],
+  "music": "sons/screech1-4c6677",
+  "radius": 20.0,
+  "ambient": true
+ },
+ {
+  "id": "son-567-304-021",
+  "label": "Bmw Z4 Silver",
+  "x": 566.821,
+  "y": 21.078,
+  "z": -303.975,
+  "oar": [
+   566.821,
+   21.078,
+   -303.975
+  ],
+  "music": "sons/screech1-cea932",
+  "radius": 20.0,
+  "ambient": true
+ },
+ {
+  "id": "son-567-302-021",
+  "label": "Bmw Z4 Silver",
+  "x": 566.821,
+  "y": 21.078,
+  "z": -302.02,
+  "oar": [
+   566.821,
+   21.078,
+   -302.02
+  ],
+  "music": "sons/screech2-cea932",
+  "radius": 20.0,
+  "ambient": true
+ },
+ {
+  "id": "son-402-468-021",
+  "label": "Object",
+  "x": 402.396,
+  "y": 20.924,
+  "z": -468.182,
+  "oar": [
+   402.396,
+   20.924,
+   -468.182
+  ],
+  "music": "sons/screech1-4c6677",
+  "radius": 20.0,
+  "ambient": true
+ },
+ {
+  "id": "son-088-287-021",
+  "label": "Object",
+  "x": 88.265,
+  "y": 20.924,
+  "z": -286.85,
+  "oar": [
+   88.265,
+   20.924,
+   -286.85
+  ],
+  "music": "sons/screech1-4c6677",
+  "radius": 20.0,
+  "ambient": true
+ },
+ {
+  "id": "son-096-287-021",
+  "label": "Object",
+  "x": 95.724,
+  "y": 20.924,
+  "z": -286.85,
+  "oar": [
+   95.724,
+   20.924,
+   -286.85
+  ],
+  "music": "sons/screech1-4c6677",
+  "radius": 20.0,
+  "ambient": true
+ },
+ {
+  "id": "son-723-287-021",
+  "label": "Object",
+  "x": 723.466,
+  "y": 20.924,
+  "z": -286.714,
+  "oar": [
+   723.466,
+   20.924,
+   -286.714
+  ],
+  "music": "sons/screech1-4c6677",
+  "radius": 20.0,
+  "ambient": true
+ },
+ {
+  "id": "son-155-400-022",
+  "label": "Castle Manor Bridge",
+  "x": 155.023,
+  "y": 21.641,
+  "z": -400.321,
+  "oar": [
+   155.023,
+   21.641,
+   -400.321
+  ],
+  "music": "sons/water_fountain-49d5c0",
+  "radius": 20.0,
+  "ambient": true
+ },
+ {
+  "id": "son-024-749-102",
+  "label": "Object",
+  "x": 23.539,
+  "y": 102.012,
+  "z": -749.21,
+  "oar": [
+   23.539,
+   102.012,
+   -749.21
+  ],
+  "music": "sons/bells2-5975ab",
+  "radius": 20.0,
+  "ambient": true,
+  "gap": 120.0
+ },
+ {
+  "id": "son-027-752-102",
+  "label": "Object",
+  "x": 26.546,
+  "y": 102.012,
+  "z": -752.239,
+  "oar": [
+   26.546,
+   102.012,
+   -752.239
+  ],
+  "music": "sons/bells2-5975ab",
+  "radius": 20.0,
+  "ambient": true,
+  "gap": 120.0
+ },
+ {
+  "id": "son-022-747-091",
+  "label": "Object",
+  "x": 22.233,
+  "y": 91.492,
+  "z": -747.199,
+  "oar": [
+   22.233,
+   91.492,
+   -747.199
+  ],
+  "music": "sons/bells2-5975ab",
+  "radius": 20.0,
+  "ambient": true,
+  "gap": 120.0
+ },
+ {
+  "id": "son-020-752-102",
+  "label": "Object",
+  "x": 20.432,
+  "y": 102.014,
+  "z": -752.24,
+  "oar": [
+   20.432,
+   102.014,
+   -752.24
+  ],
+  "music": "sons/bells2-5975ab",
+  "radius": 20.0,
+  "ambient": true,
+  "gap": 120.0
+ },
+ {
+  "id": "son-024-755-102",
+  "label": "Object",
+  "x": 23.53,
+  "y": 102.019,
+  "z": -755.323,
+  "oar": [
+   23.53,
+   102.019,
+   -755.323
+  ],
+  "music": "sons/bells2-5975ab",
+  "radius": 20.0,
+  "ambient": true,
+  "gap": 120.0
+ },
+ {
+  "id": "son-1009-300-021",
+  "label": "Freebie Mercedes SL",
+  "x": 1009.063,
+  "y": 20.969,
+  "z": -300.191,
+  "oar": [
+   1009.063,
+   20.969,
+   -300.191
+  ],
+  "music": "sons/screech1-4c6677",
+  "radius": 20.0,
+  "ambient": true
+ },
+ {
+  "id": "son-226-300-021",
+  "label": "Primitive",
+  "x": 225.891,
+  "y": 20.934,
+  "z": -300.089,
+  "oar": [
+   225.891,
+   20.934,
+   -300.089
+  ],
+  "music": "sons/screech1-cea932",
+  "radius": 20.0,
+  "ambient": true
+ },
+ {
+  "id": "son-226-298-021",
+  "label": "Primitive",
+  "x": 226.066,
+  "y": 20.934,
+  "z": -298.076,
+  "oar": [
+   226.066,
+   20.934,
+   -298.076
+  ],
+  "music": "sons/screech2-cea932",
+  "radius": 20.0,
+  "ambient": true
+ },
+ {
+  "id": "son-1003-287-021",
+  "label": "Object",
+  "x": 1003.386,
+  "y": 20.921,
+  "z": -286.807,
+  "oar": [
+   1003.386,
+   20.921,
+   -286.807
+  ],
+  "music": "sons/screech1-4c6677",
+  "radius": 20.0,
+  "ambient": true
+ },
+ {
+  "id": "son-830-284-021",
+  "label": "Object",
+  "x": 830.351,
+  "y": 20.921,
+  "z": -284.306,
+  "oar": [
+   830.351,
+   20.921,
+   -284.306
+  ],
+  "music": "sons/screech1-4c6677",
+  "radius": 20.0,
+  "ambient": true
+ },
+ {
+  "id": "son-507-028-022",
+  "label": "House",
+  "x": 507.14,
+  "y": 22.136,
+  "z": -27.907,
+  "oar": [
+   507.14,
+   22.136,
+   -27.907
+  ],
+  "music": "sons/gentlewaterfountain-a40d8f",
+  "radius": 20.0,
+  "ambient": true
+ },
+ {
+  "id": "son-518-307-022",
+  "label": "Primitive",
+  "x": 518.01,
+  "y": 21.676,
+  "z": -306.821,
+  "oar": [
+   518.01,
+   21.676,
+   -306.821
+  ],
+  "music": "sons/crackling_fire_peak-f897f3",
+  "radius": 20.0,
+  "ambient": true
  }
 ]

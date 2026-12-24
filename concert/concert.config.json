@@ -2,8 +2,8 @@
  "rotate": 0,
  "hole": 180,
  "holeFade": 60,
- "holeX": 0,
- "holeZ": 0,
+ "holeX": 0.0,
+ "holeZ": 0.0,
  "wave": 0.5,
  "seaY": -0.5,
  "zoom": 0.65,
@@ -12,7 +12,11 @@
   0.42,
   0.72
  ],
- "target": [-0.4, 7.3, 33.7 ],
+ "target": [
+  -0.4,
+  7.3,
+  33.7
+ ],
  "sea": true,
  "anim": false,
  "retina": false,
@@ -29,7 +33,7 @@
  "names": true,
  "chat": true,
  "profile": "public",
- "version": "1.15.253 (18/12/2026)",
+ "version": "1.15.297 (24/12/2026)",
  "panel": true,
  "zonesLive": "",
  "map": [],
