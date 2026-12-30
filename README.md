@@ -12,9 +12,13 @@ Six "régions" à visiter dans le navigateur (quatre régions OpenSim, dont deux
 
 - **Le projet** : [Web_3d](https://github.com/Klaatou/Web_3d) (présentation, documentation, code sous licence MIT).
 - **Les régions** : PalmIsland (une île), Hobbit (un **fragment** de région : seule une partie a été sauvée dans l'OAR d'origine), ShowRoom3D (une galerie de photos en 3D, avec ses panneaux cliquables, du même genre que `galerie-photos.zip`), **Houses** : une **grande région découpée en tuiles** (une galerie de maisons sur 4 x 4 régions), **Sandbox_BMoG** (voir plus bas) et la **Salle de concert** (voir plus bas). PalmIsland et Hobbit sont reliées par des portails, et `carte.html` affiche la carte des six.
-- **À essayer (nouveau, décembre 2026)** :
+- **À essayer (nouveau, version 1.17.0)** :
+  - **votre avatar** : dans les Réglages (touche `O`), une femme, un homme, un renard ou des formes simples, à la taille voulue ; ou **votre propre avatar**, un fichier GLB ou VRM, vu aussi par les autres visiteurs ;
+  - **s'asseoir** : en promenade, un clic sur un objet proche, puis **S'asseoir** ;
+  - **les feux et les lampes** : dans [**Hobbit**](https://klaatou.github.io/Web_3d_demo/index.html?region=hobbit/hobbit#spawn=default), un clic éteint ou rallume un feu, pour tous les visiteurs ; un clic long sur une lampe règle sa couleur, sa force et sa portée ;
+  - **vos modifications** : **Menu**, puis **Versions**, enregistre sur votre disque ce que vous avez changé dans la région, et le restaure plus tard ;
   - **la vie des régions OpenSim** : lumières, flammes et particules, sons d'ambiance, objets qui tournent ou se déplacent, portes qui s'ouvrent au clic, surtout dans [**Houses**](https://klaatou.github.io/Web_3d_demo/index.html?region=houses/houses#spawn=default) et [**Hobbit**](https://klaatou.github.io/Web_3d_demo/index.html?region=hobbit/hobbit#spawn=default). La case **Nuit** des Réglages (touche `O`) montre les lampes ; chaque animation lourde peut y être coupée ;
-  - **revenir en arrière** : `Retour arrière` ramène à l'endroit d'avant le dernier saut, même dans une autre région ; le bouton **Lieux** garde la liste des endroits visités ;
+  - **revenir en arrière** : `Retour arrière` ramène à l'endroit d'avant le dernier saut, même dans une autre région ; **Menu**, puis **Lieux**, donne la liste des endroits visités ;
   - **prendre, déplacer ou importer un objet** : en promenade, un clic sur un objet ouvre son menu ; les autres visiteurs voient le résultat.
 - [**PalmIsland**](https://klaatou.github.io/Web_3d_demo/index.html?region=PalmIsland/PalmIsland#spawn=default) : une série de musiques a été ajoutée en démo de la nouvelle zone Audio disponible dans Web 3D.
 - [**ShowRoom3D**](https://klaatou.github.io/Web_3d_demo/index.html?region=ShowRoom3D/ShowRoom3D#spawn=default) : sonorisé avec une série de flux réseau de plusieurs radios. Un petit **poste de radio en 3D** (un fichier `.glb` posé à part) est placé sur la zone radio : un clic dessus ouvre la fenêtre Son.
@@ -48,9 +52,13 @@ Six "regions" to visit in the browser (four OpenSim regions, two of them tiled, 
 
 - **The project**: [Web_3d](https://github.com/Klaatou/Web_3d) (overview, documentation, MIT-licensed code).
 - **The regions**: PalmIsland (an island), Hobbit (a **fragment** of a region: only a part was saved in the original OAR), ShowRoom3D (a 3D photo gallery with clickable panels, of the same kind as `galerie-photos.zip`), **Houses**: a **large region split into tiles** (a gallery of houses over 4 x 4 regions), **Sandbox_BMoG** (see below) and the **Concert hall** (see below). PalmIsland and Hobbit are linked by portals, and `carte.html` shows the map of the six.
-- **To try (new, December 2026)**:
+- **To try (new, version 1.17.0)**:
+  - **your avatar**: in the Settings (`O` key), a woman, a man, a fox or simple shapes, at the size you want; or **your own avatar**, a GLB or VRM file, also seen by the other visitors;
+  - **sitting**: when walking, a click on a nearby object, then **Sit**;
+  - **fires and lamps**: in [**Hobbit**](https://klaatou.github.io/Web_3d_demo/index.html?region=hobbit/hobbit#spawn=default), a click puts a fire out or lights it again, for all the visitors; a long click on a lamp adjusts its colour, strength and range;
+  - **your changes**: **Menu**, then **Versions**, saves on your disk what you changed in the region, and restores it later;
   - **the life of OpenSim regions**: lights, flames and particles, ambient sounds, objects that turn or move, doors that open on click, above all in [**Houses**](https://klaatou.github.io/Web_3d_demo/index.html?region=houses/houses#spawn=default) and [**Hobbit**](https://klaatou.github.io/Web_3d_demo/index.html?region=hobbit/hobbit#spawn=default). The **Night** box of the Settings (`O` key) shows the lamps; each heavy animation can be turned off there;
-  - **going back**: `Backspace` returns to the place before the last jump, even in another region; the **Places** button keeps the list of the places visited;
+  - **going back**: `Backspace` returns to the place before the last jump, even in another region; **Menu**, then **Places**, gives the list of the places visited;
   - **taking, moving or importing an object**: when walking, a click on an object opens its menu; the other visitors see the result.
 - [**PalmIsland**](https://klaatou.github.io/Web_3d_demo/index.html?region=PalmIsland/PalmIsland#spawn=default): A series of music tracks has been added as a demo for the new Audio zone available in Web 3D.
 - [**ShowRoom3D**](https://klaatou.github.io/Web_3d_demo/index.html?region=ShowRoom3D/ShowRoom3D#spawn=default): equipped with sound via a series of network streams from various radio stations. A small **3D radio set** (a separately placed `.glb` file) sits on the radio zone: click it to open the Sound window.
