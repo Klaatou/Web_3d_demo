@@ -596,7 +596,7 @@
  },
  {
   "id": "musique",
-  "label": "Musique d'attente",
+  "label": "Musique de la salle",
   "music": "musique", "live": "direct",
   "x": 1.8,
   "y": 9.5,
